@@ -1,0 +1,702 @@
+// RDPFlex — data model.
+// PostgreSQL + Prisma. Tables and columns are snake_case in the database.
+// Money: customer prices are integers in minor units (cents) with an explicit
+// currency; provider costs are decimals (hourly prices need sub-cent precision).
+// Localized catalog texts are JSON objects { "fr": "...", "en": "..." }.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ------------------------------------------------------------------
+// Accounts (Better Auth core tables + two-factor + rate limit)
+// ------------------------------------------------------------------
+
+enum UserRole {
+  client
+  support
+  admin
+}
+
+model User {
+  id               String    @id
+  name             String
+  email            String    @unique
+  emailVerified    Boolean   @default(false) @map("email_verified")
+  image            String?
+  role             UserRole  @default(client)
+  twoFactorEnabled Boolean   @default(false) @map("two_factor_enabled")
+  /// ISO 3166-1 alpha-2, asked in the order funnel.
+  billingCountry   String?   @map("billing_country")
+  blockedAt        DateTime? @map("blocked_at")
+  blockedReason    String?   @map("blocked_reason")
+  internalNotes    String?   @map("internal_notes")
+  createdAt        DateTime  @default(now()) @map("created_at")
+  updatedAt        DateTime  @updatedAt @map("updated_at")
+
+  sessions        Session[]
+  accounts        Account[]
+  twoFactors      TwoFactor[]
+  quotes          Quote[]
+  orders          Order[]
+  servers         Server[]
+  renewals        Renewal[]
+  auditLogs       AuditLog[]
+  supportRequests SupportRequest[]
+
+  @@map("users")
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime @map("expires_at")
+  token     String   @unique
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+  ipAddress String?  @map("ip_address")
+  userAgent String?  @map("user_agent")
+  userId    String   @map("user_id")
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("sessions")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String    @map("account_id")
+  providerId            String    @map("provider_id")
+  userId                String    @map("user_id")
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?   @map("access_token")
+  refreshToken          String?   @map("refresh_token")
+  idToken               String?   @map("id_token")
+  accessTokenExpiresAt  DateTime? @map("access_token_expires_at")
+  refreshTokenExpiresAt DateTime? @map("refresh_token_expires_at")
+  scope                 String?
+  /// Password hash (bcrypt) for the "credential" provider.
+  password              String?
+  createdAt             DateTime  @default(now()) @map("created_at")
+  updatedAt             DateTime  @updatedAt @map("updated_at")
+
+  @@index([userId])
+  @@map("accounts")
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime @map("expires_at")
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  @@index([identifier])
+  @@map("verifications")
+}
+
+model TwoFactor {
+  id                      String    @id
+  secret                  String
+  backupCodes             String    @map("backup_codes")
+  userId                  String    @map("user_id")
+  user                    User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  verified                Boolean   @default(true)
+  failedVerificationCount Int       @default(0) @map("failed_verification_count")
+  lockedUntil             DateTime? @map("locked_until")
+
+  @@index([secret])
+  @@index([userId])
+  @@map("two_factors")
+}
+
+model RateLimit {
+  id          String @id
+  key         String @unique
+  count       Int
+  lastRequest BigInt @map("last_request")
+
+  @@map("rate_limits")
+}
+
+// ------------------------------------------------------------------
+// Catalog
+// ------------------------------------------------------------------
+
+/// Infrastructure providers. Their names never reach the customer.
+enum ProviderCode {
+  vultr
+  contabo
+  ovh
+}
+
+enum BillingUnit {
+  hourly
+  monthly
+}
+
+model Provider {
+  code               ProviderCode @id
+  /// Internal display name (admin only).
+  name               String
+  billingUnit        BillingUnit  @map("billing_unit")
+  enabled            Boolean      @default(true)
+  /// Observed average delivery time, refreshed by the worker (phase 4+).
+  avgDeliveryMinutes Int?         @map("avg_delivery_minutes")
+  /// Account balance read from the API by the worker (major units).
+  balance            Decimal?     @db.Decimal(14, 2)
+  balanceCurrency    String?      @map("balance_currency")
+  /// "ok" or "error", from the last API check.
+  apiStatus          String?      @map("api_status")
+  apiError           String?      @map("api_error")
+  apiCheckedAt       DateTime?    @map("api_checked_at")
+  /// Last low-balance alert, to avoid sending one every 15 minutes.
+  lowBalanceAlertAt  DateTime?    @map("low_balance_alert_at")
+  notes              String?
+  createdAt          DateTime     @default(now()) @map("created_at")
+  updatedAt          DateTime     @updatedAt @map("updated_at")
+
+  plans ProviderPlan[]
+
+  @@map("providers")
+}
+
+/// A city where at least one provider can deliver a server.
+model Location {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  /// ISO 3166-1 alpha-2; the country name is localized at display time.
+  countryCode String   @map("country_code")
+  /// Localized city name: { fr, en }.
+  city        Json
+  latitude    Decimal? @db.Decimal(8, 5)
+  longitude   Decimal? @db.Decimal(8, 5)
+  active      Boolean  @default(true)
+  sortOrder   Int      @default(0) @map("sort_order")
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  plans          ProviderPlan[]
+  priceOverrides PriceOverride[]
+  quotes         Quote[]
+  orders         Order[]
+  servers        Server[]
+
+  @@map("locations")
+}
+
+/// A provider's plan in one region, with its costs per billing unit.
+model ProviderPlan {
+  id                 String       @id @default(cuid())
+  providerCode       ProviderCode @map("provider_code")
+  provider           Provider     @relation(fields: [providerCode], references: [code])
+  /// Plan identifier in the provider's API.
+  planCode           String       @map("plan_code")
+  /// Region identifier in the provider's API.
+  regionCode         String       @map("region_code")
+  locationId         String       @map("location_id")
+  location           Location     @relation(fields: [locationId], references: [id])
+  vcpu               Int
+  ramGb              Int          @map("ram_gb")
+  diskGb             Int          @map("disk_gb")
+  billingUnit        BillingUnit  @map("billing_unit")
+  /// ISO 4217 currency of the three costs below.
+  costCurrency       String       @map("cost_currency")
+  /// Costs per billing unit (per hour or per month), in major units.
+  planCost           Decimal      @map("plan_cost") @db.Decimal(14, 6)
+  windowsLicenseCost Decimal      @default(0) @map("windows_license_cost") @db.Decimal(14, 6)
+  locationFee        Decimal      @default(0) @map("location_fee") @db.Decimal(14, 6)
+  /// Windows Server versions the provider can install, e.g. ["2022", "2025"].
+  windowsVersions    String[]     @map("windows_versions")
+  /// Set by the catalog sync (provider API says the plan is orderable).
+  available          Boolean      @default(true)
+  /// Set by an admin.
+  active             Boolean      @default(true)
+  /// Seeded example data, to be replaced by real figures.
+  isExample          Boolean      @default(false) @map("is_example")
+  lastSyncedAt       DateTime?    @map("last_synced_at")
+  createdAt          DateTime     @default(now()) @map("created_at")
+  updatedAt          DateTime     @updatedAt @map("updated_at")
+
+  quotes  Quote[]
+  servers Server[]
+
+  @@unique([providerCode, planCode, regionCode])
+  @@index([locationId, active])
+  @@map("provider_plans")
+}
+
+/// Predefined offer: minimum resources; the provider plan is chosen per city.
+model Offer {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  /// Localized texts: { fr, en }.
+  name        Json
+  description Json
+  badge       Json?
+  minVcpu     Int      @map("min_vcpu")
+  minRamGb    Int      @map("min_ram_gb")
+  minDiskGb   Int      @map("min_disk_gb")
+  highlighted Boolean  @default(false)
+  active      Boolean  @default(true)
+  sortOrder   Int      @default(0) @map("sort_order")
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  priceOverrides PriceOverride[]
+  quotes         Quote[]
+  orders         Order[]
+
+  @@map("offers")
+}
+
+model Duration {
+  id              String   @id @default(cuid())
+  days            Int      @unique
+  active          Boolean  @default(true)
+  /// Discount applied to the coefficient-based price, in percent.
+  discountPercent Decimal  @default(0) @map("discount_percent") @db.Decimal(5, 2)
+  sortOrder       Int      @default(0) @map("sort_order")
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  priceOverrides PriceOverride[]
+  quotes         Quote[]
+  orders         Order[]
+  renewals       Renewal[]
+
+  @@map("durations")
+}
+
+/// Fixed selling price forced by an admin; wins over the computed price.
+model PriceOverride {
+  id         String   @id @default(cuid())
+  offerId    String   @map("offer_id")
+  offer      Offer    @relation(fields: [offerId], references: [id], onDelete: Cascade)
+  locationId String   @map("location_id")
+  location   Location @relation(fields: [locationId], references: [id], onDelete: Cascade)
+  durationId String   @map("duration_id")
+  duration   Duration @relation(fields: [durationId], references: [id], onDelete: Cascade)
+  currency   String
+  /// Minor units.
+  amount     Int
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  @@unique([offerId, locationId, durationId, currency])
+  @@map("price_overrides")
+}
+
+/// Exchange rate: 1 unit of `base` = `rate` units of `quote`.
+model FxRate {
+  id        String   @id @default(cuid())
+  base      String
+  quote     String
+  rate      Decimal  @db.Decimal(18, 8)
+  isExample Boolean  @default(false) @map("is_example")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@unique([base, quote])
+  @@map("fx_rates")
+}
+
+/// Typed key/value settings (schemas in src/domain/settings.ts).
+model Setting {
+  key         String   @id
+  value       Json
+  isExample   Boolean  @default(false) @map("is_example")
+  updatedById String?  @map("updated_by_id")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  @@map("settings")
+}
+
+// ------------------------------------------------------------------
+// Orders, payments, servers
+// ------------------------------------------------------------------
+
+/// Order lifecycle, exactly as specified (docs/RDPFLEX_SPEC.md §7).
+enum OrderStatus {
+  draft
+  quoted
+  awaiting_payment
+  paid
+  provisioning
+  configuring
+  verifying
+  active
+  suspended
+  deleted
+  failed
+  refunded
+}
+
+/// Frozen price for a configuration, valid for a limited time.
+model Quote {
+  id             String       @id @default(cuid())
+  userId         String?      @map("user_id")
+  user           User?        @relation(fields: [userId], references: [id])
+  offerId        String?      @map("offer_id")
+  offer          Offer?       @relation(fields: [offerId], references: [id])
+  locationId     String       @map("location_id")
+  location       Location     @relation(fields: [locationId], references: [id])
+  durationId     String       @map("duration_id")
+  duration       Duration     @relation(fields: [durationId], references: [id])
+  durationDays   Int          @map("duration_days")
+  vcpu           Int
+  ramGb          Int          @map("ram_gb")
+  diskGb         Int          @map("disk_gb")
+  windowsVersion String       @map("windows_version")
+  providerPlanId String       @map("provider_plan_id")
+  providerPlan   ProviderPlan @relation(fields: [providerPlanId], references: [id])
+  currency       String
+  amount         Int
+  /// Pricing breakdown at quote time (cost, fees, margin, override).
+  pricing        Json
+  expiresAt      DateTime     @map("expires_at")
+  createdAt      DateTime     @default(now()) @map("created_at")
+
+  orders Order[]
+
+  @@map("quotes")
+}
+
+model Order {
+  id              String      @id @default(cuid())
+  /// Human-readable reference shown to the customer.
+  reference       String      @unique
+  userId          String      @map("user_id")
+  user            User        @relation(fields: [userId], references: [id])
+  quoteId         String?     @map("quote_id")
+  quote           Quote?      @relation(fields: [quoteId], references: [id])
+  status          OrderStatus @default(draft)
+  offerId         String?     @map("offer_id")
+  offer           Offer?      @relation(fields: [offerId], references: [id])
+  locationId      String      @map("location_id")
+  location        Location    @relation(fields: [locationId], references: [id])
+  durationId      String?     @map("duration_id")
+  duration        Duration?   @relation(fields: [durationId], references: [id])
+  durationDays    Int         @map("duration_days")
+  vcpu            Int
+  ramGb           Int         @map("ram_gb")
+  diskGb          Int         @map("disk_gb")
+  windowsVersion  String      @map("windows_version")
+  /// Custom RDP name chosen by the customer (also the Windows hostname).
+  serverName      String?     @map("server_name")
+  currency        String
+  amount          Int
+  /// Kept for providers and authorities (docs/RDPFLEX_SPEC.md §12).
+  customerIp      String?     @map("customer_ip")
+  userAgent       String?     @map("user_agent")
+  paymentMethod   String?     @map("payment_method")
+  termsAcceptedAt DateTime?   @map("terms_accepted_at")
+  termsVersion    String?     @map("terms_version")
+  paidAt          DateTime?   @map("paid_at")
+  /// Service end date (mirrors the active server).
+  expiresAt       DateTime?   @map("expires_at")
+  createdAt       DateTime    @default(now()) @map("created_at")
+  updatedAt       DateTime    @updatedAt @map("updated_at")
+
+  payments        Payment[]
+  servers         Server[]
+  events          ServerEvent[]
+  renewals        Renewal[]
+  emailLogs       EmailLog[]
+  apiLogs         ProviderApiLog[]
+  supportRequests SupportRequest[]
+
+  @@index([userId, status])
+  @@index([status, expiresAt])
+  @@map("orders")
+}
+
+enum PaymentStatus {
+  pending
+  succeeded
+  failed
+  expired
+  refunded
+  partially_refunded
+  disputed
+}
+
+model Payment {
+  id              String        @id @default(cuid())
+  orderId         String?       @map("order_id")
+  order           Order?        @relation(fields: [orderId], references: [id])
+  renewalId       String?       @map("renewal_id")
+  renewal         Renewal?      @relation(fields: [renewalId], references: [id])
+  /// "stripe" or "mock".
+  provider        String
+  /// Checkout session id (or equivalent).
+  providerRef     String        @map("provider_ref")
+  paymentIntentId String?       @map("payment_intent_id")
+  chargeId        String?       @map("charge_id")
+  amount          Int
+  currency        String
+  /// "card", "crypto"…
+  method          String?
+  status          PaymentStatus @default(pending)
+  refundedAmount  Int           @default(0) @map("refunded_amount")
+  /// Hosted payment page (Stripe Checkout or the simulated page).
+  checkoutUrl     String?       @map("checkout_url")
+  /// When the payment page stops accepting payments.
+  expiresAt       DateTime?     @map("expires_at")
+  failureReason   String?       @map("failure_reason")
+  disputedAt      DateTime?     @map("disputed_at")
+  createdAt       DateTime      @default(now()) @map("created_at")
+  updatedAt       DateTime      @updatedAt @map("updated_at")
+
+  @@unique([provider, providerRef])
+  @@index([paymentIntentId])
+  @@map("payments")
+}
+
+/// Every payment event received (Stripe, or the simulated provider in test
+/// mode); the primary key makes processing idempotent.
+model StripeEvent {
+  id          String    @id
+  /// "stripe" or "mock".
+  provider    String    @default("stripe")
+  type        String
+  receivedAt  DateTime  @default(now()) @map("received_at")
+  processedAt DateTime? @map("processed_at")
+  error       String?
+  payload     Json?
+
+  @@map("stripe_events")
+}
+
+enum ServerStatus {
+  creating
+  configuring
+  verifying
+  ready
+  failed
+  suspended
+  deleted
+}
+
+/// One server per delivery attempt at a provider.
+model Server {
+  id                  String       @id @default(cuid())
+  orderId             String       @map("order_id")
+  order               Order        @relation(fields: [orderId], references: [id])
+  userId              String       @map("user_id")
+  user                User         @relation(fields: [userId], references: [id])
+  providerCode        ProviderCode @map("provider_code")
+  providerPlanId      String       @map("provider_plan_id")
+  providerPlan        ProviderPlan @relation(fields: [providerPlanId], references: [id])
+  /// Server id in the provider's API.
+  providerServerId    String?      @map("provider_server_id")
+  regionCode          String       @map("region_code")
+  locationId          String       @map("location_id")
+  location            Location     @relation(fields: [locationId], references: [id])
+  attempt             Int          @default(1)
+  status              ServerStatus @default(creating)
+  hostname            String
+  ipv4                String?
+  ipv6                String?
+  rdpPort             Int          @default(3389) @map("rdp_port")
+  username            String?
+  /// AES-256-GCM, see src/lib/crypto.ts.
+  passwordEnc         String?      @map("password_enc")
+  windowsVersion      String       @map("windows_version")
+  vcpu                Int
+  ramGb               Int          @map("ram_gb")
+  diskGb              Int          @map("disk_gb")
+  billingUnit         BillingUnit  @map("billing_unit")
+  costCurrency        String       @map("cost_currency")
+  /// Actual cost per billing unit at creation time.
+  unitCost            Decimal      @map("unit_cost") @db.Decimal(14, 6)
+  /// Set once, just before the create call: a job retried after a crash never creates a second server.
+  providerRequestedAt DateTime?    @map("provider_requested_at")
+  failureReason       String?      @map("failure_reason")
+  readyAt             DateTime?    @map("ready_at")
+  expiresAt           DateTime?    @map("expires_at")
+  suspendedAt         DateTime?    @map("suspended_at")
+  deletedAt           DateTime?    @map("deleted_at")
+  createdAt           DateTime     @default(now()) @map("created_at")
+  updatedAt           DateTime     @updatedAt @map("updated_at")
+
+  events       ServerEvent[]
+  renewals     Renewal[]
+  apiLogs      ProviderApiLog[]
+  abuseReports AbuseReport[]
+
+  @@unique([orderId, attempt])
+  @@index([status, expiresAt])
+  @@index([userId])
+  @@map("servers")
+}
+
+/// Timeline of an order and its servers (status changes, payments, emails…).
+model ServerEvent {
+  id         String       @id @default(cuid())
+  orderId    String       @map("order_id")
+  order      Order        @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  serverId   String?      @map("server_id")
+  server     Server?      @relation(fields: [serverId], references: [id])
+  /// e.g. "order.status_changed", "payment.succeeded", "email.sent".
+  type       String
+  fromStatus OrderStatus? @map("from_status")
+  toStatus   OrderStatus? @map("to_status")
+  message    String?
+  data       Json?
+  /// "system", "worker", "webhook", "customer" or "admin".
+  actorType  String       @map("actor_type")
+  actorId    String?      @map("actor_id")
+  createdAt  DateTime     @default(now()) @map("created_at")
+
+  @@index([orderId, createdAt])
+  @@map("server_events")
+}
+
+/// Provider API calls, secrets masked.
+model ProviderApiLog {
+  id             String       @id @default(cuid())
+  providerCode   ProviderCode @map("provider_code")
+  orderId        String?      @map("order_id")
+  order          Order?       @relation(fields: [orderId], references: [id])
+  serverId       String?      @map("server_id")
+  server         Server?      @relation(fields: [serverId], references: [id])
+  operation      String
+  method         String
+  url            String
+  requestBody    Json?        @map("request_body")
+  responseStatus Int?         @map("response_status")
+  responseBody   Json?        @map("response_body")
+  durationMs     Int          @map("duration_ms")
+  error          String?
+  createdAt      DateTime     @default(now()) @map("created_at")
+
+  @@index([orderId])
+  @@map("provider_api_logs")
+}
+
+enum RenewalStatus {
+  pending_payment
+  paid
+  applied
+  refunded
+  expired
+}
+
+/// Extends an existing server; never goes through provisioning again.
+model Renewal {
+  id             String        @id @default(cuid())
+  orderId        String        @map("order_id")
+  order          Order         @relation(fields: [orderId], references: [id])
+  serverId       String        @map("server_id")
+  server         Server        @relation(fields: [serverId], references: [id])
+  userId         String        @map("user_id")
+  user           User          @relation(fields: [userId], references: [id])
+  durationId     String?       @map("duration_id")
+  duration       Duration?     @relation(fields: [durationId], references: [id])
+  durationDays   Int           @map("duration_days")
+  currency       String
+  amount         Int
+  status         RenewalStatus @default(pending_payment)
+  previousExpiry DateTime?     @map("previous_expiry")
+  newExpiry      DateTime?     @map("new_expiry")
+  createdAt      DateTime      @default(now()) @map("created_at")
+  updatedAt      DateTime      @updatedAt @map("updated_at")
+
+  payments Payment[]
+
+  @@map("renewals")
+}
+
+// ------------------------------------------------------------------
+// Emails, abuse, audit
+// ------------------------------------------------------------------
+
+model EmailLog {
+  id                String   @id @default(cuid())
+  userId            String?  @map("user_id")
+  orderId           String?  @map("order_id")
+  order             Order?   @relation(fields: [orderId], references: [id])
+  to                String
+  template          String
+  subject           String
+  /// "sent", "logged" (console transport) or "failed".
+  status            String
+  providerMessageId String?  @map("provider_message_id")
+  error             String?
+  createdAt         DateTime @default(now()) @map("created_at")
+
+  @@index([orderId])
+  @@map("email_logs")
+}
+
+model AbuseReport {
+  id            String   @id @default(cuid())
+  serverId      String?  @map("server_id")
+  server        Server?  @relation(fields: [serverId], references: [id])
+  reportedIp    String?  @map("reported_ip")
+  /// "email", "form" or "provider".
+  source        String
+  reporterEmail String?  @map("reporter_email")
+  description   String
+  /// "open", "actioned" or "dismissed".
+  status        String   @default("open")
+  handledById   String?  @map("handled_by_id")
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
+
+  @@map("abuse_reports")
+}
+
+/// Message sent from the customer space, optionally about one RDP.
+model SupportRequest {
+  id          String   @id @default(cuid())
+  userId      String   @map("user_id")
+  user        User     @relation(fields: [userId], references: [id])
+  orderId     String?  @map("order_id")
+  order       Order?   @relation(fields: [orderId], references: [id])
+  subject     String
+  message     String
+  /// "open" or "closed".
+  status      String   @default("open")
+  handledById String?  @map("handled_by_id")
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  @@index([status, createdAt])
+  @@map("support_requests")
+}
+
+/// Technical status written by the background processes (e.g. "worker.heartbeat").
+model SystemStatus {
+  key       String   @id
+  value     Json
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("system_status")
+}
+
+/// Who did what, when, on which object. Append-only.
+model AuditLog {
+  id         String   @id @default(cuid())
+  actorId    String?  @map("actor_id")
+  actor      User?    @relation(fields: [actorId], references: [id])
+  actorEmail String?  @map("actor_email")
+  actorRole  String?  @map("actor_role")
+  /// e.g. "offer.update", "settings.update", "provider.disable".
+  action     String
+  entityType String   @map("entity_type")
+  entityId   String?  @map("entity_id")
+  before     Json?
+  after      Json?
+  reason     String?
+  ip         String?
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  @@index([entityType, entityId])
+  @@index([createdAt])
+  @@map("audit_logs")
+}

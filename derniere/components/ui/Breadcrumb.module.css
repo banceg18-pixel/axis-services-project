@@ -1,0 +1,25 @@
+.breadcrumb {
+  font: var(--p--x-small);
+  color: var(--grijs-700);
+}
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+.breadcrumb a {
+  color: inherit;
+}
+.breadcrumb a:hover {
+  color: var(--lichtblauw);
+  text-decoration: underline;
+}
+.breadcrumb [aria-current='page'] {
+  color: var(--gwk-blauw);
+  font-weight: 700;
+}
+.sep {
+  color: var(--grijs-500);
+  margin-left: 0.35rem;
+}

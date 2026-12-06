@@ -1,0 +1,32 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+.card {
+  border: 1px solid var(--grijs-300);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: var(--default-animation);
+}
+.card:hover {
+  border-color: var(--lichtblauw);
+  box-shadow: var(--shadow-card);
+}
+.title {
+  font: var(--h--x-small);
+}
+.title a:hover { color: var(--lichtblauw); }
+.excerpt {
+  font: var(--p--small);
+  color: var(--grijs-900);
+  flex: 1;
+}
+.more {
+  color: var(--lichtblauw);
+  font-weight: 700;
+}
+@media (max-width: 767px) { .grid { grid-template-columns: 1fr; } }

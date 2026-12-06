@@ -1,0 +1,237 @@
+{
+  "select_language": "Sprache wählen",
+  "landing": {
+    "top_bar": "Der Studienkredit, der Ihr Studium finanziert – ohne persönliche Bürgschaft.",
+    "sticky_cta": "Meinen Kredit beantragen",
+    "objectif_modal_title": "Welche Art von Studienkredit möchten Sie?",
+    "min_payment_label": "Ab",
+    "min_payment_suffix": "/Monat",
+    "taeg_label": "Fester eff. Jahreszins",
+    "taeg_desc": "Fester effektiver Jahreszins, ohne optionale Versicherung. Unverbindliches Beispiel.",
+    "pillars_title": "Ein Kredit für jedes Projekt.",
+    "pillar_cta": "Kredit beantragen",
+    "pillar_travaux_title": "Studiengebühren",
+    "pillar_travaux_desc": "Finanziere deine Studien- und Einschreibegebühren, ohne auf familiäre Hilfe zu warten.",
+    "pillar_auto_title": "Studentenwohnheim",
+    "pillar_auto_desc": "Kaution, erste Miete, Einzug: eine Starthilfe für einen sorgenfreien Beginn.",
+    "pillar_tresorerie_title": "Laptop & Material",
+    "pillar_tresorerie_desc": "Computer, Material oder Ausrüstung für dein Studium.",
+    "pillar_vacances_title": "Führerschein",
+    "pillar_vacances_desc": "Finanziere deinen Führerschein für mehr Unabhängigkeit während des Studiums.",
+    "how_title": "Eine Finanzierung, die auf den studentischen Alltag zugeschnitten ist.",
+    "step1_title": "Für Studierende gemacht",
+    "step1_text": "Ein Produkt für die Ausgaben rund um Ihr Studium.",
+    "step2_title": "Ohne persönliche Bürgschaft",
+    "step2_text": "Im Rahmen des Angebots wird keine persönliche Bürgschaft verlangt, vorbehaltlich der geltenden Bedingungen.",
+    "step3_title": "Klar erklärte Konditionen",
+    "step3_text": "Betrag, Laufzeit, Zinssatz, Gesamtkosten und Rückzahlung müssen vor jeder Entscheidung verständlich sein.",
+    "step4_title": "Schnelle Antwort",
+    "step4_text": "Eine erste Rückmeldung innerhalb von 24 Werkstunden nach Ihrer Anfrage, damit Sie ohne Wartezeit vorankommen.",
+    "how_bottom_title": "Ein Kredit bleibt eine finanzielle Verpflichtung.",
+    "how_bottom_text": "Prüfen Sie vor der Verpflichtung den geliehenen Betrag, den Zinssatz, die Gesamtkosten, die Laufzeit, die monatlichen Raten und die Rückzahlungsbedingungen. Leihen Sie sich nur, was Sie zurückzahlen können.",
+    "reviews_title": "Bewertungen & Kommentare",
+    "footer_legal": "Impressum",
+    "footer_privacy": "Datenschutz",
+    "review_0_name": "Camille R.",
+    "review_0_text": "«Dank ihnen konnte ich meine Studiengebühren zahlen, ohne auf meine Eltern zu warten. Antrag in einer Woche bearbeitet, toller Berater.»",
+    "review_1_name": "Thomas D.",
+    "review_1_text": "«Als Student ohne Bürgen dachte ich, niemand würde meinen Antrag annehmen. StudCredit hat in wenigen Tagen zugesagt, ganz unkompliziert.»",
+    "review_2_name": "Hakim B.",
+    "review_2_text": "«Ich habe mein Auslandsjahr finanziert, ohne dass meine Eltern bürgen mussten. Einfach, schnell und transparent von Anfang bis Ende.»",
+    "review_3_name": "Sophie M.",
+    "review_3_text": "«Der Simulator hat mir sofort eine klare Vorstellung gegeben. Der Berater hat den Rest erledigt, fast mühelos meinerseits.»",
+    "review_4_name": "Jules P.",
+    "review_4_text": "«Von meiner gewohnten Studentenbank abgelehnt, bei ihnen in 3 Wochen angenommen, zu einem viel besseren Zinssatz. Danke.»",
+    "review_5_name": "Aïcha D.",
+    "review_5_text": "«Das Kundenportal ist wirklich gut gemacht. Ich weiß immer genau, wo mein Antrag steht, kein ständiges Nachfragen per E-Mail nötig.»"
+  },
+  "simulator": {
+    "title": "Simulieren Sie Ihren Studienkredit",
+    "project_type": "Projektart",
+    "project_placeholder": "Kreditweck auswählen",
+    "amount": "Gewünschter Betrag",
+    "duration": "Rückzahlungsdauer",
+    "duration_months": "{{n}} Monate",
+    "duration_years": "{{n}} Jahre",
+    "cta_continue": "Weiter",
+    "cta_loading": "Vorbereitung…",
+    "motifs": {
+      "travaux": "Studiengebühren",
+      "auto": "Studentenwohnheim",
+      "tresorerie": "Laptop & Material",
+      "vacances": "Führerschein",
+      "autre": "Anderes Studienprojekt"
+    }
+  },
+  "form": {
+    "continue": "Weiter",
+    "back": "Zurück",
+    "submit": "Meinen Antrag einreichen",
+    "processing": "Verarbeitung…"
+  },
+  "form_steps": {
+    "prequal": "Vorqualifikation",
+    "identite": "Persönliche Daten",
+    "situation": "Finanzielle Situation",
+    "projet": "Ihr Projekt",
+    "documents": "Nachweise"
+  },
+  "prequal": {
+    "pro_status": "Beschäftigungsstatus",
+    "housing_status": "Aktueller Wohnstatus",
+    "income": "Monatliches Nettoeinkommen (vor Steuern)",
+    "charges": "Monatliche Ausgaben (laufende Kredite)",
+    "pro_options": {
+      "cdi": "Festangestellter / Beamter",
+      "cdd": "Befristet / Zeitarbeit",
+      "independant": "Selbstständig / Unternehmer",
+      "retraite": "Rentner",
+      "autre": "Sonstiges"
+    },
+    "housing_options": {
+      "proprietaire": "Eigentümer",
+      "locataire": "Mieter",
+      "heberge": "Kostenlos untergebracht"
+    }
+  },
+  "identite": {
+    "identity_card": "Identität",
+    "validate_section": "Bestätigen",
+    "contact_card": "Kontaktdaten",
+    "address_card": "Wohnanschrift",
+    "civility": "Anrede",
+    "select": "Auswählen",
+    "firstname": "Vorname",
+    "lastname": "Nachname",
+    "birthdate": "Geburtsdatum",
+    "birthplace": "Geburtsort",
+    "birthplace_placeholder": "Geburtsstadt",
+    "email": "E-Mail-Adresse",
+    "phone": "Telefonnummer",
+    "address": "Adresse",
+    "address_placeholder": "Musterstraße 12",
+    "zipcode": "Postleitzahl",
+    "city": "Stadt",
+    "city_placeholder": "Berlin",
+    "civility_options": {
+      "M.": "Herr",
+      "Mme": "Frau"
+    }
+  },
+  "situation": {
+    "info_title": "Gut zu wissen",
+    "info_body": "Diese Informationen helfen uns, Ihre Rückzahlungsfähigkeit sicher zu analysieren.",
+    "employer": "Arbeitgeber",
+    "employer_placeholder": "Firmenname",
+    "seniority": "Betriebszugehörigkeit",
+    "seniority_current": "Betriebszugehörigkeit in aktueller Situation",
+    "housing": "Wohnstatus",
+    "anciennete_options": {
+      "moins6mois": "Weniger als 6 Monate",
+      "6a12mois": "6 bis 12 Monate",
+      "1a3ans": "1 bis 3 Jahre",
+      "3a5ans": "3 bis 5 Jahre",
+      "plus5ans": "Mehr als 5 Jahre"
+    },
+    "housing_options": {
+      "proprietaire": "Eigentümer",
+      "locataire": "Mieter",
+      "heberge": "Kostenlos untergebracht"
+    }
+  },
+  "projet": {
+    "simulation_title": "Gewählte Simulation",
+    "amount": "Betrag",
+    "duration": "Laufzeit",
+    "monthly": "Monatliche Rate",
+    "credit_cost": "Gesamtkreditkosten",
+    "motif_label": "Kreditzweck",
+    "motifs": {
+      "travaux": "Studiengebühren",
+      "auto": "Studentenwohnheim",
+      "tresorerie": "Laptop & Material",
+      "vacances": "Führerschein",
+      "autre": "Anderes Studienprojekt"
+    }
+  },
+  "documents": {
+    "intro": "Um die Prüfung Ihrer Unterlagen abzuschließen, senden Sie uns bitte die folgenden Dokumente.",
+    "security_title": "Bankensicherheit garantiert",
+    "security_body": "Ihre Dokumente sind Ende-zu-Ende verschlüsselt und nur für autorisiertes Personal zugänglich.",
+    "id_type_label": "Art des Ausweisdokuments",
+    "verified": "Geprüft",
+    "replace": "Ersetzen",
+    "drag_drop": "Dokument hier ablegen",
+    "browse": "Dateien durchsuchen",
+    "file_hint": "PDF, JPG, PNG · Max. 10 MB",
+    "school_title": "Immatrikulationsbescheinigung",
+    "school_subtitle": "Nicht älter als 3 Monate, sie belegt Ihren Studierendenstatus.",
+    "id_title": "Ausweisdokument",
+    "id_subtitle": "Personalausweis, Reisepass oder Aufenthaltserlaubnis.",
+    "residence_title": "Wohnsitznachweis",
+    "residence_subtitle": "Nicht älter als 3 Monate, auf Ihren Namen.",
+    "residence_tooltip": "Strom- oder Internetrechnung, Mietvertrag, Wohnsitzbescheinigung oder ein anderes Dokument, das Ihre Wohnadresse belegt.",
+    "id_types": {
+      "cni": "Personalausweis",
+      "passeport": "Reisepass",
+      "titre_sejour": "Aufenthaltserlaubnis"
+    },
+    "consent_title": "Zustimmung & Validierung",
+    "consent1": "Ich bestätige die Richtigkeit der gemachten Angaben.",
+    "consent2": "Ich akzeptiere die Allgemeinen Geschäftsbedingungen und die Datenschutzrichtlinie von {{brand}}.",
+    "consent3": "Ich stimme der Verwendung meiner Daten zur Bearbeitung meines Antrags zu (DSGVO).",
+    "privacy_policy": "Datenschutzrichtlinie lesen"
+  },
+  "success_popup": {
+    "title": "Ihr Antrag wurde erfolgreich erstellt",
+    "body": "Sie müssen jetzt nur noch Ihr E-Mail-Postfach überprüfen, um alle Informationen zu Ihrem Antrag zu erhalten.",
+    "cta": "Ok"
+  },
+  "otp": {
+    "title": "Sicherheitsüberprüfung",
+    "email_fallback": "Ihre E-Mail-Adresse",
+    "subtitle1": "Ein Bestätigungscode wurde gesendet an",
+    "subtitle2": "Geben Sie ihn unten ein, um Ihre Anfrage zu bestätigen.",
+    "error_send": "Code konnte nicht gesendet werden.",
+    "resend_success": "Ein neuer Code wurde gesendet.",
+    "error_resend": "Erneutes Senden fehlgeschlagen.",
+    "validating": "Wird überprüft...",
+    "validate_button": "Code bestätigen",
+    "resend_button": "Code per E-Mail erneut senden"
+  },
+  "loading": {
+    "title": "Ihre Akte wird analysiert...",
+    "subtitle": "Unsere Tools überprüfen Ihre Dokumente sicher. Dies dauert weniger als eine Minute.",
+    "step_id": "Identitätsprüfung",
+    "step_rib": "Analyse Ihres Wohnsitznachweises",
+    "step_profile": "Profilauswertung",
+    "step_confirm": "Bestätigung senden"
+  },
+  "success": {
+    "title": "Ihr Antrag wurde eingereicht",
+    "next_steps": "Nächste Schritte",
+    "timeline_verif_title": "Unterlagenprüfung",
+    "timeline_verif_desc": "Wir prüfen Ihre Dokumente auf Vollständigkeit.",
+    "timeline_analysis_title": "Finanzanalyse",
+    "timeline_analysis_desc": "Detaillierte Prüfung Ihrer Kreditfähigkeit.",
+    "timeline_contact_title": "Beratungsgespräch",
+    "timeline_contact_desc": "Ein persönlicher Berater kontaktiert Sie zur Validierung.",
+    "timeline_decision_title": "Entscheidung & Auszahlung",
+    "timeline_decision_desc": "Vertragserstellung und Banküberweisung auf Ihr Konto.",
+    "amount": "Betrag",
+    "duration": "Laufzeit",
+    "monthly": "Rate",
+    "confirmation_sent": "Bestätigung gesendet an",
+    "dossier_number": "Antragsnummer",
+    "home": "Zurück zur Startseite"
+  },
+  "app": {
+    "motif_required": "Grund erforderlich",
+    "error_session": "Sitzung abgelaufen. Bitte starten Sie von vorne.",
+    "not_found_title": "Seite nicht gefunden",
+    "not_found_body": "Dieser Pfad existiert nicht oder Ihre Sitzung ist abgelaufen.",
+    "home_button": "Zurück zur Startseite",
+    "error_network": "Verbindung zum Server fehlgeschlagen. Überprüfen Sie Ihre Verbindung.",
+    "loading": "Wird geladen..."
+  }
+}

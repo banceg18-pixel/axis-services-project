@@ -1,0 +1,152 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 26px;
+  min-height: 40px;
+  padding: 0 18px 0 6px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--fg-muted);
+}
+.badgeIcon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--k-carbon-2);
+  color: var(--accent);
+}
+.badge[data-kind="loading"] .badgeIcon {
+  animation: spin 1.6s linear infinite;
+}
+.badge[data-kind="paid"] {
+  border-color: rgba(242, 106, 27, 0.5);
+  color: var(--fg);
+}
+.badge[data-kind="paid"] .badgeIcon {
+  background: var(--k-ember);
+  color: var(--k-night);
+  animation: pop 0.7s var(--ease-out) both;
+}
+
+.next {
+  max-width: calc(1120px + 2 * var(--gutter));
+  margin-inline: auto;
+  padding: 88px var(--gutter) 64px;
+}
+
+.heading {
+  font-size: 36px;
+  line-height: 1.15;
+  font-weight: 900;
+  letter-spacing: -0.035em;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.step {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: 30px 28px;
+  border-radius: 28px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  counter-increment: step;
+}
+.step::after {
+  content: "0" counter(step);
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  font-size: 30px;
+  line-height: 1;
+  font-weight: 900;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--accent);
+}
+.step h3 {
+  margin-top: 14px;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+.step p {
+  color: var(--fg-muted);
+}
+
+.stepIcon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: #fff1e8;
+  color: var(--k-ember-deep);
+}
+
+.spacer {
+  height: 88px;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .badge[data-kind] .badgeIcon {
+    animation: none;
+  }
+}
+
+@media (max-width: 899.98px) {
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .next {
+    padding-top: 48px;
+    padding-bottom: 40px;
+  }
+  .heading {
+    font-size: 26px;
+  }
+  .step {
+    padding: 24px 22px;
+    border-radius: 22px;
+  }
+  .step::after {
+    top: 24px;
+    right: 22px;
+    font-size: 24px;
+  }
+  .spacer {
+    height: 48px;
+  }
+}

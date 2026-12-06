@@ -1,0 +1,44 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.center {
+  align-items: center;
+  text-align: center;
+}
+
+.left {
+  align-items: flex-start;
+  text-align: left;
+  margin-inline: 0;
+}
+
+.eyebrow {
+  margin-bottom: 8px;
+}
+
+.title {
+  margin: 0;
+}
+
+.large {
+  font-weight: 800;
+  font-size: var(--fs-display);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  color: var(--fg);
+}
+
+.text {
+  max-width: 780px;
+}
+
+@media (max-width: 767.98px) {
+  .header {
+    gap: 14px;
+  }
+}

@@ -1,0 +1,537 @@
+openapi: 3.1.0
+info:
+  title: API Kassa
+  version: 1.0.0-mvp
+  summary: Paiements USDT TRC-20 (TRON) non custodiaux pour commerçants.
+  description: |
+    API REST publique de Kassa (`/api/v1`). Le client paie directement l'adresse TRON du commerçant ;
+    Kassa crée les demandes de paiement, vérifie les transactions sur la blockchain et notifie le
+    commerçant. **Statut : MVP en développement — à valider avant production.**
+
+    ## Authentification
+    Chaque requête porte une clé API : `Authorization: Bearer kssa_{test|live}_{préfixe8}_{secret32}`.
+    - Les clés `kssa_test_…` n'agissent que sur les données de test (transferts simulés), les clés
+      `kssa_live_…` que sur TRON Mainnet. Le mode est déterminé par la clé, jamais par la requête.
+    - La clé complète n'est affichée qu'une fois, à sa création (espace Développeurs). Kassa n'en conserve
+      qu'une empreinte SHA-256.
+    - Chaque clé a des permissions (scopes) : `payment_requests:read`, `payment_requests:write`,
+      `transactions:read`, `invoices:read`, `fees:read`, `webhooks:read`, `webhooks:write`.
+    - Un compte suspendu garde l'accès en lecture ; les écritures renvoient `403 business_suspended`.
+
+    ## Limitation du débit
+    100 requêtes par minute et par clé. En-têtes `X-RateLimit-Limit`, `X-RateLimit-Remaining` ;
+    au-delà : `429` avec `Retry-After` (secondes).
+
+    ## Idempotence
+    `POST /payment-requests` exige l'en-tête `Idempotency-Key` (≤ 255 caractères, par exemple l'identifiant
+    de votre commande). Pendant 24 h :
+    - même clé + même corps → la réponse d'origine est renvoyée telle quelle, avec `Idempotent-Replayed: true` ;
+    - même clé + corps différent → `409 idempotency_conflict` ;
+    - requête d'origine encore en cours → `409 request_in_progress` (réessayez plus tard).
+    Les erreurs serveur (5xx) ne sont pas mémorisées : la même clé peut être réutilisée.
+
+    ## Montants
+    Tous les montants sont des **chaînes** : `{"amount": "100.004200", "amount_units": "100004200"}`
+    (1 USDT = 1 000 000 unités). N'utilisez jamais de nombres flottants pour les calculer.
+
+    ## Erreurs
+    ```json
+    {"error": {"type": "invalid_request_error", "code": "validation_failed", "message": "…", "param": "amount"},
+     "errors": {"amount": ["…"]}, "request_id": "req_01j…"}
+    ```
+    Types : `invalid_request_error` (400, 404, 409, 422), `authentication_error` (401),
+    `permission_error` (403), `rate_limit_error` (429), `api_error` (5xx). Communiquez `request_id`
+    (aussi dans l'en-tête `X-Request-Id`) au support.
+
+    ## Webhooks
+    Voir la section `webhooks` : événements, format, signature et nouvelles tentatives.
+servers:
+  - url: https://{domaine}/api/v1
+    variables:
+      domaine:
+        default: api.kassa.example
+        description: Domaine de votre instance Kassa (à configurer ; le domaine d'exemple n'est pas actif).
+security:
+  - apiKey: []
+tags:
+  - name: Demandes de paiement
+  - name: Transactions
+  - name: Commissions et factures
+  - name: Webhooks
+
+paths:
+  /payment-requests:
+    post:
+      tags: [Demandes de paiement]
+      summary: Créer une demande de paiement
+      description: |
+        Requiert `payment_requests:write` et l'en-tête `Idempotency-Key`. La demande est rattachée au
+        compte de la clé et à son adresse de réception principale vérifiée. Le montant attendu
+        (`amount_expected`) peut comporter un petit suffixe unique (≤ 0,0999 USDT) qui permet d'identifier
+        le transfert : le client doit envoyer exactement ce montant.
+      operationId: createPaymentRequest
+      parameters:
+        - $ref: '#/components/parameters/IdempotencyKey'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/PaymentRequestCreate' }
+            example:
+              amount: "120.50"
+              merchant_order_ref: "CMD-10482"
+              description: "Commande 10482"
+              expires_in_minutes: 30
+              return_url: "https://boutique.example/commande/10482"
+              metadata: { customer_id: "c_981" }
+      responses:
+        '201':
+          description: Demande créée.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { $ref: '#/components/schemas/PaymentRequest' }
+        '400': { $ref: '#/components/responses/Error' }
+        '401': { $ref: '#/components/responses/Error' }
+        '403': { $ref: '#/components/responses/Error' }
+        '409': { $ref: '#/components/responses/Error' }
+        '422': { $ref: '#/components/responses/Error' }
+        '429': { $ref: '#/components/responses/Error' }
+    get:
+      tags: [Demandes de paiement]
+      summary: Lister les demandes de paiement
+      description: Requiert `payment_requests:read`. Trié du plus récent au plus ancien, paginé.
+      operationId: listPaymentRequests
+      parameters:
+        - { name: status, in: query, schema: { $ref: '#/components/schemas/PaymentStatus' } }
+        - { name: page, in: query, schema: { type: integer, minimum: 1 } }
+      responses:
+        '200':
+          description: Liste paginée.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { type: array, items: { $ref: '#/components/schemas/PaymentRequest' } }
+                  meta: { $ref: '#/components/schemas/PageMeta' }
+        '401': { $ref: '#/components/responses/Error' }
+  /payment-requests/{id}:
+    get:
+      tags: [Demandes de paiement]
+      summary: Consulter une demande de paiement
+      description: Requiert `payment_requests:read`. Le statut renvoyé est la seule source de vérité.
+      operationId: getPaymentRequest
+      parameters: [{ $ref: '#/components/parameters/Id' }]
+      responses:
+        '200':
+          description: La demande.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { $ref: '#/components/schemas/PaymentRequest' }
+        '404': { $ref: '#/components/responses/Error' }
+  /payment-requests/{id}/cancel:
+    post:
+      tags: [Demandes de paiement]
+      summary: Annuler une demande sans paiement reçu
+      description: Requiert `payment_requests:write`. Impossible dès qu'un transfert a été rattaché.
+      operationId: cancelPaymentRequest
+      parameters: [{ $ref: '#/components/parameters/Id' }]
+      responses:
+        '200':
+          description: Demande annulée.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { $ref: '#/components/schemas/PaymentRequest' }
+        '409': { $ref: '#/components/responses/Error' }
+  /transactions:
+    get:
+      tags: [Transactions]
+      summary: Lister les transferts blockchain vérifiés
+      description: |
+        Requiert `transactions:read`. Transferts USDT TRC-20 reçus sur vos adresses et vérifiés par Kassa
+        auprès du fournisseur blockchain. En mode test, uniquement des transferts simulés (`is_simulated: true`).
+      operationId: listTransactions
+      responses:
+        '200':
+          description: Liste paginée.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { type: array, items: { $ref: '#/components/schemas/Transfer' } }
+                  meta: { $ref: '#/components/schemas/PageMeta' }
+  /fees:
+    get:
+      tags: [Commissions et factures]
+      summary: Lister les écritures de commission
+      description: |
+        Registre des commissions dues à Kassa (une écriture par paiement confirmé, plus les corrections
+        tracées). Ce sont des montants calculés, distincts des montants reçus sur la blockchain.
+        Permission requise à l'implémentation actuelle : `invoices:read`.
+      operationId: listFees
+      responses:
+        '200':
+          description: Liste paginée.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { type: array, items: { $ref: '#/components/schemas/FeeEntry' } }
+  /invoices:
+    get:
+      tags: [Commissions et factures]
+      summary: Lister les factures de commission
+      description: Requiert `invoices:read`.
+      operationId: listInvoices
+      responses:
+        '200':
+          description: Liste paginée.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { type: array, items: { $ref: '#/components/schemas/Invoice' } }
+  /invoices/{id}:
+    get:
+      tags: [Commissions et factures]
+      summary: Consulter une facture (lignes et règlements)
+      description: Requiert `invoices:read`.
+      operationId: getInvoice
+      parameters: [{ $ref: '#/components/parameters/Id' }]
+      responses:
+        '200':
+          description: La facture.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { $ref: '#/components/schemas/Invoice' }
+        '404': { $ref: '#/components/responses/Error' }
+  /webhook-endpoints:
+    get:
+      tags: [Webhooks]
+      summary: Lister les points de terminaison
+      description: Requiert `webhooks:read`. Seuls ceux du mode de la clé sont renvoyés.
+      operationId: listWebhookEndpoints
+      responses:
+        '200':
+          description: Liste.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { type: array, items: { $ref: '#/components/schemas/WebhookEndpoint' } }
+    post:
+      tags: [Webhooks]
+      summary: Créer un point de terminaison
+      description: |
+        Requiert `webhooks:write`. URL HTTPS obligatoire (HTTP accepté uniquement pour `localhost` en mode
+        test, hors production). Les adresses de réseaux privés ou réservés sont refusées en production.
+        Le `secret` (`whsec_…`) n'est renvoyé qu'une fois : conservez-le pour vérifier les signatures.
+      operationId: createWebhookEndpoint
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [url, events]
+              properties:
+                url: { type: string, format: uri, maxLength: 2048 }
+                events: { type: array, minItems: 1, items: { $ref: '#/components/schemas/EventType' } }
+      responses:
+        '201':
+          description: Créé.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { $ref: '#/components/schemas/WebhookEndpoint' }
+                  secret: { type: string, example: whsec_… }
+        '422': { $ref: '#/components/responses/Error' }
+  /webhook-endpoints/{id}:
+    get:
+      tags: [Webhooks]
+      summary: Consulter un point de terminaison
+      operationId: getWebhookEndpoint
+      parameters: [{ $ref: '#/components/parameters/Id' }]
+      responses:
+        '200':
+          description: Le point de terminaison.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { $ref: '#/components/schemas/WebhookEndpoint' }
+    delete:
+      tags: [Webhooks]
+      summary: Désactiver un point de terminaison
+      description: L'historique des livraisons est conservé.
+      operationId: deleteWebhookEndpoint
+      parameters: [{ $ref: '#/components/parameters/Id' }]
+      responses:
+        '200':
+          description: Désactivé (`status: disabled`).
+
+webhooks:
+  paymentEvent:
+    post:
+      summary: Événement de paiement ou de facture
+      description: |
+        Kassa envoie un `POST` JSON à chaque point de terminaison actif **du même mode**, abonné au type.
+
+        **En-têtes**
+        - `Kassa-Event-Id` : identifiant unique (`evt_…`), identique pour toutes les tentatives.
+        - `Kassa-Timestamp` : horodatage Unix de la tentative.
+        - `Kassa-Signature` : `t={horodatage},v1={hex HMAC-SHA256(secret, "{horodatage}.{corps brut}")}`.
+          Pendant une rotation de secret, plusieurs `v1=` peuvent être présents.
+
+        **Traitement attendu**
+        1. Vérifiez la signature sur le corps **brut** (avant tout décodage JSON), en temps constant.
+        2. Refusez un horodatage écarté de plus de 5 minutes (protection contre le rejeu).
+        3. Dédupliquez sur `Kassa-Event-Id` : un même événement peut arriver plusieurs fois.
+        4. Répondez `2xx` en moins de 10 s, puis traitez de manière asynchrone.
+        5. Ne considérez une commande payée qu'à la réception de `payment.confirmed` (ou en consultant
+           `GET /payment-requests/{id}`). `payment.detected` ne signifie **pas** que le paiement est définitif.
+
+        **Nouvelles tentatives** : après une réponse non-2xx, un délai d'attente ou une erreur réseau,
+        nouvelles tentatives après 1 min, 5 min, 30 min, 2 h, 6 h, 12 h et 24 h. Les redirections ne sont
+        pas suivies. Après 72 h d'échecs consécutifs, le point de terminaison est désactivé et vous êtes
+        prévenu ; réactivez-le depuis l'espace Développeurs.
+
+        **Vérification — PHP**
+        ```php
+        $body = file_get_contents('php://input');
+        $header = $_SERVER['HTTP_KASSA_SIGNATURE'] ?? '';
+        parse_str(str_replace(',', '&', $header), $parts); // t=…&v1=… (un seul v1 retenu ici)
+        $expected = hash_hmac('sha256', $parts['t'].'.'.$body, getenv('KASSA_WEBHOOK_SECRET'));
+        $valid = isset($parts['v1']) && hash_equals($expected, $parts['v1']) && abs(time() - (int) $parts['t']) <= 300;
+        if (! $valid) { http_response_code(400); exit; }
+        ```
+        (Avec plusieurs `v1=`, comparez chacun ; dans une application Laravel utilisant ce code source,
+        `App\Domain\Webhooks\WebhookSignature::verify($body, $header, $secret)` le fait.)
+
+        **Vérification — Node.js**
+        ```js
+        import crypto from 'node:crypto';
+        function verify(rawBody, header, secret, tolerance = 300) {
+          const parts = header.split(',').map((p) => p.split('='));
+          const t = Number(parts.find(([k]) => k === 't')?.[1]);
+          const sigs = parts.filter(([k]) => k === 'v1').map(([, v]) => v);
+          if (!t || Math.abs(Date.now() / 1000 - t) > tolerance) return false;
+          const expected = crypto.createHmac('sha256', secret).update(`${t}.${rawBody}`).digest('hex');
+          return sigs.some((s) => s.length === expected.length &&
+            crypto.timingSafeEqual(Buffer.from(s), Buffer.from(expected)));
+        }
+        ```
+      requestBody:
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/Event' }
+      responses:
+        '200':
+          description: Accusé de réception (tout code 2xx).
+
+components:
+  securitySchemes:
+    apiKey:
+      type: http
+      scheme: bearer
+      bearerFormat: kssa_{mode}_{prefix}_{secret}
+  parameters:
+    Id:
+      name: id
+      in: path
+      required: true
+      schema: { type: string, description: ULID }
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      schema: { type: string, maxLength: 255 }
+  responses:
+    Error:
+      description: Erreur.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+  schemas:
+    Money:
+      type: object
+      required: [amount, amount_units]
+      properties:
+        amount: { type: string, example: "100.004200", description: Montant décimal en USDT. }
+        amount_units: { type: string, example: "100004200", description: Unités de base (10^-6 USDT). }
+    PaymentStatus:
+      type: string
+      enum: [created, pending, detected, confirming, confirmed, underpaid, overpaid, expired, failed, cancelled, review_required]
+      description: |
+        `detected`/`confirming` ne sont pas définitifs. `confirmed` = transaction dans un bloc irréversible
+        (solidifié) et montant conforme. `review_required` = vérification manuelle par Kassa
+        (ambiguïté, paiement tardif…). Un paiement reçu après expiration n'est jamais ignoré.
+    PaymentRequestCreate:
+      type: object
+      required: [amount]
+      properties:
+        amount: { type: string, pattern: '^\d{1,7}([.,]\d{1,6})?$', description: Montant demandé en USDT (chaîne). }
+        merchant_order_ref: { type: string, maxLength: 255 }
+        description: { type: string, maxLength: 500 }
+        expires_in_minutes: { type: integer, minimum: 5, maximum: 10080 }
+        return_url: { type: string, format: uri, maxLength: 2048 }
+        metadata:
+          type: object
+          maxProperties: 20
+          description: Métadonnées non sensibles (clés ≤ 40 caractères, valeurs scalaires ≤ 500 caractères).
+          additionalProperties: { type: [string, number, boolean, 'null'] }
+    PaymentRequest:
+      type: object
+      properties:
+        id: { type: string }
+        object: { const: payment_request }
+        reference: { type: string, description: Référence publique non devinable (page /pay/{reference}). }
+        mode: { type: string, enum: [test, live] }
+        status: { $ref: '#/components/schemas/PaymentStatus' }
+        merchant_order_ref: { type: [string, 'null'] }
+        description: { type: [string, 'null'] }
+        amount_requested: { $ref: '#/components/schemas/Money' }
+        amount_expected: { $ref: '#/components/schemas/Money' }
+        amount_received: { $ref: '#/components/schemas/Money' }
+        currency: { const: USDT }
+        network: { const: tron-trc20 }
+        receiving_address: { type: string, description: Adresse TRON du commerçant. }
+        hosted_url: { type: string, format: uri }
+        return_url: { type: [string, 'null'] }
+        metadata: { type: object }
+        tx_hashes: { type: array, items: { type: string } }
+        fee: { oneOf: [{ $ref: '#/components/schemas/Money' }, { type: 'null' }] }
+        expires_at: { type: string, format: date-time }
+        late_payment_watch_until: { type: string, format: date-time }
+        detected_at: { type: [string, 'null'], format: date-time }
+        confirmed_at: { type: [string, 'null'], format: date-time }
+    Transfer:
+      type: object
+      properties:
+        id: { type: string }
+        object: { const: transfer }
+        network: { type: string }
+        token: { type: string, enum: [USDT, TRX] }
+        tx_hash: { type: string }
+        log_index: { type: integer }
+        from_address: { type: string }
+        to_address: { type: string }
+        amount: { $ref: '#/components/schemas/Money' }
+        block_number: { type: [integer, 'null'] }
+        block_timestamp: { type: [string, 'null'], format: date-time }
+        status: { type: string, enum: [success, reverted] }
+        finality: { type: string, enum: [seen, included, solidified] }
+        is_simulated: { type: boolean }
+        payment_request_id: { type: [string, 'null'] }
+    FeeEntry:
+      type: object
+      properties:
+        id: { type: string }
+        object: { const: fee_entry }
+        type: { type: string, enum: [fee, reversal, adjustment] }
+        mode: { type: string, enum: [test, live] }
+        amount: { $ref: '#/components/schemas/Money' }
+        base_amount: { $ref: '#/components/schemas/Money' }
+        rate_bps: { type: [integer, 'null'], description: Taux en points de base (200 = 2 %, valeur de démonstration). }
+        invoice_id: { type: [string, 'null'] }
+        reason: { type: [string, 'null'] }
+        created_at: { type: string, format: date-time }
+    Invoice:
+      type: object
+      properties:
+        id: { type: string }
+        object: { const: invoice }
+        number: { type: string, example: KSA-2026-000123 }
+        status: { type: string, enum: [draft, issued, partially_paid, paid, overdue, cancelled, disputed] }
+        period: { type: object, properties: { start: { type: string, format: date }, end: { type: string, format: date } } }
+        subtotal: { $ref: '#/components/schemas/Money' }
+        adjustments: { $ref: '#/components/schemas/Money' }
+        total: { $ref: '#/components/schemas/Money' }
+        amount_paid: { $ref: '#/components/schemas/Money' }
+        outstanding: { $ref: '#/components/schemas/Money' }
+        issued_at: { type: [string, 'null'], format: date-time }
+        due_at: { type: [string, 'null'], format: date-time }
+        paid_at: { type: [string, 'null'], format: date-time }
+    WebhookEndpoint:
+      type: object
+      properties:
+        object: { const: webhook_endpoint }
+        id: { type: string }
+        url: { type: string }
+        mode: { type: string, enum: [test, live] }
+        events: { type: array, items: { $ref: '#/components/schemas/EventType' } }
+        status: { type: string, enum: [active, disabled] }
+        consecutive_failures: { type: integer }
+        disabled_at: { type: [string, 'null'], format: date-time }
+    EventType:
+      type: string
+      enum:
+        - payment.created
+        - payment.detected
+        - payment.confirmed
+        - payment.underpaid
+        - payment.overpaid
+        - payment.expired
+        - payment.failed
+        - payment.cancelled
+        - payment.review_required
+        - invoice.issued
+        - invoice.partially_paid
+        - invoice.paid
+        - invoice.overdue
+    Event:
+      type: object
+      required: [id, type, created_at, mode, data]
+      properties:
+        id: { type: string, example: evt_01jbx… }
+        type: { oneOf: [{ $ref: '#/components/schemas/EventType' }, { const: webhook.ping }] }
+        created_at: { type: string, format: date-time }
+        mode: { type: string, enum: [test, live] }
+        data:
+          type: object
+          properties:
+            object:
+              description: La demande de paiement (payment.*) ou la facture (invoice.*) au moment de l'événement.
+              oneOf:
+                - { $ref: '#/components/schemas/PaymentRequest' }
+                - { $ref: '#/components/schemas/Invoice' }
+    PageMeta:
+      type: object
+      properties:
+        current_page: { type: integer }
+        last_page: { type: integer }
+        total: { type: integer }
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [type, code, message]
+          properties:
+            type: { type: string, enum: [invalid_request_error, authentication_error, permission_error, rate_limit_error, api_error] }
+            code: { type: string, example: idempotency_conflict }
+            message: { type: string }
+            param: { type: string }
+            errors: { type: object, additionalProperties: { type: array, items: { type: string } } }
+        errors: { type: object, description: Détail des erreurs de validation (422). }
+        request_id: { type: string }

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "8db9036d-728b-4ea1-831e-1f1ffb196d8a",
+    "email": "smoke-1789890393001@example.com",
+    "createdAt": "2026-09-20T07:46:33.019Z",
+    "confirmedAt": "2026-09-20T07:46:33.047Z",
+    "source": "footer",
+    "status": "confirmed"
+  },
+  {
+    "id": "bc725020-c241-46b9-ae52-8d34072e3ad4",
+    "email": "smoke-1789899560366@example.com",
+    "createdAt": "2026-09-20T10:19:20.388Z",
+    "confirmedAt": "2026-09-20T10:19:20.403Z",
+    "source": "footer",
+    "status": "confirmed"
+  },
+  {
+    "id": "342494be-c9ea-41d5-bcd7-8ddd3d55a1a8",
+    "email": "smoke-1789900953083@example.com",
+    "createdAt": "2026-09-20T10:42:33.098Z",
+    "confirmedAt": "2026-09-20T10:42:33.110Z",
+    "source": "footer",
+    "status": "confirmed"
+  }
+]

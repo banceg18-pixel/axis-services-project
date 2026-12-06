@@ -1,0 +1,71 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 640px;
+}
+.fieldset {
+  border: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.legend {
+  font: 700 0.9rem/1.2 var(--font-interstate);
+  color: var(--gwk-blauw);
+  margin-bottom: 0.4rem;
+}
+.radio {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font: var(--p--small);
+  cursor: pointer;
+}
+.radio input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--lichtblauw);
+}
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.serverError {
+  color: var(--rood);
+  font-weight: 700;
+  background: rgba(191, 39, 39, 0.08);
+  padding: 0.85rem 1rem;
+  border-radius: 4px;
+}
+.success {
+  max-width: 640px;
+}
+.success h2 {
+  color: var(--groen-600);
+  font: var(--h--small);
+  margin-bottom: 0.75rem;
+}
+.success p {
+  font: var(--p--default);
+  color: var(--grijs-900);
+  margin-bottom: 0.5rem;
+}
+.demoNote {
+  font-size: 0.85rem;
+  color: var(--grijs-500);
+}
+@media (max-width: 560px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "categorie",
+ "title": "Vorlage Kategorieseite",
+ "data": {
+  "descriptions": {
+   "aspirateur": "Staubsauger und Roboterstaubsauger",
+   "autres": "Kleingeräte und Haushaltshelfer",
+   "climatiseur": "Klimageräte und Ventilatoren",
+   "congelateur": "Gefrierschränke und Gefriertruhen",
+   "cuisiniere": "Herde und Kochfelder",
+   "four": "Backöfen und Mikrowellen",
+   "hotte": "Dunstabzugshauben und Decorhauben",
+   "lave-linge": "Waschmaschinen",
+   "lave-vaisselle": "Geschirrspüler und Zubehör",
+   "micro-ondes": "Mikrowellen und Kombinationsgeräte",
+   "plaque-a-gaz": "Gaskochfelder",
+   "plaque-de-cuisson": "Induktions- und Glaskeramikkochfelder",
+   "refrigerateur": "Kühlschränke und Kühl-Gefrier-Kombis",
+   "robot-de-cuisine": "Küchenmaschinen und Zubehör",
+   "seche-linge": "Wäschetrockner und Wärmepumpentrockner",
+   "television": "Fernseher"
+  },
+  "guide": [
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "1. Typen und Verwendung"
+   },
+   {
+    "type": "paragraph",
+    "text": "Wählen Sie nach Ihrem Bedarf: Einbaugerät oder Freistehend, Kapazitäten, hilfreiche Technologien und Platzverhältnisse."
+   },
+   {
+    "type": "paragraph",
+    "text": "2. Wichtige Kriterien"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Kapazität und Maße: auf die Kompatibilität mit Ihrer Küche achten.",
+     "Energieeffizienz: eher Klasse A bis C wählen, um den Verbrauch zu senken.",
+     "Funktionen: Schnellprogramme, Konnektivität, Kindersicherung."
+    ]
+   },
+   {
+    "type": "paragraph",
+    "text": "3. Budget und Gesamtkosten"
+   },
+   {
+    "type": "paragraph",
+    "text": "Vergleichen Sie die Gesamtkosten: Anschaffungspreis, Verbrauch, Wartung. Je nach Nutzung lohnen sich erweiterte Garantien."
+   },
+   {
+    "type": "paragraph",
+    "text": "4. Preisklassen"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Einstiegsklasse: gutes Preis-Leistungs-Verhältnis für gelegentliche Nutzung.",
+     "Oberklasse: leise, effizient und langlebiger verarbeitet."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "question": "Wie lange dauert die Lieferung dieser Kategorie?",
+    "answer": "In der Regel 3–5 Werktage, je nach Verfügbarkeit und Lieferadresse."
+   },
+   {
+    "question": "Welche Energieklasse ist zu bevorzugen?",
+    "answer": "A bis C; die Energieeinsparung macht den Preisaufwand oft wett."
+   },
+   {
+    "question": "Gibt es linksdrehende Modelle im Angebot?",
+    "answer": "Je nach Angebot. Prüfen Sie das Produktdetail oder kontaktieren Sie unseren Support."
+   },
+   {
+    "question": "Wie viele Dezibel sind für angenehme Nutzung passend?",
+    "answer": "Unter 45 dB für eine offene Küche, 45–50 dB für eine geschlossene Küche."
+   }
+  ],
+  "metaDescriptionTemplate": "Entdecken Sie unsere Auswahl {nom} zum besten Preis: große Marken, schnelle Lieferung, Garantie und Kundendienst."
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "sweet-morels",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "extract": "bash scripts/fetch-html.sh && node scripts/extract.mjs && node scripts/download-fonts-modules.mjs && node scripts/extract-anim.mjs",
+    "assets": "node scripts/assets.mjs",
+    "shots:ref": "node scripts/capture.mjs ref",
+    "shots:clone": "node scripts/capture.mjs clone",
+    "compare": "node scripts/compare.mjs",
+    "test:e2e": "playwright test",
+    "images:gen": "node scripts/gemini-batch.mjs",
+    "brand": "node scripts/brand-assets.mjs && node scripts/optimize-images.mjs"
+  },
+  "dependencies": {
+    "lenis": "^1.1.9",
+    "motion": "^14.14.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.65.1",
+    "pngjs": "^7.0.0",
+    "sharp": "^0.35.5",
+    "typescript": "^5"
+  }
+}

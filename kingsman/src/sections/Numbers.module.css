@@ -1,0 +1,66 @@
+/* 429 px band, three columns centred on ~19 % / 50 % / 82 % (measured) */
+.numbers {
+  position: relative;
+  z-index: 1;
+  padding: var(--section-y) var(--gutter) calc(var(--section-y) * 0.85);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: end;
+  max-width: 1312px;
+  margin-inline: auto;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+.value {
+  font-weight: 800;
+  font-size: clamp(40px, 1.2rem + 5.2vw, 100px);
+  line-height: 1;
+  letter-spacing: -0.06em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.col[data-index="0"] .value {
+  font-size: clamp(30px, 0.8rem + 3.8vw, 74px);
+  color: var(--stat-1);
+}
+.col[data-index="1"] .value {
+  color: var(--stat-2);
+}
+.col[data-index="2"] .value {
+  color: var(--stat-3);
+}
+
+.col .label {
+  max-width: 260px;
+}
+
+/* phones: the three figures stay on one compact row */
+@media (max-width: 767.98px) {
+  .grid {
+    gap: 8px;
+    align-items: start;
+  }
+  .col {
+    gap: 10px;
+  }
+  .value,
+  .col[data-index="0"] .value {
+    font-size: clamp(30px, 9vw, 40px);
+    letter-spacing: -0.04em;
+  }
+  .col .label {
+    font-size: 11px;
+    line-height: 1.35;
+  }
+}

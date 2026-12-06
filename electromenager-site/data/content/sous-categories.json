@@ -1,0 +1,106 @@
+{
+ "Kühlschrank": [
+  "Kombigerät",
+  "Side-by-Side",
+  "Side-by-Side",
+  "Tischgerät",
+  "Weinkühlschrank"
+ ],
+ "Gefrierschrank": [
+  "Truhe",
+  "Schrank",
+  "Tischgerät",
+  "Weinkühlschrank"
+ ],
+ "Waschmaschine": [
+  "Frontlader",
+  "Toplader",
+  "Waschtrockner",
+  "Kompakt",
+  "Waschtrockner"
+ ],
+ "Wäschetrockner": [
+  "Abluft",
+  "Kondensation",
+  "Wärmepumpe",
+  "Kompakt"
+ ],
+ "Geschirrspüler": [
+  "Einbaugerät",
+  "Freistehend",
+  "Kompakt",
+  "integrierbar",
+  "semi-encastrable"
+ ],
+ "Herd": [
+  "Elektro",
+  "Gas",
+  "mixte",
+  "Induktion",
+  "Glaskeramik"
+ ],
+ "Backofen": [
+  "Elektro",
+  "Mikrowelle",
+  "Kombigerät",
+  "vapeur",
+  "Grill"
+ ],
+ "Kochfeld": [
+  "Induktion"
+ ],
+ "Mikrowelle": [
+  "solo",
+  "Grill",
+  "Kombigerät",
+  "integrierbar",
+  "Einbaugerät"
+ ],
+ "Dunstabzugshaube": [
+  "extraction",
+  "recyclage",
+  "dekorativ",
+  "teleskopisch",
+  "domino"
+ ],
+ "Staubsauger": [
+  "traîneau",
+  "Besen",
+  "Roboter",
+  "zentral",
+  "sans sac"
+ ],
+ "Klimagerät": [
+  "split",
+  "monobloc",
+  "cassette",
+  "console",
+  "mobile"
+ ],
+ "Weitere": [
+  "Airfryer",
+  "Dampfbügelstation",
+  "cuiseur de riz",
+  "cuisine",
+  "Fritteuse",
+  "friteuse sans huile",
+  "grille‑pain",
+  "machine a glacons",
+  "ventilateur colonne"
+ ],
+ "Küchenmaschine": [
+  "Planetenrühwerk",
+  "blender",
+  "mixeur",
+  "Multifunktion",
+  "hachoir"
+ ],
+ "Gaskochfeld": [
+  "Induktion",
+  "Einbaugerät"
+ ],
+ "Fernseher": [
+  "4k",
+  "oled"
+ ]
+}

@@ -1,0 +1,534 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  height: 100vh;
+  height: 100svh;
+  min-height: 640px;
+  overflow: hidden;
+}
+
+/* ---------- background photo (both layouts) ---------- */
+.cover {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.bgShift,
+.bg {
+  position: absolute;
+  inset: -2%;
+}
+.bg {
+  inset: 0;
+  will-change: transform;
+}
+.bgPicture,
+.coverImg {
+  width: 100%;
+  height: 100%;
+}
+.coverImg {
+  object-fit: cover;
+}
+
+/* ---------- Kingsman "stage" ---------- */
+.stageLayout {
+  --lx: 70;
+  --ly: 40;
+  background: var(--k-night);
+  max-height: 1100px;
+  /* soft rounded base instead of a hard cut into the next section */
+  border-radius: 0 0 var(--radius-hero) var(--radius-hero);
+}
+
+/* the product photo sits opposite the copy and fades into the night, so the
+   sachet never ends up behind the text: right side on landscape screens… */
+.stageLayout .bgShift {
+  inset: 0 0 0 auto;
+  width: 64%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 34%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 34%);
+}
+
+/* night veil: dense on the copy side, open on the photo, closing at the bottom */
+.shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(11, 10, 9, 0.55) 0%, rgba(11, 10, 9, 0) 22%),
+    linear-gradient(0deg, rgba(11, 10, 9, 1) 0%, rgba(11, 10, 9, 0) 30%),
+    linear-gradient(90deg, rgba(11, 10, 9, 0.94) 0%, rgba(11, 10, 9, 0.76) 30%, rgba(11, 10, 9, 0.12) 62%, rgba(11, 10, 9, 0.22) 100%);
+}
+
+/* warm light following the pointer */
+.light {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(38% 46% at calc(var(--lx) * 1%) calc(var(--ly) * 1%), rgba(255, 138, 42, 0.2), transparent 70%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+/* composition box: right half on landscape screens, top band on portrait */
+.products {
+  position: absolute;
+  top: 12%;
+  bottom: 8%;
+  left: 50%;
+  right: 3%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* --pw is the design width at 1440 px; pieces scale with the screen */
+.piece {
+  position: absolute;
+  left: var(--px);
+  top: var(--py);
+  width: calc(var(--pw) * clamp(0.56px, 0.069vw, 1.08px));
+  translate: -50% -50%;
+}
+.pieceFloat {
+  will-change: transform;
+}
+.piece img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 30px 34px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 30px rgba(242, 106, 27, 0.12));
+}
+
+/* ---------- product cut-out (reference) ---------- */
+.product {
+  position: absolute;
+  left: 67.7%;
+  top: 42.7%;
+  z-index: 1;
+  transform: rotate(13deg);
+  filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.35));
+}
+.product img {
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- copy ---------- */
+.content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  max-width: calc(760px + var(--gutter));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: calc(var(--nav-h) + 24px) var(--gutter) 64px;
+}
+
+.stageLayout .content {
+  max-width: calc(700px + var(--gutter));
+  justify-content: center;
+  padding-bottom: 40px;
+}
+
+.proof {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 48px;
+}
+
+.proofMain,
+.proofSub {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.proofMain {
+  font-size: 14px;
+  line-height: 1.7;
+  font-weight: 700;
+}
+
+.proofSub {
+  font-size: 12px;
+  line-height: 1.3;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.proofIcon {
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+}
+
+.stars {
+  display: inline-flex;
+  gap: 2px;
+}
+.star,
+.starHalf {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  background: #00b67a;
+  color: #fff;
+}
+.star svg,
+.starHalf svg {
+  fill: currentColor;
+  stroke: none;
+}
+.starHalf {
+  background: linear-gradient(90deg, #00b67a 50%, #dcdce6 50%);
+}
+
+.titleBlock {
+  margin: 0;
+  font-weight: inherit;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 11px;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: pre-wrap;
+}
+
+.title {
+  display: block;
+  font-size: 70.4px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.08em;
+}
+
+.word {
+  will-change: filter, opacity, transform;
+}
+
+[data-theme="kingsman"] .title {
+  font-size: var(--fs-hero);
+  line-height: 1.02;
+  font-weight: 900;
+  letter-spacing: -0.035em;
+}
+
+.copy {
+  margin-top: 24px;
+  max-width: 560px;
+}
+
+.lead {
+  font-size: var(--fs-lead);
+  line-height: 1.5;
+  font-weight: 800;
+}
+
+.text {
+  margin-top: 4px;
+  font-size: clamp(16px, 0.9rem + 0.25vw, 18px);
+  line-height: 1.6;
+  font-weight: 500;
+  color: var(--fg-muted);
+}
+
+.ctaRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
+  margin-top: 40px;
+}
+
+.secondary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 0 26px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(244, 239, 232, 0.35);
+  font-size: 16px;
+  font-weight: 800;
+  transition:
+    border-color 0.3s var(--ease-framer),
+    background-color 0.3s var(--ease-framer),
+    color 0.3s var(--ease-framer);
+}
+@media (hover: hover) {
+  .secondary:hover {
+    border-color: var(--k-ember);
+    background: rgba(242, 106, 27, 0.12);
+    color: var(--k-ember-hot);
+  }
+}
+
+.priceHint {
+  flex-basis: 100%;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--fg-muted);
+}
+
+/* scroll cue: a capsule with a falling ember dot */
+.scrollCue::after {
+  /* 48 px hit area */
+  content: "";
+  position: absolute;
+  inset: -8px -10px;
+}
+.scrollCue {
+  position: absolute;
+  left: 50%;
+  bottom: 26px;
+  z-index: 2;
+  display: grid;
+  place-items: start center;
+  width: 28px;
+  height: 46px;
+  padding-top: 8px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(244, 239, 232, 0.35);
+  translate: -50% 0;
+}
+.scrollCue span {
+  width: 5px;
+  height: 9px;
+  border-radius: 4px;
+  background: var(--k-ember);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .scrollCue span {
+    animation: cue 1.8s var(--ease-out) infinite;
+  }
+}
+@keyframes cue {
+  0% {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  30% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ---------- tablet ---------- */
+@media (max-width: 1199.98px) {
+  .title {
+    font-size: 91px;
+    line-height: 1.16;
+  }
+  .product {
+    left: auto;
+    right: 9%;
+    top: 40%;
+  }
+}
+
+/* portrait tablets & phones: products on top, copy at the bottom */
+@media (max-aspect-ratio: 1/1) {
+  .stageLayout {
+    height: calc(100svh - var(--sticky-cta-h));
+    max-height: none;
+    min-height: 600px;
+  }
+  .stageLayout .content {
+    max-width: 640px;
+    justify-content: flex-end;
+    padding-bottom: 76px;
+  }
+  /* …top band on portrait screens */
+  .stageLayout .bgShift {
+    inset: 0 0 auto 0;
+    width: auto;
+    height: 66%;
+    -webkit-mask-image: linear-gradient(180deg, #000 64%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 64%, transparent 100%);
+  }
+  .shade {
+    background:
+      linear-gradient(180deg, rgba(11, 10, 9, 0.5) 0%, rgba(11, 10, 9, 0) 20%),
+      linear-gradient(0deg, rgba(11, 10, 9, 1) 0%, rgba(11, 10, 9, 0.85) 42%, rgba(11, 10, 9, 0.15) 70%);
+  }
+  .products {
+    top: calc(var(--nav-h) + 4px);
+    bottom: auto;
+    left: 4%;
+    right: 4%;
+    height: 34%;
+  }
+  .piece {
+    width: calc(var(--pw) * 0.62px);
+  }
+}
+
+/* portrait tablets: room for a larger composition */
+@media (max-aspect-ratio: 1/1) and (min-width: 768px) {
+  .products {
+    height: 42%;
+  }
+  .piece {
+    width: calc(var(--pw) * 0.78px);
+  }
+}
+
+/* short phones (≤ 760 px tall): lighter copy so nothing overlaps */
+@media (max-aspect-ratio: 1/1) and (max-width: 767.98px) and (max-height: 760px) {
+  .products {
+    height: 30%;
+  }
+  .piece {
+    width: calc(var(--pw) * 0.44px) !important;
+  }
+  .text {
+    display: none;
+  }
+}
+
+@media (max-aspect-ratio: 1/1) and (max-width: 767.98px) {
+  .piece {
+    width: calc(var(--pw) * 0.52px);
+  }
+  .stageLayout .content {
+    padding-bottom: 44px;
+  }
+  /* one clear action on phones; "discover" is the next section anyway */
+  .secondary {
+    display: none;
+  }
+}
+
+/* ---------- mobile ---------- */
+@media (max-width: 767.98px) {
+  .coverLayout {
+    height: calc(100svh - var(--sticky-cta-h));
+  }
+  .coverLayout .content {
+    justify-content: flex-start;
+  }
+  .proof {
+    margin-bottom: 40px;
+  }
+  .eyebrow {
+    font-size: 12px;
+  }
+  .title {
+    font-size: 54.4px;
+    line-height: 1.06;
+  }
+  [data-theme="kingsman"] .title {
+    font-size: clamp(36px, 10.4vw, 52px);
+  }
+  .copy {
+    margin-top: 14px;
+  }
+  .lead {
+    font-size: 17px;
+  }
+  .text {
+    font-size: 16px;
+  }
+  .ctaRow {
+    margin-top: 24px;
+    gap: 12px;
+  }
+  .secondary {
+    min-height: 52px;
+  }
+  .product {
+    top: auto;
+    bottom: 16px;
+    right: 10%;
+    width: 84px !important;
+  }
+  .scrollCue {
+    display: none;
+  }
+}
+
+@media (max-width: 359.98px) {
+  .title {
+    font-size: 44px;
+  }
+  [data-theme="kingsman"] .title {
+    font-size: 34px;
+  }
+  .text {
+    display: none;
+  }
+}
+
+/* ---------- phones held sideways: copy left, products right, one screen ---------- */
+@media (orientation: landscape) and (max-height: 520px) {
+  .stageLayout {
+    height: auto;
+    min-height: 100svh;
+    max-height: none;
+  }
+  .stageLayout .content {
+    max-width: 58%;
+    min-height: 100svh;
+    justify-content: center;
+    padding: calc(var(--nav-h) + 8px) var(--gutter) 20px;
+  }
+  [data-theme="kingsman"] .title {
+    font-size: clamp(32px, 9vh, 46px);
+  }
+  .copy {
+    margin-top: 10px;
+  }
+  .lead {
+    font-size: 15px;
+  }
+  .ctaRow > a {
+    min-height: 46px;
+    font-size: 15px;
+  }
+  .secondary {
+    padding-inline: 20px;
+  }
+  .text {
+    display: none;
+  }
+  .ctaRow {
+    margin-top: 16px;
+  }
+  .stageLayout .ctaRow > * {
+    flex: 0 0 auto;
+  }
+  .priceHint {
+    display: none;
+  }
+  .products {
+    top: 16%;
+    bottom: 6%;
+    left: 56%;
+    right: 2%;
+    height: auto;
+  }
+  .piece {
+    width: calc(var(--pw) * 0.5px);
+  }
+  .scrollCue {
+    display: none;
+  }
+}
+
+/* small phones sideways: a single action */
+@media (orientation: landscape) and (max-height: 520px) and (max-width: 767.98px) {
+  .secondary {
+    display: none;
+  }
+}

@@ -1,0 +1,17 @@
+/* reference/css/home.css: 1v114nh / 1581zpl / 1had825 / 1dpun7r / 1gxfli0 / 1xch45t */
+.section { position: sticky; top: 0; z-index: 1; display: flex; justify-content: center; align-items: center; width: 100%; overflow: clip; }
+.bg { position: absolute; inset: 0; z-index: 0; }
+.bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+.container { position: relative; display: flex; flex-direction: column; align-items: center; gap: 20px; flex: 1 0 0; width: 1px; max-width: 1920px; height: 100vh; padding: 100px 40px 50px; }
+.title { color: var(--c-cream); }
+.text { display: flex; justify-content: space-between; align-items: flex-start; width: 100%; }
+.para { color: var(--c-cream); width: 40%; max-width: 600px; }
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .container { padding: 100px 32px 50px; }
+}
+@media (max-width: 809.98px) {
+  .section { flex-direction: column; }
+  .container { flex: none; width: 100%; gap: 12px; padding: 100px 20px 50px; }
+  .text { flex-direction: column; gap: 40px; }
+  .para { width: 100%; max-width: none; }
+}

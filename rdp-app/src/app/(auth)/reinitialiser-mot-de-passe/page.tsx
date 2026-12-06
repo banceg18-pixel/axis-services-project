@@ -1,0 +1,14 @@
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
+import { ResetPasswordForm } from "@/components/auth/ResetPasswordForm";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("auth.reset");
+  return { title: t("metaTitle"), robots: { index: false } };
+}
+
+/** Landing page of the reset link: Better Auth adds ?token=… (or ?error=INVALID_TOKEN). */
+export default async function ResetPasswordPage({ searchParams }: { searchParams: Promise<{ token?: string; error?: string }> }) {
+  const { token, error } = await searchParams;
+  return <ResetPasswordForm token={!error && token ? token : null} />;
+}

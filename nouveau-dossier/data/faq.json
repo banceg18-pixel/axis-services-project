@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "faq-1",
+      "order": 1,
+      "question": "Comment passer commande ?",
+      "answer": "Pour passer commande sur Maison Joubert, sélectionnez vos métaux précieux (pièces ou lingots) et ajoutez-les à votre panier. Accédez ensuite à la validation de commande pour renseigner vos coordonnées de livraison et de facturation. Après confirmation, un e-mail récapitulatif ainsi que votre facture officielle vous sont immédiatement envoyés avec les instructions sécurisées de règlement."
+    },
+    {
+      "id": "faq-2",
+      "order": 2,
+      "question": "Quels sont les moyens de paiement acceptés ?",
+      "answer": "Pour vos commandes en ligne, nous acceptons le virement bancaire sécurisé, garantissant le blocage ferme du cours des métaux précieux en direct. En bureau, le règlement peut également s'effectuer par carte bancaire ou en espèces dans le respect des plafonds légaux en vigueur."
+    },
+    {
+      "id": "faq-3",
+      "order": 3,
+      "question": "Comment se déroule la livraison ?",
+      "answer": "Toutes nos expéditions sont réalisées sous plis discrets, scellés et hautement sécurisés. Chaque envoi bénéficie d'une assurance ad valorem intégrale à 100 % couvrant la valeur marchande jusqu'à la remise en main propre contre signature. Vous pouvez également opter pour le retrait sécurisé dans l'un de nos bureaux."
+    },
+    {
+      "id": "faq-4",
+      "order": 4,
+      "question": "Comment prendre un rendez-vous ?",
+      "answer": "La prise de rendez-vous s'effectue directement en ligne depuis notre page « Planifiez votre rendez-vous ». Choisissez votre bureau de proximité, l'objet de votre visite (achat, vente d'or ou expertise) et le créneau qui vous convient. Vous recevrez instantanément une confirmation par e-mail."
+    },
+    {
+      "id": "faq-5",
+      "order": 5,
+      "question": "Comment faire estimer un objet ?",
+      "answer": "L'estimation de vos bijoux, pièces de collection, lingots ou montres précieuses est entièrement gratuite et sans engagement. Vous pouvez renseigner notre formulaire d'estimation gratuite en ligne ou vous présenter avec vos objets dans le bureau Maison Joubert le plus proche pour une évaluation en direct par nos experts."
+    },
+    {
+      "id": "faq-6",
+      "order": 6,
+      "question": "Comment vous contacter ?",
+      "answer": "Notre équipe d'experts est à votre disposition par téléphone au +33 1 83 75 01 21 ou par e-mail à contacts@maisonjoubert.shop. Vous pouvez également nous écrire directement via le formulaire de la page Contact du site."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-09-21T17:59:35.013Z",
+  "count": 2,
+  "items": [
+    {
+      "route": "/contact/",
+      "rawRoute": "/contact/",
+      "slug": "mj-contact",
+      "title": "Contact | Maison Joubert",
+      "kind": "page",
+      "blocks": 2,
+      "bytes": 7750
+    },
+    {
+      "route": "/estimation-gratuite/",
+      "rawRoute": "/estimation-gratuite/",
+      "slug": "mj-estimation-gratuite",
+      "title": "Estimation gratuite | Maison Joubert",
+      "kind": "page",
+      "blocks": 1,
+      "bytes": 3026
+    }
+  ]
+}

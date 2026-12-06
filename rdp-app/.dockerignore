@@ -1,0 +1,13 @@
+node_modules
+.next
+.pgdata
+.pgdata-backup-test
+.env
+.env.*
+!.env.example
+test-results
+playwright-report
+apps/videos/node_modules
+apps/videos/out
+.git
+*.tsbuildinfo

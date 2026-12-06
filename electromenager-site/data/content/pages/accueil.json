@@ -1,0 +1,85 @@
+{
+  "slug": "accueil",
+  "title": "Startseite",
+  "metaTitle": "Destocktatos | Haushaltsgeräte geliefert, installiert und garantiert",
+  "metaDescription": "Kühlschränke, Waschmaschinen, Backöfen und Kleingeräte: Kostenlose Lieferung in ganz Deutschland, Installation vor Ort und Altgeräteabholung.",
+  "data": {
+    "hero": {
+      "slides": [
+        {
+          "image": "/assets/images/home/accueil-slide-cuisine.png",
+          "imageAlt": "Komplett ausgestattete Küche mit Edelstahl-Kühlschrank, Backofen und Kochfeld",
+          "title": "Eine Küche, die mit Ihrem Alltag mithält",
+          "text": "Backöfen, Kochfelder, Dunstabzugshauben und Kühlschränke großer Marken – von unseren Technikern bei Ihnen zu Hause installiert.",
+          "cta": "Küche ausstatten",
+          "href": "/categorie/four"
+        },
+        {
+          "image": "/assets/images/pages/promotions-lave-linge.jpg",
+          "imageAlt": "Weiße Waschmaschine in einem hellem Waschraum",
+          "title": "Wäsche – ganz ohne Kopfzerbrechen",
+          "text": "Waschmaschinen, Wäschetrockner und Waschtrockner: Kapazitäten, Programme und Lautstärken – für Sie verglichen.",
+          "cta": "Waschmaschinen ansehen",
+          "href": "/categorie/lave-linge"
+        },
+        {
+          "image": "/assets/images/home/accueil-slide-gros-electromenager.png",
+          "imageAlt": "Holzküche mit Wandhaube und Arbeitsplatte",
+          "title": "Direkt aus unserer Berliner Filiale zu Ihnen",
+          "text": "Kostenlose Lieferung in ganz Deutschland: bis zur Bordsteinkante, in den gewünschten Raum oder inklusive Montage.",
+          "cta": "Unsere Services",
+          "href": "/services"
+        }
+      ]
+    },
+    "categories": {
+      "title": "Das richtige Gerät finden",
+      "intro": "Sechzehn Kategorien – vom amerikanischen Kühlschrank bis zur Kaffeemaschine. Jedes Produktdetail nennt Maße, Kapazität und Verbrauch."
+    },
+    "statement": {
+      "title": "Auf Langlebigkeit ausgelegte Geräte – geliefert und installiert von dem Team, das sie Ihnen empfohlen hat.",
+      "cta": "Das Geschäft entdecken",
+      "href": "/a-propos"
+    },
+    "services": [
+      {
+        "icon": "truck",
+        "title": "Kostenlose Lieferung in ganz Deutschland",
+        "text": "Zuverlässig bis zur Bordsteinkante, direkt in den Raum Ihrer Wahl oder mit professioneller Installation."
+      },
+      {
+        "icon": "wrench",
+        "title": "Installation und Altgeräteabholung",
+        "text": "Anschluss, Inbetriebnahme und Abholung des Altgeräts am selben Tag – ohne Aufpreis."
+      },
+      {
+        "icon": "shield",
+        "title": "Herstellergarantie",
+        "text": "Jedes Gerät trägt die Herstellergarantie; bei einem Defekt übernehmen wir die Formalitäten für Sie."
+      }
+    ],
+    "promo": {
+      "cta": "Alle Angebote ansehen"
+    },
+    "selection": {
+      "title": "Unsere Favoriten im Moment",
+      "cta": "Das gesamte Sortiment"
+    },
+    "why": {
+      "text": "Ein unabhängiges Geschäft, das für Sie Maße, Verbrauch und Lautstärke vergleicht, Etage-für-Etage liefert und das Altgerät mitnimmt. Sie sprechen vor, während und nach dem Kauf mit demselben Team.",
+      "stats": {
+        "products": "Geräte verfügbar",
+        "brands": "Marken",
+        "radius": "€ Versandkosten in ganz Deutschland"
+      }
+    },
+    "band": {
+      "image": "/assets/images/pages/services-installation.jpg",
+      "imageAlt": "Techniker installiert eine Waschmaschine",
+      "title": "Wir kümmern uns um alles – bis zum Anschluss.",
+      "text": "Lieferung, Installation, Inbetriebnahme, Abholung und Recycling des Altgeräts: Wählen Sie einfach die Option bei der Bestellung.",
+      "cta": "Lieferung und Installation",
+      "href": "/services"
+    }
+  }
+}

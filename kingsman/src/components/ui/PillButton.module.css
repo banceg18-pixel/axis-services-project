@@ -1,0 +1,111 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  border-radius: var(--radius-pill);
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    background-color 0.25s var(--ease-framer),
+    color 0.25s var(--ease-framer),
+    transform 0.25s var(--ease-framer);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+/* 64 px pill with a 36 px dot (measured: 318×64 / 210×64) */
+.md {
+  min-height: 64px;
+  padding: 14px 14px 14px 26px;
+  font-size: 16px;
+  letter-spacing: 0.02em;
+}
+
+.sm {
+  min-height: 42px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.primary {
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-weight: 700;
+}
+
+.primary.md {
+  font-size: 18px;
+}
+
+.alt {
+  background: var(--btn-alt-bg);
+  color: var(--btn-alt-fg);
+}
+
+.dot {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  flex: none;
+  transition:
+    background-color 0.25s var(--ease-framer),
+    transform 0.35s var(--ease-out);
+}
+
+.primary .dot {
+  background: var(--btn-dot);
+  color: var(--btn-dot-fg);
+}
+
+.alt .dot {
+  background: var(--btn-alt-dot);
+  color: var(--btn-alt-dot-fg);
+}
+
+@media (hover: hover) {
+  .primary:hover {
+    background: var(--btn-hover);
+  }
+  .alt:hover .dot {
+    background: var(--btn-hover);
+  }
+}
+
+.primary:focus-visible {
+  background: var(--btn-hover);
+}
+
+/* the arrow turns towards its destination */
+@media (hover: hover) {
+  .btn:hover .dot {
+    transform: rotate(45deg) scale(1.06);
+  }
+}
+.btn:focus-visible .dot {
+  transform: rotate(45deg);
+}
+
+.label {
+  line-height: 1.2;
+}
+
+/* phones: a compact pill (54 px) — label, then the round arrow at the end */
+@media (max-width: 767.98px) {
+  .md {
+    min-height: 54px;
+    gap: 18px;
+    padding: 9px 9px 9px 22px;
+    font-size: 15px;
+  }
+  .primary.md {
+    font-size: 16px;
+  }
+}

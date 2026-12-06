@@ -1,0 +1,24 @@
+/* reference/css/about.css: 15qnb2l / 7tfjnc / 9ae2tx / 10rbq7p / 1xjao8n / 1xfx0dp / bb2z9i / lhqav4 / 18lcrog / 1mvrwmu / 10gm7sk */
+.section { display: flex; justify-content: center; align-items: center; gap: 10px; width: 100%; overflow: clip; }
+.container { position: relative; display: flex; flex-direction: column; align-items: center; flex: 1 0 0; width: 1px; overflow: clip; }
+.background { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; overflow: clip; display: flex; flex-direction: column; align-items: center; }
+.sticky { position: sticky; top: 0; height: 100vh; width: 100%; z-index: 1; overflow: clip; }
+.banner { position: absolute; inset: 0; }
+.banner img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.left, .right { position: absolute; top: 0; height: 100%; width: 50%; background: var(--c-cream); }
+.right { right: 0; }
+.left { left: 0; }
+.reveal { position: sticky; top: 0; height: 100vh; max-width: 1400px; width: 100%; padding: 40px; z-index: 1; display: flex; justify-content: center; align-items: center; overflow: clip; }
+.textBox { width: 80%; }
+.text { text-align: center; color: var(--c-pink); text-wrap: balance; }
+.trigger { height: 100vh; width: 100%; flex: none; }
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .reveal { padding: 32px; }
+  .textBox { flex: 1 0 0; width: 1px; }
+}
+@media (max-width: 809.98px) {
+  .section { flex-direction: column; }
+  .container { flex: none; width: 100%; }
+  .reveal { padding: 20px; }
+  .textBox { flex: 1 0 0; width: 1px; }
+}

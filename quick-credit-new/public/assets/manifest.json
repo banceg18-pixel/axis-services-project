@@ -1,0 +1,7 @@
+{
+  "project": "QuickConfort",
+  "note": "Images libres de droit (Unsplash) + portraits. Régénérables via scripts/download-images.mjs.",
+  "source": "https://unsplash.com",
+  "license": "Unsplash License (usage libre, sans attribution requise)",
+  "updatedAt": "2026-10-23"
+}

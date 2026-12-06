@@ -1,0 +1,37 @@
+/* Color tokens from the original (reference/framer/tokens.json). Rebrand here. */
+:root {
+  --token-508d8289-25ef-4942-8ace-93b0f73882a7: #fff;
+  --token-dc5d3ffd-db03-41bd-8265-f8668ab12f72: #f7f7f7;
+  --token-3e5e4f46-604f-47d9-b943-35de2c6526b5: #f0f0f0;
+  --token-0fbe8832-378c-4323-ac3a-71263f2d81e8: #fff;
+  --token-466e4a58-6ec1-449a-bca9-bc6fd3683eeb: #141414;
+  --token-5a5dcd74-1b26-4017-9e13-3e84b8dae42d: #262626;
+  --token-41aea45d-2894-4d03-acf2-e27640811581: #404040;
+  --token-50b965f8-3dd0-4b5b-954b-00ae647dc9a4: #141414;
+  --token-c7ef41f1-c7e2-4a37-bfcb-9740cdd2a18c: #707070;
+  --token-d3b2eb0a-828d-4d53-bafa-97f01011ac9d: #adadad;
+  --token-ad88ec39-610d-4049-b505-52d900326a21: #fff;
+  --token-cd44cddf-e332-4f06-8c1e-a8d172a62155: #fff9;
+  --token-bdcd5add-4d55-4d64-bedd-a5b4a92cf17a: #ebebeb;
+  --token-3f00d7d1-ee6e-4c28-a9e3-8784632eb66b: #dbdbdb;
+  --token-e02994e1-ba66-46cc-817c-7d965a81935d: #ffffff14;
+  --token-e74bb192-828a-4c9f-acc8-19214660ae49: #06f;
+  --token-8d18d206-b1b5-4bb3-92f6-ca44899aa2ef: #0052d9;
+  --token-9778fbd0-d28d-4e2e-8c6c-62b55d6e7d70: #b3d1ff;
+  --token-a812ab1a-54de-4671-96ba-8bd8c81d09b9: #ebf3ff;
+  --token-fe071916-0f2a-4756-9664-46195872684d: #fff;
+  --token-60b8ca88-0c47-40e2-812f-695d3a683809: #12a150;
+  --token-74b3444c-4ab9-4d54-b890-b28f2cdf775f: #e7f6ee;
+  --token-d275366d-2eee-45e0-9990-1d1163931937: #e5484d;
+  --token-6dc790eb-ac66-4304-8acd-bf50ff796838: #fdecec;
+  --token-7375a4fa-b705-412a-a3a1-96c5be517e9d: #e8e8e8;
+  --token-c09ce9b8-590c-4a30-ba29-e9a519cbe629: #ffffffd6;
+  --token-8a9a24be-cd43-4522-b4a2-6d2f0181d3a4: #00d64f;
+  --token-ac298f79-332f-4a85-b019-f71987006725: #ff6b1a;
+  --token-150961c0-9259-4735-9342-d6f6e99876b9: #2ee6c5;
+  --token-8de3ee36-bd3f-47c5-b0ea-ac74ca100a83: #635bff;
+  --token-9491309a-b268-4469-8d57-6daa35264023: #0052ff;
+  --token-4f768e9f-7004-4b54-a451-c825b1815914: #d97757;
+  --token-030b0e0c-3720-42ae-9126-470cebf1d36f: #20808d;
+  --token-f2f8e273-19b0-4022-9fee-aa2a143a1702: #cf0;
+}

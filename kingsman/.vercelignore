@@ -1,0 +1,10 @@
+assets-src
+docs
+tests
+test-results
+playwright-report
+versions
+scripts/dev
+.vercel-deploy
+out
+*.zip

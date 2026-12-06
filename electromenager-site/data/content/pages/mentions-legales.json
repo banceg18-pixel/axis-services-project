@@ -1,0 +1,75 @@
+{
+  "slug": "mentions-legales",
+  "title": "Impressum & Rechtliche Hinweise",
+  "metaTitle": "Impressum - Destocktatos GmbH",
+  "metaDescription": "Impressum und rechtliche Angaben der Destocktatos GmbH, Spezialist für Qualitäts-Haushaltsgeräte in Berlin.",
+  "data": {
+    "titlePrefix": "Rechtliche",
+    "titleHighlight": "Hinweise"
+  },
+  "sections": [
+    {
+      "title": "Angaben gemäß § 5 TMG / Herausgeber",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Website Destocktatos wird betrieben von der Destocktatos GmbH.</p><ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li>Umsatzsteuer-Identifikationsnummer (USt-IdNr.): DE310108339</li><li>Geschäftstätigkeit: Groß- und Einzelhandel mit Haushaltsgeräten</li><li>Sitz der Gesellschaft: Friedrichstraße 176-179, 10117 Berlin, Deutschland</li><li>Telefon: +49 179 3516849</li><li>E-Mail: contacts@destocktatos.com</li><li>Geschäftsführer: Bernard Alexis Chabaud</li><li>Finanzabteilung / Buchhaltung: Finanzabteilung</li></ul>"
+        }
+      ]
+    },
+    {
+      "title": "Hosting / Webhosting",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Website Destocktatos wird gehostet von Hostinger International Ltd:</p><p class=\"text-[color:var(--text-main)] opacity-90\">Hostinger International Ltd<br/>61 Lordou Vironos Street<br/>6023 Larnaca, Zypern<br/>Website: www.hostinger.de</p>"
+        }
+      ]
+    },
+    {
+      "title": "Urheberrecht & Geistiges Eigentum",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen und internationalen Urheberrecht.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der vorherigen schriftlichen Zustimmung der Destocktatos GmbH.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Haftung für Links",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen.</p><p class=\"text-[color:var(--text-main)] opacity-90\">Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Haftung für Inhalte",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Verbraucherstreitbeilegung",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: <a href=\"https://ec.europa.eu/consumers/odr/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline\">https://ec.europa.eu/consumers/odr/</a>.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Unsere E-Mail-Adresse finden Sie oben im Impressum.</p><p class=\"text-[color:var(--text-main)] opacity-90\">Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Anwendbares Recht und Gerichtsstand",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Es gilt das Recht der Bundesrepublik Deutschland.</p><p class=\"text-[color:var(--text-main)] opacity-90\">Gerichtsstand für alle Streitigkeiten ist, soweit gesetzlich zulässig, Berlin.</p>"
+        }
+      ]
+    }
+  ]
+}

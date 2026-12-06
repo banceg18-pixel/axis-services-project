@@ -1,0 +1,6 @@
+.section { position: relative; z-index: 1; display: flex; align-items: center; width: 100%; padding: 20px 0; background: var(--c-cream); overflow: clip; }
+.item { white-space: pre; }
+@media (max-width: 809.98px) {
+  .section { background: var(--c-pink); }
+  .item { color: var(--c-cream); }
+}

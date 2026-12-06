@@ -1,0 +1,36 @@
+/* reference/css/home.css: iclodz / nznb3 / bondp / lmgr9f / 10pbadm / k7evus / 1uajrhf / r6fpv8 / kycw06 / 6sofmi / 1ctvtzb / do0kd3 */
+.section { position: relative; z-index: 1; display: flex; flex-direction: column; width: 100%; overflow: clip; }
+.bgChange { position: absolute; inset: 0; z-index: 0; background: var(--c-cream); }
+.primary { position: absolute; inset: 0; background: var(--c-pink); }
+.container { position: sticky; top: 0; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; width: 100%; max-width: 1920px; height: 100vh; padding: 100px 40px; }
+.top { display: flex; justify-content: space-between; align-items: flex-start; width: 100%; }
+.reveal { width: 50%; max-width: 700px; }
+.text { text-align: left; letter-spacing: 0; transition: color 0.4s; }
+.dark .text { color: var(--c-cream); }
+@media (min-width: 1200px) { .text { font-size: min(52px, 5.5vh); } }
+.wordw { display: inline-block; white-space: nowrap; }
+.char { display: inline-block; }
+/* height capped (was aspect 0.8 only) so text + images fit the 100vh sticky panel */
+.frame { position: relative; width: 35%; height: min(43.75vw, 45vh); overflow: clip; }
+.img1, .img2 { position: absolute; inset: 0; transform-origin: 100% 0; }
+.img2 { transform: scale(0); }
+.img1 img, .img2 img, .img3 img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.frame3 { position: relative; flex: 1 0 0; width: 60%; }
+/* max-height: stays inside frame3 — it used to overflow upward over the quote text */
+.img3 { position: absolute; bottom: 0; left: 0; width: 100%; max-height: 100%; aspect-ratio: 3045 / 1713; transform-origin: 0 100%; transform: scale(0); }
+.trigger { width: 100%; height: 100vh; pointer-events: none; }
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .container { padding: 120px 32px; }
+  .frame { width: 45%; }
+  .frame3 { width: 84%; }
+}
+@media (max-width: 809.98px) {
+  .container { position: relative; height: auto; justify-content: center; gap: 20px; padding: 100px 20px; }
+  .top { flex-direction: column; gap: 20px; }
+  .reveal { width: 100%; max-width: none; }
+  .frame { display: flex; flex-direction: column; gap: 20px; width: 100%; height: auto; overflow: visible; }
+  .img1, .img2 { position: relative; inset: auto; height: 438px; transform: none; }
+  .frame3 { display: flex; flex: none; width: 100%; }
+  .img3 { position: relative; transform: none; }
+  .trigger { display: none; }
+}

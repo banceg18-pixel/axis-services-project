@@ -1,0 +1,98 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+}
+.media {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.media img,
+.media picture {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center right;
+}
+/* Panneau bleu en dégradé (accent-bar--right) sur la gauche */
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    100deg,
+    var(--gwk-blauw) 0%,
+    var(--gwk-blauw) 42%,
+    rgba(0, 31, 120, 0.85) 52%,
+    rgba(0, 31, 120, 0) 72%
+  );
+}
+.inner {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-gutter);
+}
+.content {
+  max-width: 560px;
+  color: var(--wit);
+  padding-block: 3rem;
+}
+.title {
+  color: var(--wit);
+  font: var(--h--x-large);
+  margin-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+.titleTop {
+  font-weight: 900;
+}
+.titleBottom {
+  font-weight: 900;
+}
+.intro {
+  font: var(--p--intro);
+  color: var(--wit);
+  margin-bottom: 1.75rem;
+  max-width: 46ch;
+}
+.cta {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 4px;
+  font: 700 1rem/100% var(--font-interstate);
+  padding: 16px 28px;
+  background: var(--cta-geel);
+  color: var(--gwk-blauw);
+  transition: var(--default-animation);
+}
+.cta:hover {
+  background: #ffd23e;
+}
+
+@media (min-width: 768px) {
+  .inner {
+    padding-inline: 2rem;
+  }
+}
+@media (max-width: 767px) {
+  .hero {
+    min-height: 460px;
+  }
+  .overlay {
+    background: linear-gradient(
+      170deg,
+      rgba(0, 31, 120, 0.72) 0%,
+      var(--gwk-blauw) 58%,
+      var(--gwk-blauw) 100%
+    );
+  }
+  .content {
+    max-width: 100%;
+  }
+}

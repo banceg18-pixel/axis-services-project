@@ -1,0 +1,120 @@
+{
+ "slug": "cgv",
+ "title": "Allgemeine Geschäftsbedingungen (AGB)",
+ "metaTitle": "AGB – Destocktatos",
+ "metaDescription": "Die Allgemeinen Geschäftsbedingungen von Destocktatos, Ihrem Fachhändler für Qualitäts-Haushaltsgeräte in Berlin.",
+ "data": {
+  "titlePrefix": "Allgemeine",
+  "titleHighlight": "Geschäftsbedingungen"
+ },
+ "sections": [
+  {
+   "title": "Präambel",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die vorliegenden Allgemeinen Geschäftsbedingungen gelten für alle Verkäufe über den Online-Shop Destocktatos zwischen:</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Einerseits der Destocktatos GmbH mit Sitz in Friedrichstraße 176-179, 10117 Berlin, Deutschland, USt-IdNr.: DE310108339, Vertretungsberechtigter: Bernard Alexis Chabaud, nachfolgend \"Destocktatos\" oder \"Verkäufer\" genannt.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Und andererseits natürlichen oder juristischen Personen, die über die Website von Destocktatos Waren bestellen, nachfolgend \"Käufer\" oder \"Kunde\" genannt.</p>"
+    }
+   ]
+  },
+  {
+   "title": "Artikel 1 – Zweck und Geltungsbereich",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die vorliegenden Allgemeinen Geschäftsbedingungen bestimmen die Rechte und Pflichten der Parteien im Rahmen des Onlineverkaufs von Haushaltsgeräten, welche Destocktatos anbietet.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Sie gelten ohne Einschränkung oder Vorbehalt für alle Verkäufe der von Destocktatos auf seiner Website angebotenen Produkte.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Diese Bedingungen schließen alle anderen Bedingungen aus, insbesondere solche für Verkäufe im Geschäft oder auf anderen Vertriebswegen.</p>"
+    }
+   ]
+  },
+  {
+   "title": "Artikel 2 – Preise",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Preise der auf der Website verkauften Produkte sind in Euro inklusive Mehrwertsteuer angegeben und auf den Produktbeschreibungsseiten genau bestimmt. Sie sind ebenfalls in Euro inkl. MwSt. auf der Bestellseite angegeben.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Versandkosten werden vor Bestellbestätigung angezeigt und sind im angezeigten Gesamtbetrag enthalten.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Destocktatos behält sich das Recht vor, seine Preise jederzeit zu ändern; maßgeblich ist der am Tag der Bestellung auf der Website ausgewiesene Preis.</p>"
+    }
+   ]
+  },
+  {
+   "title": "Artikel 3 – Bestellungen",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Der Käufer, der ein Produkt erwerben möchte, muss:</p><ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li>das Bestellformular ausfüllen oder seine Kundennummer angeben, sofern vorhanden</li><li>den Online-Bestellschein mit allen Referenzen der gewählten Produkte ausfüllen</li><li>die Bestellung nach Prüfung bestätigen</li><li>die Zahlung gemäß den festgelegten Bedingungen leisten</li><li>die Bestellung und deren Bezahlung bestätigen</li></ul><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Bestellbestätigung setzt die Annahme dieser Verkaufsbedingungen voraus und beinhaltet die Kenntnisnahme sowie den Verzicht, die eigenen Kaufbedingungen geltend zu machen.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die übermittelten Daten und die gespeicherte Bestätigung gelten als Nachweis der Transaktion. Destocktatos übermittelt die Bestellbestätigung per E-Mail.</p>"
+    }
+   ]
+  },
+  {
+   "title": "Artikel 4 – Zahlung",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Zahlung ist bei der Bestellung fällig, auch für vorbestellte oder nachzuliefernde Artikel. Die Bezahlung erfolgt ausschließlich per Banküberweisung vor der Lieferung (Direktüberweisung via Bridge oder Standard-SEPA-Überweisung): weder Kreditkarte noch PayPal.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-2 font-medium\">Sobald die Bestellung bestätigt ist, erhält der Käufer per E-Mail das entsprechende Angebot (Proforma-Rechnung) mit dem zu zahlenden Betrag und den Bankdaten der Filiale Destocktatos Berlin. Diese Informationen werden auch am Bildschirm bei der Bestellbestätigung angezeigt. Die quittierte Rechnung wird unmittelbar nach Zahlungseingang per E-Mail versendet.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-2 font-medium\"><span class=\"font-medium\">Bankverbindung:</span></p><ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li>Zuständige Abteilung: Finanzabteilung</li><li>Kontoinhaber: Bernard Alexis Chabaud</li><li>Bank: Santander Consumer Bank</li><li>IBAN: DE53 3101 0833 9914 0820 74</li><li>BIC: SCFBDE33XXX</li></ul><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die bestellten Artikel werden bis zum Zahlungseingang reserviert. Die Bestellung wird nach Zahlungseingang vorbereitet und ausgeliefert. Keine Bankdaten des Käufers werden auf der Website erfasst oder gespeichert.</p>"
+    }
+   ]
+  },
+  {
+   "title": "Artikel 5 – Lieferung",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Auslieferungen erfolgen an die vom Käufer auf dem Bestellschein angegebene Adresse. Der bei der Bestellung angegebene Liefertermin dient nur zur Orientierung und ist in keiner Weise garantiert.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Für Lieferverzüge besteht kein Anspruch auf Vertragsstrafen oder Schadensersatz; sie berechtigen nicht zur Aufhebung der Bestellung.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Das Transportrisiko trägt vollständig der Käufer. Bei fehlender oder beschädigter Ware hat der Käufer bei Empfang alle nötigen Vorbehalte anzuzeigen; diese müssen innerhalb von fünf Tagen nach Lieferung schriftlich per Einschreiben mit Rückschein bestätigt werden.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Für sperrige Produkte, die eine Installation erfordern, bietet Destocktatos einen Lieferdienst mit Installation zu Hause an – ohne Aufpreis; die Lieferung ist kostenlos.</p>"
+    }
+   ]
+  },
+  {
+   "title": "Artikel 6 – Widerrufsrecht",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Gemäß den geltenden gesetzlichen Bestimmungen hat der Käufer ein Widerrufsrecht von vierzehn (14) Tagen ab Erhalt der Produkte, ohne Gründe angeben oder Vertragsstrafen zahlen zu müssen.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Bei Ausübung des Widerrufsrechts erstattet Destocktatos dem Käufer alle geleisteten Zahlungen einschließlich Lieferkosten, spätestens vierzehn (14) Tage nach dem Tag, an dem Destocktatos über die Widerrufsentscheidung informiert wurde.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Erstattung erfolgt auf demselben Zahlungsweg wie bei der ursprünglichen Transaktion (SEPA-Rücküberweisung), sofern kein anderes Rückzahlungsverfahren ausdrücklich vereinbart wurde.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Rücksendekosten trägt der Käufer. Für sperrige Produkte kann Destocktatos eine Abholung zu Hause anbieten.</p>"
+    }
+   ]
+  },
+  {
+   "title": "Artikel 7 – Garantien (Gewährleistung)",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Es gelten die gesetzlichen Gewährleistungsrechte nach dem Bürgerlichen Gesetzbuch (BGB, §§ 434 ff., 437 ff.).</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Reklamationen oder Rückfragen können schriftlich an Destocktatos GmbH, Friedrichstraße 176-179, 10117 Berlin oder per E-Mail an contacts@destocktatos.com gerichtet werden.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Einige Produkte verfügen zusätzlich über eine Herstellergarantie, deren Bedingungen den jeweiligen Produktunterlagen beiliegen.</p>"
+    }
+   ]
+  },
+  {
+   "title": "Artikel 8 – Kundendienst",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Unser Kundendienst steht Ihnen von Montag bis Sonntag von 10:00 bis 20:00 Uhr telefonisch unter +49 179 3516849 oder per E-Mail an contacts@destocktatos.com zur Verfügung.</p>"
+    }
+   ]
+  },
+  {
+   "title": "Artikel 9 – Produkthaftung",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die angebotenen Produkte entsprechen den geltenden gesetzlichen Vorschriften in Deutschland und der Europäischen Union.</p>"
+    }
+   ]
+  },
+  {
+   "title": "Artikel 10 – Streitbeilegung",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit, die Sie unter <a href=\"https://ec.europa.eu/consumers/odr/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline\">https://ec.europa.eu/consumers/odr/</a> finden.</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Im Falle von Beanstandungen steht Ihnen unser Kundenservice zur Verfügung. Zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle sind wir nicht verpflichtet und nicht bereit.</p>"
+    }
+   ]
+  },
+  {
+   "title": "Artikel 11 – Anwendbares Recht und Gerichtsstand",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts (CISG).</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Sofern gesetzlich zulässig, ist Gerichtsstand Berlin.</p>"
+    }
+   ]
+  }
+ ]
+}

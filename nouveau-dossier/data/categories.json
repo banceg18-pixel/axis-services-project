@@ -1,0 +1,394 @@
+{
+  "generatedAt": "2026-09-24T11:48:40.599Z",
+  "count": 18,
+  "items": [
+    {
+      "path": "/boutique/",
+      "slug": "boutique",
+      "title": "Boutique",
+      "description": "Retrouvez l'ensemble de nos métaux précieux : or, argent, platine, palladium et pièces historiques de collection certifiées.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        }
+      ],
+      "productCount": 301,
+      "childPaths": [
+        "/boutique/achat-or/",
+        "/boutique/achat-argent/",
+        "/boutique/achat-platine/",
+        "/boutique/achat-palladium/",
+        "/boutique/monnaie-historique/",
+        "/boutique/packs-investissement/"
+      ]
+    },
+    {
+      "path": "/boutique/achat-or/",
+      "slug": "achat-or",
+      "title": "Or",
+      "description": "Achetez de l'or physique : lingots d'or certifiés LBMA et pièces d'or, à commander en ligne ou en boutique.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Or",
+          "href": "/boutique/achat-or/"
+        }
+      ],
+      "productCount": 175,
+      "childPaths": [
+        "/boutique/achat-or/lingots/",
+        "/boutique/achat-or/pieces/"
+      ]
+    },
+    {
+      "path": "/boutique/achat-or/lingots/",
+      "slug": "lingots",
+      "title": "Lingots d'or",
+      "description": "Lingots d'or pur 999,9‰ certifiés LBMA de 1 g à 1 kg, produits par les plus grands affineurs mondiaux (Umicore, Valcambi, Heraeus, C. Hafner).",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Or",
+          "href": "/boutique/achat-or/"
+        },
+        {
+          "label": "Lingots d'or",
+          "href": "/boutique/achat-or/lingots/"
+        }
+      ],
+      "productCount": 65,
+      "childPaths": []
+    },
+    {
+      "path": "/boutique/achat-or/pieces/",
+      "slug": "pieces",
+      "title": "Pièces d'or",
+      "description": "Pièces d'or : Napoléon 20 Francs, Krugerrand, Maple Leaf, Philharmonique, Souverain, Eagle américain.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Or",
+          "href": "/boutique/achat-or/"
+        },
+        {
+          "label": "Pièces d'or",
+          "href": "/boutique/achat-or/pieces/"
+        }
+      ],
+      "productCount": 110,
+      "childPaths": []
+    },
+    {
+      "path": "/boutique/achat-argent/",
+      "slug": "achat-argent",
+      "title": "Argent",
+      "description": "Achetez de l'argent physique : lingots d'argent pur 999‰, pièces d'argent d'une once et monnaie d'argent.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Argent",
+          "href": "/boutique/achat-argent/"
+        }
+      ],
+      "productCount": 79,
+      "childPaths": [
+        "/boutique/achat-argent/lingots/",
+        "/boutique/achat-argent/pieces/",
+        "/boutique/achat-argent/bijoux/"
+      ]
+    },
+    {
+      "path": "/boutique/achat-argent/lingots/",
+      "slug": "lingots",
+      "title": "Lingots d'argent",
+      "description": "Lingots et barres d'argent pur 999‰ certifiés, disponibles en plusieurs formats jusqu’à 5 kg.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Argent",
+          "href": "/boutique/achat-argent/"
+        },
+        {
+          "label": "Lingots d'argent",
+          "href": "/boutique/achat-argent/lingots/"
+        }
+      ],
+      "productCount": 16,
+      "childPaths": []
+    },
+    {
+      "path": "/boutique/achat-argent/pieces/",
+      "slug": "pieces",
+      "title": "Pièces d'argent",
+      "description": "Pièces d'argent 1 oz (Philharmonique, Maple Leaf, Britannia, Eagle) et pièces en vrac.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Argent",
+          "href": "/boutique/achat-argent/"
+        },
+        {
+          "label": "Pièces d'argent",
+          "href": "/boutique/achat-argent/pieces/"
+        }
+      ],
+      "productCount": 61,
+      "childPaths": []
+    },
+    {
+      "path": "/boutique/achat-argent/bijoux/",
+      "slug": "bijoux",
+      "title": "Bijoux en argent",
+      "description": "Lots au poids de bijoux en argent massif 925‰ pour investissement matière première.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Argent",
+          "href": "/boutique/achat-argent/"
+        },
+        {
+          "label": "Bijoux en argent",
+          "href": "/boutique/achat-argent/bijoux/"
+        }
+      ],
+      "productCount": 2,
+      "childPaths": []
+    },
+    {
+      "path": "/boutique/achat-platine/",
+      "slug": "achat-platine",
+      "title": "Platine",
+      "description": "Investissez dans le platine physique pur 999,5‰ en lingots et en pièces d'investissement.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Platine",
+          "href": "/boutique/achat-platine/"
+        }
+      ],
+      "productCount": 21,
+      "childPaths": [
+        "/boutique/achat-platine/lingots/",
+        "/boutique/achat-platine/pieces/"
+      ]
+    },
+    {
+      "path": "/boutique/achat-platine/lingots/",
+      "slug": "lingots",
+      "title": "Lingots de platine",
+      "description": "Lingots de platine pur 999,5‰ certifiés pour la diversification stratégique de votre portefeuille.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Platine",
+          "href": "/boutique/achat-platine/"
+        },
+        {
+          "label": "Lingots de platine",
+          "href": "/boutique/achat-platine/lingots/"
+        }
+      ],
+      "productCount": 13,
+      "childPaths": []
+    },
+    {
+      "path": "/boutique/achat-platine/pieces/",
+      "slug": "pieces",
+      "title": "Pièces de platine",
+      "description": "Pièces en platine pur 1 oz (Philharmonique, Britannia, Maple Leaf).",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Platine",
+          "href": "/boutique/achat-platine/"
+        },
+        {
+          "label": "Pièces de platine",
+          "href": "/boutique/achat-platine/pieces/"
+        }
+      ],
+      "productCount": 8,
+      "childPaths": []
+    },
+    {
+      "path": "/boutique/achat-palladium/",
+      "slug": "achat-palladium",
+      "title": "Palladium",
+      "description": "Achat de métaux rares : pièces d'investissement en palladium pur 999,5‰.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Palladium",
+          "href": "/boutique/achat-palladium/"
+        }
+      ],
+      "productCount": 1,
+      "childPaths": [
+        "/boutique/achat-palladium/pieces/"
+      ]
+    },
+    {
+      "path": "/boutique/achat-palladium/pieces/",
+      "slug": "pieces",
+      "title": "Pièces de palladium",
+      "description": "Pièces d'investissement en palladium pur (Feuille d'Érable 1 oz).",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Palladium",
+          "href": "/boutique/achat-palladium/"
+        },
+        {
+          "label": "Pièces de palladium",
+          "href": "/boutique/achat-palladium/pieces/"
+        }
+      ],
+      "productCount": 1,
+      "childPaths": []
+    },
+    {
+      "path": "/boutique/monnaie-historique/",
+      "slug": "monnaie-historique",
+      "title": "Monnaie historique",
+      "description": "Monnaies anciennes et historiques de collection : pièces en or, en argent et billets rares.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Monnaie historique",
+          "href": "/boutique/monnaie-historique/"
+        }
+      ],
+      "productCount": 22,
+      "childPaths": [
+        "/boutique/monnaie-historique/pieces-or/",
+        "/boutique/monnaie-historique/pieces-argent/",
+        "/boutique/monnaie-historique/billets/"
+      ]
+    },
+    {
+      "path": "/boutique/monnaie-historique/pieces-or/",
+      "slug": "pieces-or",
+      "title": "Pièces historiques en or",
+      "description": "Monnaies royales et commémoratives en or (Léopold I, Léopold II, Albert I, etc.).",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Monnaie historique",
+          "href": "/boutique/monnaie-historique/"
+        },
+        {
+          "label": "Pièces historiques en or",
+          "href": "/boutique/monnaie-historique/pieces-or/"
+        }
+      ],
+      "productCount": 7,
+      "childPaths": []
+    },
+    {
+      "path": "/boutique/monnaie-historique/pieces-argent/",
+      "slug": "pieces-argent",
+      "title": "Pièces historiques en argent",
+      "description": "Monnaies historiques en argent de collection (Francs Léopold, Albert, et émissions royales).",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Monnaie historique",
+          "href": "/boutique/monnaie-historique/"
+        },
+        {
+          "label": "Pièces historiques en argent",
+          "href": "/boutique/monnaie-historique/pieces-argent/"
+        }
+      ],
+      "productCount": 13,
+      "childPaths": []
+    },
+    {
+      "path": "/boutique/monnaie-historique/billets/",
+      "slug": "billets",
+      "title": "Billets historiques",
+      "description": "Billets de banque historiques de collection rares et recherchés.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Monnaie historique",
+          "href": "/boutique/monnaie-historique/"
+        },
+        {
+          "label": "Billets historiques",
+          "href": "/boutique/monnaie-historique/billets/"
+        }
+      ],
+      "productCount": 2,
+      "childPaths": []
+    },
+    {
+      "path": "/boutique/packs-investissement/",
+      "slug": "packs-investissement",
+      "title": "Coffrets or & argent",
+      "description": "Coffrets et assortiments clés en main combinant or et argent physique.",
+      "breadcrumbs": [
+        {
+          "label": "Boutique",
+          "href": "/boutique/"
+        },
+        {
+          "label": "Packs d'investissement",
+          "href": "/boutique/packs-investissement/"
+        }
+      ],
+      "productCount": 3,
+      "childPaths": []
+    }
+  ],
+  "pages": []
+}

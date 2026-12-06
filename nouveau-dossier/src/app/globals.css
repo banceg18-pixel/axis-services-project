@@ -1,0 +1,1183 @@
+/* Project-level additions only.
+ *
+ * The source site's own stylesheet (src/styles/theme.css) is the single source
+ * of truth for the replica's look. This file used to carry a placeholder reset
+ * — `html, body { margin: 0; padding: 0 }`, a fallback font, link and image
+ * rules — written before the crawl produced theme.css. Loaded afterwards, it
+ * silently overrode the real theme: in particular it cancelled
+ * `body { padding-top: 192px }`, the offset that clears the fixed header, so
+ * the top ~190px of every page was hidden behind it.
+ *
+ * Nothing here may restate a property theme.css already sets, except the
+ * header offset below, which only makes theme.css's own value dynamic.
+ */
+
+/* The header is `position: fixed`. These fallbacks are the server-rendered
+ * default; HeaderOffset replaces the variable with the element's measured
+ * height once mounted, so content can never be clipped. The values match the
+ * compacted header (rebrand.css) — 160 / 120 / 70px — not the source theme's
+ * taller 192 / 117 / 50px, so the first paint already reserves the right space.
+ *
+ * The selector is `html body`, not `body`: Next orders the emitted CSS chunks
+ * by module graph, so theme.css can land after this file and a plain `body`
+ * rule would lose the tie. The extra element bumps specificity instead. */
+html body {
+  padding-top: var(--cdo-header-height, 160px);
+}
+
+html {
+  scroll-padding-top: var(--cdo-header-height, 160px);
+}
+
+@media (max-width: 1023px) {
+  html body {
+    padding-top: var(--cdo-header-height, 120px);
+  }
+
+  html {
+    scroll-padding-top: var(--cdo-header-height, 120px);
+  }
+}
+
+@media (max-width: 767px) {
+  html body {
+    padding-top: var(--cdo-header-height, 70px);
+  }
+
+  html {
+    scroll-padding-top: var(--cdo-header-height, 70px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * Mobile overflow guards
+ *
+ * Three constructs pushed the page wider than the viewport at 375px, each
+ * producing a horizontal scrollbar the source site does not have:
+ *   - long breadcrumb labels, which are a single unbreakable string;
+ *   - Swiper tracks, whose slides are sized in JS and can exceed the container
+ *     by the gutter width before the first layout pass settles;
+ *   - <select> controls, which size themselves to their widest option — the
+ *     branch picker lists "Woluwe-Saint-Lambert — 1200 Woluwe-Saint-Lambert".
+ * ------------------------------------------------------------------------ */
+
+.breadcrumb_last,
+.breadcrumb-list li,
+.shop-breadcrumb li {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.swiper-initialized {
+  overflow: hidden;
+}
+
+.shop-row > *,
+.shop-layout > *,
+.cart-layout > * {
+  min-width: 0;
+}
+
+.shop-field select,
+.shop-field input,
+.shop-field textarea {
+  max-width: 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* The theme gives `#breadcrumbs` `overflow-x: auto` so a long trail scrolls
+ * inside its bar on small screens, but the element renders as `display: inline`
+ * — and overflow has no effect on an inline box, so the trail escaped and
+ * widened the whole document. Making it a block restores the intended
+ * behaviour without changing how it looks on desktop. */
+#breadcrumbs,
+.breadcrumbs {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+#breadcrumbs > span,
+.breadcrumbs > span {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* Last-resort guard. A handful of theme rules carry negative right margins
+ * sized for the desktop grid (e.g. `.button--container-read-more`), which push
+ * a few pixels past a 375px viewport and add a horizontal scrollbar. `clip`
+ * contains them without creating a scroll container, so `position: sticky`
+ * inside the page keeps working. */
+.vendre-page-content {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.25rem 4rem;
+  color: #1f2b3d;
+}
+
+.vendre-page-content h1,
+.vendre-page-content h2,
+.vendre-page-content h3,
+.vendre-page-content h4,
+.vendre-page-content h5,
+.vendre-page-content h6 {
+  color: #12233d;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+  font-weight: 700;
+}
+
+.vendre-page-content p,
+.vendre-page-content li,
+.vendre-page-content span {
+  color: #374151;
+  line-height: 1.7;
+}
+
+.vendre-page-content a {
+  color: #163d62;
+  text-decoration: none;
+}
+
+.vendre-page-content a:hover {
+  text-decoration: underline;
+}
+
+.vendre-page-content img,
+.vendre-page-content picture,
+.vendre-page-content source {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.vendre-page-content figure,
+.vendre-page-content picture,
+.vendre-page-content img {
+  margin: 0;
+  border-radius: 18px;
+}
+
+.vendre-page-content .hero-header,
+.vendre-page-content .glb-pagina-header {
+  margin-bottom: 2rem;
+}
+
+/* The page's hero: edge to edge (out of the 1280px column) with a square
+   photo, and, on desktop, the whole height left below the header — the same
+   hero as the home and buy pages (height rule in rebrand.css). */
+.vendre-page-content > .glb-pagina-header:first-child {
+  margin-right: calc(50% - 50vw);
+  margin-left: calc(50% - 50vw);
+  margin-bottom: 0;
+}
+
+.vendre-page-content > .glb-pagina-header:first-child .hero-header {
+  margin-bottom: 0;
+}
+
+.vendre-page-content > .glb-pagina-header:first-child .mobile-background,
+.vendre-page-content > .glb-pagina-header:first-child picture,
+.vendre-page-content > .glb-pagina-header:first-child img {
+  border-radius: 0;
+}
+
+/* Less air between the hero (its USP strip and breadcrumb) and the first section. */
+body .vendre-page-content > .glb-pagina-header:first-child + section.padding {
+  padding-top: 32px;
+}
+
+@media (max-width: 639px) {
+  body .vendre-page-content > .glb-pagina-header:first-child + section.padding {
+    padding-top: 20px;
+  }
+}
+
+.vendre-page-content .container,
+.vendre-page-content .row {
+  width: 100%;
+  max-width: 100%;
+}
+
+.vendre-page-content .text--wit,
+.vendre-page-content .text--wit * {
+  color: #fff !important;
+}
+
+.vendre-page-content ul,
+.vendre-page-content ol {
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+
+.vendre-page-content .wp-block-lazyblock-pagina-header,
+.vendre-page-content section,
+.vendre-page-content article,
+.vendre-page-content div {
+  box-sizing: border-box;
+}
+
+main {
+  overflow-x: clip;
+}
+
+/* ------------------------------------------------ buy page (BuyLandingPage.tsx)
+   The hero and the text + image blocks use the theme's own markup (same as
+   the home page); the rules below only style the page's own sections. */
+.buy-page {
+  color: #172b3f;
+}
+
+.buy-page__hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+body .button.buy-page__hero-ghost {
+  background: transparent;
+  color: #fff;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+body .button.buy-page__hero-ghost:hover {
+  background: #fff;
+  color: var(--gwk-blauw);
+}
+
+/* "Nous rendre visite" scrolls down to the finder (it stops below the fixed
+   header thanks to the page-wide `scroll-padding-top` at the top of this file). */
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.buy-page) {
+    scroll-behavior: smooth;
+  }
+}
+
+.buy-page__section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 5rem clamp(1.25rem, 5vw, 5rem);
+}
+
+.buy-page__section h2 {
+  margin: 0 0 1.5rem;
+  font-size: 2.25rem;
+  line-height: 1.15;
+}
+
+/* "Montrez qui vous êtes…": the text on the left (the wider column), the six
+   categories on the right, three per line. */
+.buy-page__universe {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: 3rem;
+  align-items: start;
+}
+
+.buy-page__universe h2 {
+  font-size: 2rem;
+}
+
+.buy-page__universe-text p {
+  margin: 0;
+  line-height: 1.8;
+}
+
+.buy-page__categories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.buy-page__category {
+  display: flex;
+  overflow: hidden;
+  padding: 0;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-end;
+}
+
+.buy-page__category img {
+  display: block;
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.buy-page__category-label {
+  display: flex;
+  flex: 1;
+  min-height: 64px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.75rem 0.9rem;
+  background: #edf1ef;
+  color: #172b3f;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.buy-page__category-arrow {
+  flex: 0 0 auto;
+  color: var(--gwk-goud);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+/* "Produits populaires": gold centred title, Or / Argent filters on the left
+   (plain text, the selected one underlined), compact product cards. */
+.buy-page__popular {
+  padding-top: 1rem;
+}
+
+body .buy-page__popular h2 {
+  color: var(--gwk-goud);
+  text-align: center;
+}
+
+.buy-popular__filters {
+  display: flex;
+  justify-content: flex-start;
+  gap: 28px;
+  margin: 0 0 1.5rem;
+}
+
+.buy-popular__filter {
+  appearance: none;
+  margin: 0;
+  padding: 4px 0 6px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: none;
+  color: var(--gwk-blauw);
+  font: 700 16px/1.2 "Interstate", sans-serif;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.buy-popular__filter:hover {
+  color: var(--gwk-goud);
+}
+
+.buy-popular__filter[aria-pressed="true"] {
+  color: var(--gwk-goud);
+  border-bottom-color: var(--gwk-goud);
+}
+
+.buy-popular__filter:focus-visible {
+  outline: 2px solid var(--gwk-goud);
+  outline-offset: 4px;
+}
+
+.buy-popular__grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.buy-card {
+  display: flex;
+}
+
+.buy-card__link {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border: 1px solid var(--grijs-300);
+  background: #fff;
+  color: inherit;
+  text-decoration: none;
+  box-shadow: 0 1px 3px rgba(31, 51, 82, 0.06);
+  transition: box-shadow 0.2s;
+}
+
+.buy-card__link:hover {
+  text-decoration: none;
+  box-shadow: 0 8px 22px rgba(31, 51, 82, 0.13);
+}
+
+.buy-card__media {
+  display: flex;
+  aspect-ratio: 4 / 3;
+  padding: 12px;
+  background: var(--grijs-100);
+}
+
+.buy-card__media picture {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.buy-card__media img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.buy-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 12px 12px 12px;
+}
+
+/* The whole name, never cut: at least two lines tall so that, in a row, the
+   facts below start at the same height. */
+body .buy-card__name {
+  min-height: 2.8em;
+  margin: 0 0 8px;
+  color: var(--gwk-blauw);
+  font: 700 14px/1.4 "Interstate", sans-serif;
+  text-transform: none;
+  overflow-wrap: break-word;
+}
+
+/* Key facts as a small table: label on the left, value on the right. */
+body .buy-card__specs {
+  margin: 0 0 10px;
+  padding: 0;
+  border-top: 1px solid var(--grijs-300);
+}
+
+.buy-card__spec {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 3px 0;
+  border-bottom: 1px solid var(--grijs-300);
+}
+
+body .buy-card__spec dt {
+  flex: 0 0 auto;
+  margin: 0;
+  color: var(--grijs-700);
+  font: 400 11px/1.4 "Interstate", sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+body .buy-card__spec dd {
+  min-width: 0;
+  margin: 0;
+  color: var(--gwk-blauw);
+  font: 700 13px/1.4 "Interstate", sans-serif;
+  text-align: right;
+}
+
+/* Price and availability, always at the bottom of the card. */
+.buy-card__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.buy-card__price {
+  color: var(--gwk-blauw);
+  font: 700 17px/1.2 "Interstate", sans-serif;
+}
+
+.buy-card__stock {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #17803d;
+  font: 700 12px/1.3 "Interstate", sans-serif;
+}
+
+.buy-card__stock-badge {
+  flex: 0 0 auto;
+  color: #18b949;
+}
+
+.buy-card__stock[data-tone="out"] {
+  color: var(--grijs-700);
+}
+
+.buy-card__stock[data-tone="out"] .buy-card__stock-badge {
+  color: var(--grijs-500);
+}
+
+.buy-page__popular-more {
+  margin-top: 1.25rem;
+  text-align: left;
+}
+
+.buy-page__all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  color: var(--gwk-goud);
+  font: 700 14px/1 "Interstate", sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.buy-page__all-link:hover {
+  color: var(--gwk-blauw);
+}
+
+/* FAQ block: the "all questions" button under the list. */
+body .buy-page__faq .faq {
+  margin-bottom: 28px;
+}
+
+/* Twelve products per metal; fewer on narrower grids so that the last row is
+   never half empty (5 columns: 10, 4: 8, 3: 9, 2: 8). */
+@media (max-width: 1199.98px) {
+  .buy-popular__grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .buy-popular__grid > li:nth-child(n + 11) {
+    display: none;
+  }
+}
+
+@media (max-width: 1099.98px) {
+  .buy-popular__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .buy-popular__grid > li:nth-child(n + 9) {
+    display: none;
+  }
+}
+
+@media (max-width: 1023.98px) {
+  .buy-page__universe {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .buy-page__section {
+    padding: 3rem 1rem;
+  }
+
+  .buy-page__section h2,
+  .buy-page__universe h2 {
+    font-size: 1.75rem;
+  }
+
+  .buy-popular__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .buy-popular__grid > li:nth-child(9) {
+    display: flex;
+  }
+
+  .buy-page__categories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .buy-card__media {
+    padding: 10px;
+  }
+
+  .buy-card__body {
+    padding: 12px 10px 12px;
+  }
+
+  body .buy-card__name {
+    margin-bottom: 10px;
+    font-size: 13.5px;
+  }
+
+  .buy-card__spec {
+    gap: 6px;
+    padding: 5px 0;
+  }
+
+  body .buy-card__spec dt {
+    font-size: 10px;
+  }
+
+  body .buy-card__spec dd {
+    font-size: 12px;
+  }
+
+  .buy-card__price {
+    font-size: 16px;
+  }
+
+  .buy-card__stock {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 519px) {
+  .buy-popular__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .buy-popular__grid > li:nth-child(9) {
+    display: none;
+  }
+}
+
+/* At exactly 1024px wide (e.g. an iPad in landscape) the desktop menu is shown
+   (≥1024px) but the theme's `max-width:1024px` drawer rules still hit it: the
+   drawer's round icons over the labels and 64px-tall links. Undone for that
+   single width. */
+@media (min-width: 1024px) and (max-width: 1024.98px) {
+  html body .header .bottom-bar ul.main-menu li.menu-item > a[class*="menu-"] {
+    display: inline-block;
+    width: auto;
+    height: auto;
+  }
+
+  html body .header .bottom-bar ul.main-menu li.menu-item > a[class*="menu-"]::after {
+    content: none !important;
+  }
+}
+
+/* Menu folded after a click: hides the hover dropdown until the pointer leaves
+   the menu (see Header.tsx). Desktop only — on the mobile drawer the submenus
+   are driven by the `.active` panel state, and this rule (added by closeMobile,
+   which sets `collapsed` after any navigation) would otherwise keep hiding them
+   with `display:none` when the drawer is reopened. */
+@media (min-width: 1024px) {
+  body .header .bottom-bar ul.main-menu.is-collapsed li.menu-item .menu-item__list {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+}
+
+/* Footer accordion (Footer.tsx). The group title is a <button> so it can be
+   reached with the keyboard; it reads exactly like the theme's plain title. */
+.footer__navigation-toggle {
+  appearance: none;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-align: left;
+  cursor: default;
+}
+
+@media (max-width: 639px) {
+  .footer__navigation-toggle {
+    padding-right: 24px; /* keeps the text clear of the chevron */
+    cursor: pointer;
+  }
+
+  /* The theme caps each unfolded link row at 30px, sized for its bare links;
+     the touch padding added below makes them 46px tall, so the cap is raised. */
+  body .footer__navigation > ul.footer__navigation-group.active ul.footer__navigation-group-content li {
+    max-height: 64px;
+  }
+
+  /* The newsletter group has nothing to fold: no chevron. */
+  body .footer__navigation > ul.footer__navigation-group.footer__navigation-group--newsletter::after {
+    content: none;
+  }
+}
+
+/* Home "Qu'est-ce que vous voulez faire ?" band (page.tsx): shorter than the
+   theme's 80px-padded section, and its two services centred under the heading
+   (the theme's 3-column grid left them off-centre with an empty third column). */
+body section.padding.home-services-band {
+  padding: 48px 0;
+}
+
+body section.home-services-band h2 {
+  margin-bottom: 28px;
+}
+
+body .diensten.home-services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px 72px;
+  max-width: none;
+}
+
+body .diensten.home-services .dienst {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 1023px) {
+  body section.padding.home-services-band {
+    padding: 32px 0;
+  }
+}
+
+@media (max-width: 639px) {
+  body section.padding.home-services-band {
+    padding: 24px 0;
+  }
+
+  body section.home-services-band h2 {
+    margin-bottom: 18px;
+  }
+
+  body .diensten.home-services {
+    gap: 12px 40px;
+  }
+}
+
+/* Branch finder with no location published yet (LocationFinder.tsx): the
+   invitation to the shop on the left, the map (or its placeholder) on the right. */
+.locatiezoeker__visit {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 48px;
+  align-items: center;
+  margin-top: 32px;
+  text-align: left;
+}
+
+body .locatiezoeker .locatiezoeker__visit-title {
+  margin: 0 0 12px;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.locatiezoeker__visit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.locatiezoeker__visit-map {
+  height: 340px;
+  border: 1px solid var(--grijs-300);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--grijs-100);
+}
+
+.locatiezoeker__visit-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Until BRAND_SHOP_ADDRESS is set: a quiet map-like panel, no fake pin. */
+.locatiezoeker__map-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 100%;
+  padding: 24px;
+  text-align: center;
+  color: var(--gwk-blauw);
+  background-color: var(--grijs-100);
+  background-image:
+    linear-gradient(rgba(31, 51, 82, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31, 51, 82, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.locatiezoeker__map-placeholder svg {
+  color: var(--gwk-goud);
+  margin-bottom: 4px;
+}
+
+.locatiezoeker__map-placeholder span {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+@media (max-width: 1023.98px) {
+  .locatiezoeker__visit {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    margin-top: 20px;
+  }
+
+  .locatiezoeker__visit-map {
+    height: 260px;
+  }
+}
+
+@media (max-width: 639px) {
+  .locatiezoeker__visit-actions .button {
+    flex: 1 1 100%;
+  }
+}
+
+/* The header offset is applied once, on <body> (HeaderOffset). A site bundle wrapper
+   must never add its own, or a blank band appears above the page content. */
+.site-shop,
+.site-preowned,
+.site-auction {
+  padding-top: 0 !important;
+}
+
+/* Touch comfort: on small or touch screens the small links get a larger hit area
+   (without changing how they look). */
+@media (pointer: coarse), (max-width: 1023.98px) {
+  .footer__navigation-group-content a,
+  .footer__sub-menu a,
+  .footer__top-links a {
+    display: inline-block;
+    padding: 9px 0;
+  }
+
+  .shop-breadcrumb a,
+  .breadcrumbs a {
+    display: inline-block;
+    padding: 12px 2px;
+  }
+
+  .faq__title {
+    padding: 10px 0;
+  }
+
+  .text-button {
+    display: inline-block;
+    padding: 10px 0;
+  }
+
+  /* The theme pins the arrow 5px from the top of a bare link; with the 10px
+     added above it would float over the text: centre it on the first line
+     (10px padding + half the 31.5px line - half the 10px arrow). The extra
+     `html` outranks the theme's rule whatever the stylesheet order. */
+  html body .text-button:after {
+    top: 21px;
+  }
+}
+
+/* --------------------------------------------------------- cookie banner */
+
+/* The footer link is a <button> (it dispatches an event, not a URL) but must
+   read exactly like the plain-text links beside it. */
+button.open-cookie-popup {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-align: inherit;
+}
+
+.cookie-consent {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+  pointer-events: none;
+}
+
+.cookie-consent__box {
+  pointer-events: auto;
+  width: 100%;
+  max-width: 720px;
+  background: #1f3352;
+  color: #fff;
+  border-top: 3px solid #cdb27a;
+  border-radius: 8px;
+  padding: 20px 24px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+}
+
+.cookie-consent__text {
+  flex: 1 1 320px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cookie-consent__title {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+/* The theme's `body p` sets the brand blue and its own font on every <p>,
+   which made this text invisible on the blue box. */
+.cookie-consent__text p {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.cookie-consent__text a {
+  color: #cdb27a;
+  text-decoration: underline;
+}
+
+.cookie-consent__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.cookie-consent .shop-button--ghost {
+  border-color: #fff;
+  color: #fff;
+}
+
+.cookie-consent .shop-button--ghost:hover:not(:disabled) {
+  background: #fff;
+  color: #1f3352;
+}
+
+/* ------------------------------------------------- image-slot placeholder */
+
+/* theme.css's .accent-image:after paints a gold panel behind the right half
+   of whatever sits here; only img/picture children get position:relative +
+   z-index:1 from the theme, so a plain placeholder div needs the same
+   treatment to sit above that gold panel instead of looking clipped by it. */
+.accent-image__placeholder {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #1f3352;
+  color: #cdb27a;
+}
+
+.accent-image__mark {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 6vw, 48px);
+  letter-spacing: 0.04em;
+  border: 1.5px solid #cdb27a;
+  border-radius: 50%;
+  width: 1.9em;
+  height: 1.9em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.accent-image__label {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #cdb27a;
+  opacity: 0.85;
+}
+
+/* ------------------------------------------------------- newsletter section */
+
+.newsletter-section {
+  padding: 48px 0;
+}
+
+.newsletter-section__box {
+  background: #1f3352;
+  border-top: 3px solid #cdb27a;
+  border-radius: 8px;
+  padding: 32px clamp(20px, 4vw, 48px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  color: #fff;
+}
+
+.newsletter-section__text {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.newsletter-section__text h2 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: clamp(20px, 2.4vw, 26px);
+}
+
+.newsletter-section__text p {
+  margin: 0;
+  color: #dbe0ea;
+}
+
+.newsletter-section__form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex: 1 1 320px;
+  max-width: 460px;
+}
+
+.newsletter-section__form input {
+  flex: 1 1 200px;
+  min-width: 0;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  padding: 12px 14px;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.newsletter-section__form input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.newsletter-section__form .shop-button {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.newsletter-section__success {
+  flex: 1 1 320px;
+  max-width: 460px;
+  margin: 0;
+  font-weight: 700;
+  color: #cdb27a;
+}
+
+.newsletter-section__error {
+  flex-basis: 100%;
+  margin: 6px 0 0;
+  color: #f3a6a6;
+  font-size: 13px;
+}
+
+.trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  margin-right: 16px;
+}
+
+.trust-badge svg {
+  color: #cdb27a;
+  flex-shrink: 0;
+}
+
+@media (max-width: 767px) {
+  .trust-badge {
+    display: none;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Page change: a gold bar at the top of the window starts on the click and
+   completes when the new page shows (NavigationProgress.tsx). No loading.tsx:
+   its early streaming turned every 404 into a 200. */
+html body .nav-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100000;
+  width: 100%;
+  height: 3px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+html body .nav-progress span {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #ae9a63, #e6d9b0);
+  box-shadow: 0 0 8px rgba(205, 178, 122, 0.7);
+}
+
+/* Quick at first, then slower and slower: it never reaches the end alone. */
+html body .nav-progress[data-state="loading"] {
+  opacity: 1;
+}
+
+html body .nav-progress[data-state="loading"] span {
+  width: 90%;
+  transition: width 10s cubic-bezier(0.08, 0.8, 0.2, 1);
+}
+
+html body .nav-progress[data-state="done"] {
+  opacity: 0;
+  transition: opacity 0.25s ease 0.2s;
+}
+
+html body .nav-progress[data-state="done"] span {
+  width: 100%;
+  transition: width 0.2s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html body .nav-progress[data-state] span {
+    transition: none;
+  }
+}
+
+/* Vendre (newer crawled pages): the breadcrumb wraps instead of scrolling
+   its end out of view (the theme's #breadcrumbs is a 28px scrolling strip),
+   and the "read more" button stays within the screen on phones. */
+html body .vendre-page-content #breadcrumbs {
+  height: auto;
+  overflow: visible;
+}
+
+html body .vendre-page-content #breadcrumbs > span {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: 4px;
+  width: auto;
+  line-height: 1.6;
+}
+
+html body .vendre-page-content #breadcrumbs * {
+  white-space: normal;
+}
+
+html body .vendre-page-content .button--container-read-more {
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}

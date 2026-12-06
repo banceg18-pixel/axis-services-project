@@ -1,0 +1,42 @@
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+.heading {
+  font: var(--h--large);
+  text-transform: uppercase;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.mobileMore {
+  display: none;
+  margin-top: 1.5rem;
+  text-align: center;
+}
+.moreLink {
+  color: var(--lichtblauw);
+  font-weight: 700;
+}
+@media (max-width: 1023px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 639px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .head :global(a) {
+    display: none;
+  }
+  .mobileMore {
+    display: block;
+  }
+}

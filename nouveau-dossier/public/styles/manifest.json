@@ -1,0 +1,41 @@
+{
+  "shop": {
+    "css": "/styles/shop.css",
+    "routes": "/boutique/**",
+    "wrapper": ".site-shop",
+    "sheets": 6,
+    "inlineBlocks": 3,
+    "assets": 82,
+    "downloaded": 0,
+    "reusedLocalFonts": 0,
+    "failures": 3,
+    "bytes": 1272276,
+    "fetchedAt": "2026-09-20T06:22:59.566Z"
+  },
+  "preowned": {
+    "css": "/styles/preowned.css",
+    "routes": "/occasion/**",
+    "wrapper": ".site-preowned",
+    "sheets": 2,
+    "inlineBlocks": 4,
+    "assets": 40,
+    "downloaded": 0,
+    "reusedLocalFonts": 8,
+    "failures": 1,
+    "bytes": 699624,
+    "fetchedAt": "2026-09-20T06:23:02.982Z"
+  },
+  "auction": {
+    "css": "/styles/auction.css",
+    "routes": "/encheres/**",
+    "wrapper": ".site-auction",
+    "sheets": 5,
+    "inlineBlocks": 1,
+    "assets": 15,
+    "downloaded": 0,
+    "reusedLocalFonts": 0,
+    "failures": 1,
+    "bytes": 440484,
+    "fetchedAt": "2026-09-20T06:23:05.822Z"
+  }
+}

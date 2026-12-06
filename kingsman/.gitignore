@@ -1,0 +1,33 @@
+node_modules/
+.next/
+.next-dev/
+out/
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+playwright-report/
+lighthouse/
+# Reference captures contain third-party imagery: keep them local only
+docs/reference-captures/
+
+# Vercel
+.vercel/
+.vercel-deploy/
+
+# local secrets (keys go in the host's environment variables)
+.env*.local
+.env
+.env*
+!.env.example
+
+.vercel
+
+# local only: audit captures, archives, tool settings, client's raw documents
+audit/
+versions/
+.claude/
+assets-src/provided/*.docx
+# source photos no longer used by the site
+assets-src/provided/hero-bg-unsplash-alexander-krivitskiy.jpg
+assets-src/provided/hero-bg-unsplash-leo-chen-silk.jpg
+assets-src/provided/*NOT-USED*

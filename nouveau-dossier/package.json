@@ -1,0 +1,52 @@
+{
+  "name": "maison-joubert",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "node --max-old-space-size=4096 node_modules/next/dist/bin/next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "data": "npm run data:catalog && npm run data:shop && npm run data:pages",
+    "data:catalog": "node scripts/import-catalog.mjs",
+    "data:shop": "node scripts/build-shop-data.mjs",
+    "data:pages": "node scripts/build-page-index.mjs",
+    "smoke": "node scripts/smoke-backend.mjs",
+    "crawl": "node scripts/crawl.mjs",
+    "audit:links": "node scripts/audit-links.mjs",
+    "audit:routes": "node scripts/audit-routes.mjs",
+    "assets:styles": "node scripts/fetch-site-styles.mjs",
+    "assets:shop-images": "node scripts/fetch-shop-images.mjs",
+    "audit:assets": "node scripts/audit-assets.mjs",
+    "audit:layout": "node scripts/audit-layout.mjs",
+    "assets:remote-images": "node scripts/fetch-remote-block-images.mjs",
+    "assets:orphans": "node scripts/find-orphan-images.mjs",
+    "mail:test": "node scripts/test-order-email.mjs",
+    "recolor": "node scripts/recolor-brand.mjs"
+  },
+  "dependencies": {
+    "bwip-js": "^4.11.4",
+    "next": "^15.5.4",
+    "nodemailer": "^10.0.10",
+    "pdfkit": "^0.20.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "swiper": "^11.2.10"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.2.0",
+    "@types/node": "^22.10.5",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pdfkit": "^0.17.6",
+    "@types/react": "^19.0.7",
+    "@types/react-dom": "^19.0.3",
+    "cheerio": "^1.0.0",
+    "eslint": "^9.18.0",
+    "eslint-config-next": "^15.5.4",
+    "graceful-fs": "^4.2.11",
+    "playwright": "^1.63.0",
+    "typescript": "^5.7.3",
+    "undici": "^7.2.0"
+  }
+}

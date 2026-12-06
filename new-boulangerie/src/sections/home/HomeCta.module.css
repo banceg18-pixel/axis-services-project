@@ -1,0 +1,16 @@
+/* reference/css/home.css: ehwn5t / 55yx1r / jbfryd */
+.section { position: relative; z-index: 1; display: flex; justify-content: center; width: 100%; overflow: clip; }
+.bg { position: absolute; inset: 0; }
+.bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+.container { position: relative; display: flex; justify-content: center; align-items: center; flex: 1 0 0; width: 1px; max-width: 1920px; min-height: 75vh; padding: 150px 40px; }
+.box { display: flex; flex-direction: column; align-items: center; gap: 40px; width: 80%; max-width: 1400px; padding: 60px 40px; border-radius: 40px; background: var(--c-cream); }
+.title { display: flex; flex-direction: column; gap: 12px; max-width: 800px; }
+.center { text-align: center; }
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .container { min-height: 0; padding: 120px 32px; }
+  .box { flex: 1 0 0; width: 1px; padding: 40px; }
+}
+@media (max-width: 809.98px) {
+  .container { min-height: 0; padding: 100px 20px; }
+  .box { width: 100%; padding: 24px; gap: 60px; }
+}

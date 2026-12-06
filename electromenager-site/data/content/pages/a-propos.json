@@ -1,0 +1,93 @@
+{
+  "slug": "a-propos",
+  "title": "Über Destocktatos",
+  "metaTitle": "Über Destocktatos",
+  "data": {
+    "intro": "Willkommen bei Destocktatos, Ihrem zuverlässigen Partner seit 2023 für alle Ihre Haushaltsgeräte. Unsere Mission: Ihnen Qualitätsprodukte zu wettbewerbsfähigen Preisen anbieten, begleitet von einem einwandfreien Kundendienst.",
+    "history": {
+      "title": "Unsere Geschichte",
+      "paragraphs": [
+        "Destocktatos entstand aus einer einfachen, aber anspruchsvollen Vision: den Einkauf von Haushaltsgeräten in Deutschland zu revolutionieren, indem wir höchste Qualität, faire Preise und persönlichen Kundenservice vereinen.",
+        "Gegründet von Experten für Hausgeräte und Technik, haben wir mit unserer neuen Filiale in Berlin das Ziel, Kunden in ganz Deutschland moderne Qualitätsgeräte anzubieten.",
+        "Im Laufe der Zeit haben wir unser Sortiment kontinuierlich erweitert. Jedes Produkt wird sorgfältig ausgewählt, um unseren hohen Standards bezüglich Zuverlässigkeit und Leistung zu entsprechen.",
+        "Heute beliefert Destocktatos tausende zufriedene Kunden in ganz Deutschland mit zuverlässigen Geräten und kostenlosem Versand."
+      ],
+      "image": "/assets/images/libres/magasin-rayons.jpg",
+      "imageAlt": "Regale eines Geschäfts mit Backöfen, Mikrowellen und Kleingeräten"
+    },
+    "mission": {
+      "title": "Unsere Mission",
+      "items": [
+        {
+          "icon": "check",
+          "title": "Qualität",
+          "text": "Hochwertige Produkte anbieten, die von unseren Experten getestet und geprüft wurden, um Leistung und Langlebigkeit zu garantieren."
+        },
+        {
+          "icon": "trending",
+          "title": "Zugänglichkeit",
+          "text": "Faire und wettbewerbsfähige Preise anbieten, damit sich jeder moderne Qualitäts-Haushaltsgeräte leisten kann."
+        },
+        {
+          "icon": "chat",
+          "title": "Service",
+          "text": "Einen herausragenden Kundendienst vor, während und nach dem Kauf bieten – für ein reibungsloses und zufriedenes Einkaufserlebnis."
+        }
+      ]
+    },
+    "commitments": {
+      "title": "Unsere Verpflichtungen",
+      "columns": [
+        [
+          {
+            "icon": "check",
+            "title": "Produkte rigoros auswählen",
+            "text": "Wir arbeiten direkt mit renommierten Herstellern und lokalen Handwerkern zusammen, um Ihnen ausnahmslose Produkte zu bieten, die unseren strengen Qualitätsansprüchen genügen."
+          },
+          {
+            "icon": "user",
+            "title": "Unser Team kontinuierlich schulen",
+            "text": "Unsere Berater bilden sich regelmäßig weiter, um ihre Expertise zu vertiefen und Ihnen persönliche, relevante Beratung zu bieten."
+          },
+          {
+            "icon": "award",
+            "title": "Beständig innovieren",
+            "text": "Wir suchen ständig nach neuen Wegen, Ihr Einkaufserlebnis zu verbessern – sowohl bei den Produkten als auch bei den Dienstleistungen."
+          }
+        ],
+        [
+          {
+            "icon": "leaf",
+            "title": "Nachhaltig handeln",
+            "text": "Unser Engagement für die Umwelt zeigt sich in ökologischen Verpackungen, Partnerschaften mit verantwortungsvollen Lieferanten und einer stetigen Reduzierung unseres CO₂-Fußabdrucks."
+          },
+          {
+            "icon": "handshake",
+            "title": "Lokale Gemeinschaften unterstützen",
+            "text": "Wir beteiligen uns aktiv am lokalen Leben – durch karitative Initiativen und Partnerschaften mit Vereinen."
+          }
+        ]
+      ]
+    },
+    "values": {
+      "title": "Unsere Werte",
+      "items": [
+        {
+          "icon": "bolt",
+          "title": "Excellenz",
+          "text": "Wir streben Exzellenz in allen Bereichen an: von der Produktauswahl über das Einkaufserlebnis bis zum Kundendienst."
+        },
+        {
+          "icon": "gift",
+          "title": "Großzügigkeit",
+          "text": "Wir glauben daran, der Gemeinschaft etwas zurückzugeben und unseren Erfolg mit denen zu teilen, die ihn brauchen."
+        },
+        {
+          "icon": "currency",
+          "title": "Integrität",
+          "text": "Wir handeln ehrlich und transparent in all unseren Geschäftsbeziehungen – so entsteht gegenseitiges Vertrauen."
+        }
+      ]
+    }
+  }
+}

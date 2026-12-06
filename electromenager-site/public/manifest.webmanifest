@@ -1,0 +1,12 @@
+{
+  "name": "Destocktatos - Électroménager au meilleur prix",
+  "short_name": "Destocktatos",
+  "description": "Électroménager de qualité livraison rapide",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#121212",
+  "icons": [
+    { "src": "/assets/images/branding/icon-destocktatos.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

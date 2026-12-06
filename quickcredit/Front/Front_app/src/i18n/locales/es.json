@@ -1,0 +1,237 @@
+{
+  "select_language": "Seleccionar idioma",
+  "landing": {
+    "top_bar": "El préstamo estudiantil pensado para financiar tus estudios, sin aval personal.",
+    "sticky_cta": "Solicitar mi préstamo",
+    "objectif_modal_title": "¿Qué tipo de préstamo estudiantil deseas?",
+    "min_payment_label": "Desde",
+    "min_payment_suffix": "/mes",
+    "taeg_label": "TAE fija",
+    "taeg_desc": "Tasa Anual Equivalente fija, sin seguro opcional. Ejemplo no contractual.",
+    "pillars_title": "Un préstamo para cada proyecto.",
+    "pillar_cta": "Solicitar un préstamo",
+    "pillar_travaux_title": "Matrícula y tasas",
+    "pillar_travaux_desc": "Financia tu matrícula y tasas de inscripción sin esperar la ayuda familiar.",
+    "pillar_auto_title": "Alojamiento estudiantil",
+    "pillar_auto_desc": "Fianza, primer alquiler, mudanza: una ayuda para instalarte con tranquilidad.",
+    "pillar_tresorerie_title": "Portátil y material",
+    "pillar_tresorerie_desc": "Ordenador, material o equipo necesario para tu formación.",
+    "pillar_vacances_title": "Carné de conducir",
+    "pillar_vacances_desc": "Financia tu carné de conducir para ganar autonomía durante tus estudios.",
+    "how_title": "Una financiación pensada para la realidad estudiantil.",
+    "step1_title": "Dedicado a estudiantes",
+    "step1_text": "Un producto pensado para los gastos ligados a sus estudios.",
+    "step2_title": "Sin aval personal",
+    "step2_text": "No se solicita ningún aval personal en el marco de la oferta, sujeto a las condiciones aplicables.",
+    "step3_title": "Condiciones explicadas con claridad",
+    "step3_text": "Importe, duración, tasa, coste total y reembolso deben ser comprensibles antes de cualquier decisión.",
+    "step4_title": "Respuesta rápida",
+    "step4_text": "Una primera respuesta en 24h laborables tras tu solicitud, para avanzar sin esperar.",
+    "how_bottom_title": "Un crédito sigue siendo un compromiso financiero.",
+    "how_bottom_text": "Antes de comprometerse, verifique el importe solicitado, la tasa, el coste total, la duración, las cuotas mensuales y las condiciones de reembolso. Solicite solo lo que su situación le permita devolver.",
+    "reviews_title": "Opiniones y comentarios",
+    "footer_legal": "Aviso Legal",
+    "footer_privacy": "Privacidad",
+    "review_0_name": "Camille R.",
+    "review_0_text": "«Gracias a ellos pude pagar mis tasas de matrícula sin esperar a mis padres. Solicitud tramitada en una semana, asesor encantador.»",
+    "review_1_name": "Thomas D.",
+    "review_1_text": "«Estudiante sin aval, pensé que nadie aceptaría mi expediente. StudCredit dijo que sí en pocos días, sin complicaciones.»",
+    "review_2_name": "Hakim B.",
+    "review_2_text": "«Financié mi año en el extranjero sin que mis padres tuvieran que avalarme. Sencillo, rápido y transparente de principio a fin.»",
+    "review_3_name": "Sophie M.",
+    "review_3_text": "«El simulador me dio una idea clara de inmediato. El asesor hizo el resto, casi sin esfuerzo por mi parte.»",
+    "review_4_name": "Jules P.",
+    "review_4_text": "«Rechazado por mi banco estudiantil habitual, aceptado en 3 semanas con ellos, a una tasa mucho mejor. Gracias.»",
+    "review_5_name": "Aïcha D.",
+    "review_5_text": "«El portal del cliente está muy bien hecho. Siempre sé exactamente en qué punto está mi expediente, sin tener que escribir por correo cada cinco minutos.»"
+  },
+  "simulator": {
+    "title": "Simule su préstamo estudiantil",
+    "project_type": "Tipo de proyecto",
+    "project_placeholder": "Seleccione el motivo del crédito",
+    "amount": "Importe deseado",
+    "duration": "Plazo de amortización",
+    "duration_months": "{{n}} meses",
+    "duration_years": "{{n}} años",
+    "cta_continue": "Continuar",
+    "cta_loading": "Preparando…",
+    "motifs": {
+      "travaux": "Matrícula y tasas",
+      "auto": "Alojamiento estudiantil",
+      "tresorerie": "Portátil y material",
+      "vacances": "Carné de conducir",
+      "autre": "Otro proyecto estudiantil"
+    }
+  },
+  "form": {
+    "continue": "Continuar",
+    "back": "Atrás",
+    "submit": "Enviar mi solicitud",
+    "processing": "Procesando…"
+  },
+  "form_steps": {
+    "prequal": "Precalificación",
+    "identite": "Datos personales",
+    "situation": "Situación financiera",
+    "projet": "Su proyecto",
+    "documents": "Documentos justificativos"
+  },
+  "prequal": {
+    "pro_status": "Situación laboral",
+    "housing_status": "Situación de vivienda actual",
+    "income": "Ingresos netos mensuales (antes de impuestos)",
+    "charges": "Gastos mensuales (préstamos actuales)",
+    "pro_options": {
+      "cdi": "Empleado fijo / Funcionario",
+      "cdd": "Contrato temporal / ETT",
+      "independant": "Autónomo / Empresario",
+      "retraite": "Jubilado",
+      "autre": "Otro"
+    },
+    "housing_options": {
+      "proprietaire": "Propietario",
+      "locataire": "Inquilino",
+      "heberge": "Alojado gratuitamente"
+    }
+  },
+  "identite": {
+    "identity_card": "Identidad",
+    "validate_section": "Confirmar",
+    "contact_card": "Datos de contacto",
+    "address_card": "Dirección de residencia",
+    "civility": "Tratamiento",
+    "select": "Seleccionar",
+    "firstname": "Nombre",
+    "lastname": "Apellido",
+    "birthdate": "Fecha de nacimiento",
+    "birthplace": "Lugar de nacimiento",
+    "birthplace_placeholder": "Ciudad de nacimiento",
+    "email": "Dirección de correo electrónico",
+    "phone": "Número de teléfono",
+    "address": "Dirección",
+    "address_placeholder": "Calle Mayor 12",
+    "zipcode": "Código postal",
+    "city": "Ciudad",
+    "city_placeholder": "Madrid",
+    "civility_options": {
+      "M.": "Sr.",
+      "Mme": "Sra."
+    }
+  },
+  "situation": {
+    "info_title": "Bueno saber",
+    "info_body": "Esta información nos ayuda a analizar su capacidad de reembolso de forma segura.",
+    "employer": "Empleador",
+    "employer_placeholder": "Nombre de la empresa",
+    "seniority": "Antigüedad",
+    "seniority_current": "Antigüedad en la situación actual",
+    "housing": "Situación de vivienda",
+    "anciennete_options": {
+      "moins6mois": "Menos de 6 meses",
+      "6a12mois": "6 a 12 meses",
+      "1a3ans": "1 a 3 años",
+      "3a5ans": "3 a 5 años",
+      "plus5ans": "Más de 5 años"
+    },
+    "housing_options": {
+      "proprietaire": "Propietario",
+      "locataire": "Inquilino",
+      "heberge": "Alojado (gratis)"
+    }
+  },
+  "projet": {
+    "simulation_title": "Simulación seleccionada",
+    "amount": "Importe",
+    "duration": "Plazo",
+    "monthly": "Cuota mensual",
+    "credit_cost": "Coste total del crédito",
+    "motif_label": "Motivo del crédito",
+    "motifs": {
+      "travaux": "Matrícula y tasas",
+      "auto": "Alojamiento estudiantil",
+      "tresorerie": "Portátil y material",
+      "vacances": "Carné de conducir",
+      "autre": "Otro proyecto estudiantil"
+    }
+  },
+  "documents": {
+    "intro": "Para finalizar el estudio de su expediente, envíenos los documentos indicados a continuación.",
+    "security_title": "Seguridad bancaria garantizada",
+    "security_body": "Sus documentos están cifrados de extremo a extremo y solo son accesibles al personal autorizado.",
+    "id_type_label": "Tipo de documento de identidad",
+    "verified": "Verificado",
+    "replace": "Reemplazar",
+    "drag_drop": "Arrastre y suelte su documento aquí",
+    "browse": "buscar sus archivos",
+    "file_hint": "PDF, JPG, PNG · Máx. 10 MB",
+    "school_title": "Certificado de escolaridad",
+    "school_subtitle": "De menos de 3 meses, justifica su condición de estudiante.",
+    "id_title": "Documento de identidad",
+    "id_subtitle": "DNI, pasaporte o permiso de residencia.",
+    "residence_title": "Justificante de domicilio",
+    "residence_subtitle": "De menos de 3 meses, a su nombre.",
+    "residence_tooltip": "Factura de electricidad o internet, contrato de alquiler, certificado de empadronamiento, o cualquier otro documento que acredite su domicilio.",
+    "id_types": {
+      "cni": "DNI",
+      "passeport": "Pasaporte",
+      "titre_sejour": "Permiso de residencia"
+    },
+    "consent_title": "Consentimiento y validación",
+    "consent1": "Certifico la exactitud de la información proporcionada.",
+    "consent2": "Acepto los Términos y Condiciones y la política de privacidad de {{brand}}.",
+    "consent3": "Consiento el uso de mis datos para procesar mi solicitud (RGPD).",
+    "privacy_policy": "Leer la política de privacidad"
+  },
+  "success_popup": {
+    "title": "Su expediente se ha creado correctamente",
+    "body": "Solo tiene que consultar su correo electrónico para encontrar toda la información relativa a su expediente.",
+    "cta": "Ok"
+  },
+  "otp": {
+    "title": "Verificación de seguridad",
+    "email_fallback": "su dirección de correo electrónico",
+    "subtitle1": "Se ha enviado un código de verificación a",
+    "subtitle2": "Introdúzcalo a continuación para confirmar su solicitud.",
+    "error_send": "Fallo al enviar el código.",
+    "resend_success": "Se ha enviado un nuevo código.",
+    "error_resend": "Fallo al reenviar el código.",
+    "validating": "Validando...",
+    "validate_button": "Validar código",
+    "resend_button": "Reenviar código por correo"
+  },
+  "loading": {
+    "title": "Analizando su expediente...",
+    "subtitle": "Nuestras herramientas verifican sus documentos de forma segura. Esto tomará menos de un minuto.",
+    "step_id": "Verificación de identidad",
+    "step_rib": "Análisis del justificante de domicilio",
+    "step_profile": "Evaluación del perfil",
+    "step_confirm": "Envío de confirmación"
+  },
+  "success": {
+    "title": "Su solicitud ha sido enviada",
+    "next_steps": "Próximos pasos",
+    "timeline_verif_title": "Verificación del expediente",
+    "timeline_verif_desc": "Verificamos la conformidad de sus documentos.",
+    "timeline_analysis_title": "Análisis financiero",
+    "timeline_analysis_desc": "Estudio detallado de su capacidad de endeudamiento.",
+    "timeline_contact_title": "Consulta con un asesor",
+    "timeline_contact_desc": "Un asesor dedicado le contactará para validar su proyecto.",
+    "timeline_decision_title": "Decisión y liberación de fondos",
+    "timeline_decision_desc": "Envío del contrato oficial y transferencia bancaria a su cuenta.",
+    "amount": "Monto",
+    "duration": "Duración",
+    "monthly": "Mensualidad",
+    "confirmation_sent": "Confirmación enviada a",
+    "dossier_number": "Número de expediente",
+    "home": "Volver al inicio"
+  },
+  "app": {
+    "motif_required": "Motivo requerido",
+    "error_session": "Sesión expirada. Por favor, vuelva al inicio.",
+    "not_found_title": "Página no encontrada",
+    "not_found_body": "Esta ruta no existe o su sesión expiró.",
+    "home_button": "Volver al inicio",
+    "error_network": "Imposible contactar al servidor. Verifique su conexión.",
+    "loading": "Cargando..."
+  }
+}

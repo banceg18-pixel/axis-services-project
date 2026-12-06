@@ -1,0 +1,87 @@
+/* Boutons — valeurs exactes du style.css source (.button et variantes). */
+.button {
+  border-radius: 4px;
+  font: 700 1rem/100% var(--font-interstate);
+  text-align: center;
+  border: none;
+  outline: none;
+  padding: 16px 20px;
+  transition: 0.4s all;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+.button:disabled,
+.button[aria-disabled='true'] {
+  opacity: 0.55;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.small {
+  padding: 12px 14px;
+  font: 700 0.9rem/100% var(--font-interstate);
+}
+.large {
+  padding: 22px 30px;
+  font-size: 1.125rem;
+}
+.block {
+  display: flex;
+  width: 100%;
+}
+
+/* Variantes */
+.primary {
+  color: var(--wit);
+  background-color: var(--lichtblauw);
+}
+.primary:hover,
+.primary.active {
+  color: var(--wit);
+  background-color: var(--gwk-blauw);
+}
+
+.secondary {
+  color: var(--gwk-blauw);
+  background-color: var(--grijs-100);
+}
+.secondary:hover,
+.secondary.active {
+  color: var(--wit);
+  background-color: var(--gwk-blauw);
+}
+
+.diap {
+  color: var(--gwk-blauw);
+  background-color: var(--wit);
+}
+.diap:hover,
+.diap.active {
+  color: var(--wit);
+  background-color: var(--lichtblauw);
+}
+
+.ghost {
+  color: var(--lichtblauw);
+  background: transparent;
+  box-shadow: 0 0 0 2px var(--lichtblauw) inset;
+}
+.ghost:hover,
+.ghost.active {
+  color: var(--gwk-blauw);
+  box-shadow: 0 0 0 2px var(--gwk-blauw) inset;
+}
+
+.cta {
+  color: var(--gwk-blauw);
+  background-color: var(--cta-geel);
+}
+.cta:hover,
+.cta.active {
+  color: var(--gwk-blauw);
+  background-color: #ffd23e;
+}

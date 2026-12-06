@@ -1,0 +1,99 @@
+/**
+ * TOKENS DE DESIGN — MISSION §14.
+ * Valeurs EXACTES extraites du style.css du site source
+ * (thème goudwisselkantoor/ferrari/gwk-styleguide). Ne jamais arrondir.
+ */
+
+:root {
+  /* ---- Couleurs de marque ---- */
+  --gwk-blauw: #001f78; /* bleu primaire */
+  --gwk-goud: #ae9a63; /* or */
+  --gwk-goud-wcag: #a89167; /* or, variante contraste AA */
+  --geel: #ffe649; /* jaune */
+  --cta-geel: #febd00; /* jaune CTA (ambre) */
+  --lichtblauw: #3b82f6; /* bleu clair */
+  --groen: #18b949; /* vert */
+  --groen-600: #198754; /* vert foncé */
+  --rood: #bf2727; /* rouge (erreurs) */
+  --aftersale-paars: #a98eda; /* violet after-sale */
+  --wit: #ffffff;
+
+  /* ---- Échelle de gris ---- */
+  --grijs-100: #f5f5f6;
+  --grijs-300: #ededed;
+  --grijs-500: #a8a9af;
+  --grijs-700: #808487;
+  --grijs-900: #3e404f;
+
+  /* ---- Familles de police ---- */
+  --font-interstate: 'Interstate', 'Interstate Fallback', system-ui, -apple-system, 'Segoe UI',
+    Roboto, Helvetica, Arial, sans-serif;
+  --font-icons: 'gwk-icons';
+
+  /* ---- Typographie : titres (≥640px) ---- */
+  --h--x-large: 900 3.5rem/1em var(--font-interstate);
+  --h--large: 900 2.75rem/1em var(--font-interstate);
+  --h--medium: 900 2.2rem/1em var(--font-interstate);
+  --h--medium-lc: 900 2.75rem/1em var(--font-interstate);
+  --h--small: 900 1.875rem/1em var(--font-interstate);
+  --h--x-small: 900 1.5rem/1em var(--font-interstate);
+  --h--xx-small: 900 1.125rem/1em var(--font-interstate);
+  --h--xx-small-lc: 700 20px/125% var(--font-interstate);
+  --h--xxx-small: 900 1rem/1em var(--font-interstate);
+
+  /* ---- Typographie : paragraphes (≥640px) ---- */
+  --p--default: 300 1.125rem/175% var(--font-interstate);
+  --p--intro: 500 19px/175% var(--font-interstate);
+  --p--small: 300 1rem/175% var(--font-interstate);
+  --p--x-small: 300 0.875rem/125% var(--font-interstate);
+  --p--xx-small: 300 0.8125rem/125% var(--font-interstate);
+
+  /* ---- Animations ---- */
+  --default-animation: 0.4s all ease;
+  --ease-transform: transform 0.6s cubic-bezier(0.85, 0, 0.15, 1);
+
+  /* ---- Layout ---- */
+  --container-max: 1280px;
+  --container-gutter: 1rem;
+  --header-height-desktop: 152px;
+  --header-height-mobile: 72px;
+
+  /* ---- Rayons & ombres (observés) ---- */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-header: 0 2px 12px rgba(0, 0, 0, 0.06);
+
+  /* ---- Échelle de z-index ---- */
+  --z-header: 100;
+  --z-dropdown: 200;
+  --z-overlay: 350; /* sous le drawer */
+  --z-mobile-menu: 400; /* le drawer passe AU-DESSUS de l'overlay */
+  --z-modal: 500;
+  --z-cookie: 600;
+}
+
+/* ---- Overrides typographie mobile (≤639px) ---- */
+@media (max-width: 639px) {
+  :root {
+    --h--x-large: 900 2.125rem/1em var(--font-interstate);
+    --h--large: 900 1.5rem/1.1em var(--font-interstate);
+    --h--medium: 900 1.4rem/1.1em var(--font-interstate);
+    --h--medium-lc: 900 1.4rem/1.1em var(--font-interstate);
+    --h--small: 900 1.2rem/1.1em var(--font-interstate);
+    --h--x-small: 900 1.15rem/1.1em var(--font-interstate);
+    --h--xx-small: 900 1rem/1em var(--font-interstate);
+    --h--xx-small-lc: 700 16px/125% var(--font-interstate);
+    --h--xxx-small: 900 0.875rem/1em var(--font-interstate);
+
+    --p--default: 300 1rem/175% var(--font-interstate);
+    --p--intro: 500 1rem/150% var(--font-interstate);
+    --p--small: 300 0.9rem/175% var(--font-interstate);
+    --p--x-small: 300 0.85rem/1.1rem var(--font-interstate);
+    --p--xx-small: 300 0.8rem/1.1rem var(--font-interstate);
+  }
+}
+
+/* Breakpoints de référence (alignés sur ceux du site source) :
+   sm 640 · md 768 · lg 1024 · xl 1280 · 2xl 1536 (+ custom 380/440/510/600) */

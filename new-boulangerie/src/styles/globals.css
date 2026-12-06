@@ -1,0 +1,18 @@
+@import "./fonts.css";
+@import "./tokens.css";
+
+/* Reset aligned with Framer's runtime CSS (reference/css/home.css) */
+*, *::before, *::after { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+html, body { margin: 0; padding: 0; }
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; background: var(--c-cream); color: var(--c-text); font-family: var(--font-body); overflow-x: clip; }
+h1, h2, h3, h4, h5, h6, p, figure, ul, ol { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; }
+img { display: block; max-width: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 2px solid var(--c-pink); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

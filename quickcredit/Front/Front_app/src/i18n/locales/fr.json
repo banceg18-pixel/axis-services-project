@@ -1,0 +1,237 @@
+{
+  "select_language": "Choisir la langue",
+  "landing": {
+    "top_bar": "Le prêt étudiant pensé pour financer vos études, sans caution personnelle.",
+    "sticky_cta": "Faire mon prêt",
+    "objectif_modal_title": "Quel type de prêt étudiant souhaitez-vous ?",
+    "min_payment_label": "À partir de",
+    "min_payment_suffix": "/mois",
+    "taeg_label": "TAEG fixe",
+    "taeg_desc": "Taux Annuel Effectif Global fixe, hors assurance facultative. Exemple non contractuel.",
+    "pillars_title": "Un prêt pour chaque projet.",
+    "pillar_cta": "Faire un prêt",
+    "pillar_travaux_title": "Frais de scolarité",
+    "pillar_travaux_desc": "Finance tes frais d'inscription et de scolarité sans attendre l'aide de tes proches.",
+    "pillar_auto_title": "Logement étudiant",
+    "pillar_auto_desc": "Dépôt de garantie, premier loyer, installation : de quoi t'aider à démarrer sereinement.",
+    "pillar_tresorerie_title": "Matériel & fournitures",
+    "pillar_tresorerie_desc": "Ordinateur, fournitures ou équipements nécessaires à ta formation.",
+    "pillar_vacances_title": "Permis de conduire",
+    "pillar_vacances_desc": "Finance ton permis de conduire pour gagner en autonomie durant tes études.",
+    "how_title": "Un financement conçu autour de la réalité étudiante.",
+    "step1_title": "Dédié aux étudiants",
+    "step1_text": "Un produit pensé pour les dépenses liées à votre parcours d'études.",
+    "step2_title": "Sans caution personnelle",
+    "step2_text": "Aucune caution personnelle n'est demandée dans le cadre de l'offre, sous réserve des conditions applicables.",
+    "step3_title": "Des conditions expliquées clairement",
+    "step3_text": "Montant, durée, taux, coût total et remboursement doivent être compréhensibles avant toute décision.",
+    "step4_title": "Réponse rapide",
+    "step4_text": "Un premier retour sous 24h ouvrées après votre demande, pour avancer sans attendre.",
+    "how_bottom_title": "Un crédit reste un engagement financier.",
+    "how_bottom_text": "Avant de vous engager, vérifiez le montant emprunté, le taux, le coût total, la durée, les mensualités et les conditions de remboursement. N'empruntez que ce que votre situation vous permet de rembourser.",
+    "reviews_title": "Avis et commentaires",
+    "footer_legal": "Mentions Légales",
+    "footer_privacy": "Confidentialité",
+    "review_0_name": "Camille R.",
+    "review_0_text": "« Grâce à eux, j'ai pu payer mes frais de scolarité sans attendre l'aide de mes parents. Dossier traité en une semaine, conseiller adorable. »",
+    "review_1_name": "Thomas D.",
+    "review_1_text": "« Étudiant sans garant, je pensais que personne n'accepterait mon dossier. StudCredit a dit oui en quelques jours, sans prise de tête. »",
+    "review_2_name": "Hakim B.",
+    "review_2_text": "« J'ai financé mon année d'études à l'étranger sans que mes parents se portent caution. Simple, rapide, transparent du début à la fin. »",
+    "review_3_name": "Sophie M.",
+    "review_3_text": "« Le simulateur m'a tout de suite donné une idée claire. Le conseiller a fait le reste, presque sans effort de mon côté. »",
+    "review_4_name": "Jules P.",
+    "review_4_text": "« Refusé par ma banque étudiante habituelle, accepté en 3 semaines avec eux, à un bien meilleur taux. Merci. »",
+    "review_5_name": "Aïcha D.",
+    "review_5_text": "« L'espace client est super bien fait. On sait exactement où en est le dossier, pas besoin de relancer le conseiller tous les 4 matins. »"
+  },
+  "simulator": {
+    "title": "Simuler votre prêt étudiant",
+    "project_type": "Objet du prêt étudiant",
+    "project_placeholder": "Sélectionnez l'objet du prêt",
+    "amount": "Montant souhaité",
+    "duration": "Durée de remboursement",
+    "duration_months": "{{n}} mois",
+    "duration_years": "{{n}} ans",
+    "cta_continue": "Continuer",
+    "cta_loading": "Préparation…",
+    "motifs": {
+      "travaux": "Frais de scolarité",
+      "auto": "Logement étudiant",
+      "tresorerie": "Matériel & fournitures",
+      "vacances": "Permis de conduire",
+      "autre": "Autre projet étudiant"
+    }
+  },
+  "form": {
+    "continue": "Continuer",
+    "back": "Retour",
+    "submit": "Soumettre mon dossier",
+    "processing": "Traitement…"
+  },
+  "form_steps": {
+    "prequal": "Pré-qualification",
+    "identite": "Informations personnelles",
+    "situation": "Situation financière",
+    "projet": "Votre projet",
+    "documents": "Justificatifs"
+  },
+  "prequal": {
+    "pro_status": "Situation professionnelle",
+    "housing_status": "Statut d'occupation actuel",
+    "income": "Revenus nets mensuels (avant impôts)",
+    "charges": "Charges mensuelles (crédits en cours)",
+    "pro_options": {
+      "cdi": "Salarié CDI / Fonctionnaire",
+      "cdd": "Salarié CDD / Intérim",
+      "independant": "Indépendant / Chef d'entreprise",
+      "retraite": "Retraité",
+      "autre": "Autre"
+    },
+    "housing_options": {
+      "proprietaire": "Propriétaire",
+      "locataire": "Locataire",
+      "heberge": "Hébergé à titre gratuit"
+    }
+  },
+  "identite": {
+    "identity_card": "Identité",
+    "validate_section": "Valider",
+    "contact_card": "Coordonnées",
+    "address_card": "Adresse de résidence",
+    "civility": "Civilité",
+    "select": "Sélectionnez",
+    "firstname": "Prénom",
+    "lastname": "Nom de naissance",
+    "birthdate": "Date de naissance",
+    "birthplace": "Lieu de naissance",
+    "birthplace_placeholder": "Ville de naissance",
+    "email": "Adresse Email",
+    "phone": "Numéro de téléphone",
+    "address": "Adresse",
+    "address_placeholder": "12 avenue des Champs-Élysées",
+    "zipcode": "Code postal",
+    "city": "Ville",
+    "city_placeholder": "Paris",
+    "civility_options": {
+      "M.": "Monsieur",
+      "Mme": "Madame"
+    }
+  },
+  "situation": {
+    "info_title": "À savoir",
+    "info_body": "Ces informations permettent d'analyser votre capacité de remboursement en toute sécurité.",
+    "employer": "Employeur",
+    "employer_placeholder": "Nom de l'entreprise",
+    "seniority": "Ancienneté",
+    "seniority_current": "Ancienneté dans la situation actuelle",
+    "housing": "Statut de logement",
+    "anciennete_options": {
+      "moins6mois": "Moins de 6 mois",
+      "6a12mois": "6 à 12 mois",
+      "1a3ans": "1 à 3 ans",
+      "3a5ans": "3 à 5 ans",
+      "plus5ans": "Plus de 5 ans"
+    },
+    "housing_options": {
+      "proprietaire": "Propriétaire",
+      "locataire": "Locataire",
+      "heberge": "Hébergé(e)"
+    }
+  },
+  "projet": {
+    "simulation_title": "Simulation retenue",
+    "amount": "Montant",
+    "duration": "Durée",
+    "monthly": "Mensualité",
+    "credit_cost": "Coût total du crédit",
+    "motif_label": "Objet du prêt étudiant",
+    "motifs": {
+      "travaux": "Frais de scolarité",
+      "auto": "Logement étudiant",
+      "tresorerie": "Matériel & fournitures",
+      "vacances": "Permis de conduire",
+      "autre": "Autre projet étudiant"
+    }
+  },
+  "documents": {
+    "intro": "Pour finaliser l'étude de votre dossier, veuillez nous transmettre les pièces ci-dessous.",
+    "security_title": "Sécurité bancaire garantie",
+    "security_body": "Vos documents sont chiffrés de bout en bout et accessibles uniquement au personnel autorisé.",
+    "id_type_label": "Type de pièce d'identité",
+    "verified": "Vérifié",
+    "replace": "Remplacer",
+    "drag_drop": "Glissez-déposez votre document ici",
+    "browse": "parcourez vos fichiers",
+    "file_hint": "PDF, JPG, PNG · Max. 10 Mo",
+    "school_title": "Certificat de scolarité",
+    "school_subtitle": "Datant de moins de 3 mois, il justifie votre statut étudiant.",
+    "id_title": "Pièce d'identité",
+    "id_subtitle": "Carte nationale d'identité, passeport ou titre de séjour.",
+    "residence_title": "Justificatif de résidence",
+    "residence_subtitle": "Datant de moins de 3 mois, à votre nom.",
+    "residence_tooltip": "Facture EDF ou Bouygues, contrat de location, attestation de domicile, ou tout autre document prouvant votre adresse de résidence.",
+    "id_types": {
+      "cni": "Carte d'identité",
+      "passeport": "Passeport",
+      "titre_sejour": "Titre de séjour"
+    },
+    "consent_title": "Consentement et validation",
+    "consent1": "Je certifie sur l'honneur l'exactitude des informations fournies.",
+    "consent2": "J'accepte les Conditions Générales et la politique de confidentialité de {{brand}}.",
+    "consent3": "Je consens à l'utilisation de mes données pour le traitement de mon dossier et l'évaluation de ma solvabilité (RGPD).",
+    "privacy_policy": "Lire la politique de confidentialité"
+  },
+  "success_popup": {
+    "title": "Votre dossier a bien été créé",
+    "body": "Il ne vous reste plus qu'à consulter votre boîte mail pour retrouver toutes les informations concernant votre dossier.",
+    "cta": "Ok"
+  },
+  "otp": {
+    "title": "Vérification de sécurité",
+    "email_fallback": "votre adresse e-mail",
+    "subtitle1": "Un code de vérification a été envoyé à",
+    "subtitle2": "Saisissez-le ci-dessous pour confirmer votre demande.",
+    "error_send": "Envoi du code impossible.",
+    "resend_success": "Un nouveau code a été envoyé.",
+    "error_resend": "Renvoi impossible.",
+    "validating": "Validation…",
+    "validate_button": "Valider le code",
+    "resend_button": "Renvoyer le code par e-mail"
+  },
+  "loading": {
+    "title": "Analyse de votre dossier…",
+    "subtitle": "Nos outils vérifient vos documents en toute sécurité. Cette opération prend moins d'une minute.",
+    "step_id": "Vérification de votre identité",
+    "step_rib": "Analyse de votre justificatif de résidence",
+    "step_profile": "Évaluation de votre profil",
+    "step_confirm": "Envoi de votre confirmation"
+  },
+  "success": {
+    "title": "Votre dossier a bien été soumis",
+    "next_steps": "Prochaines étapes",
+    "timeline_verif_title": "Vérification du dossier",
+    "timeline_verif_desc": "Nous vérifions la conformité de vos justificatifs.",
+    "timeline_analysis_title": "Analyse financière",
+    "timeline_analysis_desc": "Étude détaillée de votre capacité d'emprunt.",
+    "timeline_contact_title": "Échange avec un conseiller",
+    "timeline_contact_desc": "Un conseiller dédié vous contactera pour valider votre projet.",
+    "timeline_decision_title": "Décision & Déblocage des fonds",
+    "timeline_decision_desc": "Envoi du contrat officiel et virement bancaire sur votre compte.",
+    "amount": "Montant",
+    "duration": "Durée",
+    "monthly": "Mensualité",
+    "confirmation_sent": "Confirmation envoyée à",
+    "dossier_number": "Numéro de dossier",
+    "home": "Retour à l'accueil"
+  },
+  "app": {
+    "motif_required": "Motif requis",
+    "error_session": "Session expirée. Recommencez depuis l’accueil.",
+    "not_found_title": "Page introuvable",
+    "not_found_body": "Ce parcours n'existe pas ou votre session a expiré.",
+    "home_button": "Retour à l'accueil",
+    "error_network": "Impossible de contacter le serveur. Vérifiez votre connexion.",
+    "loading": "Chargement..."
+  }
+}

@@ -1,0 +1,21 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+.env
+
+# Base de données locale (embedded-postgres)
+/.pgdata
+
+# Playwright
+/test-results
+/playwright-report
+
+# Videos (Remotion): rendering output goes to public/videos (committed); local cache ignored
+/apps/videos/out
+/apps/videos/.remotion
+
+# Vercel CLI (project link)
+.vercel

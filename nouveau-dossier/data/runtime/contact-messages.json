@@ -1,0 +1,41 @@
+[
+  {
+    "id": "60b67d3b-7e8d-4001-866e-b73803ac539b",
+    "reference": "MSG-MU9IIY9C-11F0",
+    "createdAt": "2026-09-20T07:46:33.072Z",
+    "subject": "estimation",
+    "firstName": "Marie",
+    "lastName": "Martin",
+    "email": "marie.martin@example.com",
+    "phone": null,
+    "locationId": null,
+    "message": "Bonjour, je souhaite faire estimer une bague en or 18 carats.",
+    "consent": true
+  },
+  {
+    "id": "02f7b6e3-1a1e-436e-b3c5-a10c45d04475",
+    "reference": "MSG-MU9NZFU6-65AB",
+    "createdAt": "2026-09-20T10:19:20.430Z",
+    "subject": "estimation",
+    "firstName": "Marie",
+    "lastName": "Martin",
+    "email": "marie.martin@example.com",
+    "phone": null,
+    "locationId": null,
+    "message": "Bonjour, je souhaite faire estimer une bague en or 18 carats.",
+    "consent": true
+  },
+  {
+    "id": "dad1c2b7-31a5-40b6-9f6c-3e74a614bdaf",
+    "reference": "MSG-MU9OTAGO-EBD2",
+    "createdAt": "2026-09-20T10:42:33.144Z",
+    "subject": "estimation",
+    "firstName": "Marie",
+    "lastName": "Martin",
+    "email": "marie.martin@example.com",
+    "phone": null,
+    "locationId": null,
+    "message": "Bonjour, je souhaite faire estimer une bague en or 18 carats.",
+    "consent": true
+  }
+]

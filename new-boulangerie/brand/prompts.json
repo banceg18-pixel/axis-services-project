@@ -1,0 +1,309 @@
+[
+ {
+  "slot": "products/croissant",
+  "aspect": "4:3",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single classic French all-butter croissant, freshly baked that morning by a premium Parisian artisan boulangerie. Deep golden-amber crust, gently curved crescent, crisp visible laminated layers and flaky shards on the surface. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/pain-au-chocolat",
+  "aspect": "4:3",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single pain au chocolat, freshly baked that morning by a premium Parisian artisan boulangerie. Rectangular, glossy egg-washed golden crust, fine laminated layers on the ends, two bars of dark chocolate peeking out of the rolled ends. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/pain-suisse",
+  "aspect": "3:2",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single pain suisse strié, freshly baked that morning by a premium Parisian artisan boulangerie. Elongated rectangular laminated pastry with a striped, scored glossy golden top; vanilla pastry cream and dark chocolate chips visible at the open ends. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/pain-aux-raisins",
+  "aspect": "4:3",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single pain aux raisins, freshly baked that morning by a premium Parisian artisan boulangerie. Round snail spiral of golden laminated dough with vanilla pastry cream and plump raisins, a thin shiny apricot glaze. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/brioche-au-sucre",
+  "aspect": "4:3",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single brioche au sucre, freshly baked that morning by a premium Parisian artisan boulangerie. Round domed French brioche with a shiny deep golden crust and soft pillowy shape, topped with lightly toasted golden pearl sugar. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/noeud-cajou",
+  "aspect": "4:3",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single noeud cajou pastry, freshly baked that morning by a premium Parisian artisan boulangerie. A knotted twist of glossy golden brioche dough studded with roasted cashew nuts and a light amber caramel glaze. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/baguette-classique",
+  "aspect": "3:2",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single classic French baguette, freshly baked that morning by a premium Parisian artisan boulangerie. About 60 cm long, lying horizontally with a slight diagonal, smooth golden crust with five regular diagonal score marks opening into crisp ears. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/baguette-tradition",
+  "aspect": "3:2",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single baguette de tradition française, freshly baked that morning by a premium Parisian artisan boulangerie. Lying horizontally with a slight diagonal, rustic irregular shape, darker caramelised crust, pointed ends, deep wild score marks with sharp ears, a light dusting of flour. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/paris-brest",
+  "aspect": "4:3",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single Paris-Brest, freshly baked that morning by a premium Parisian artisan boulangerie. A ring of golden choux pastry cut horizontally and generously piped with hazelnut-praline mousseline cream, topped with toasted flaked almonds and a whisper of icing sugar. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/tarte-citron",
+  "aspect": "4:3",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single slice of tarte au citron, freshly baked that morning by a premium Parisian artisan boulangerie. A generous triangular slice showing a crisp golden sablé crust and a thick, smooth, glossy bright lemon curd, clean cut sides. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/cake-marbre",
+  "aspect": "3:2",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single French marble loaf cake (cake marbré), freshly baked that morning by a premium Parisian artisan boulangerie. A golden loaf with a cracked domed top, its front end freshly sliced to reveal the vanilla and chocolate marble swirl inside. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/cookie",
+  "aspect": "4:3",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single large artisan cookie, freshly baked that morning by a premium Parisian artisan boulangerie. Thick, golden-brown edges, crackled top with melting chunks of dark chocolate and a few flakes of sea salt. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/cro-dog",
+  "aspect": "3:2",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single cro-dog, freshly baked that morning by a premium Parisian artisan boulangerie. A quality sausage rolled in golden laminated croissant dough, visible spiral layers, glossy egg wash, the sausage ends just showing. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/quiche",
+  "aspect": "4:3",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single individual quiche lorraine, freshly baked that morning by a premium Parisian artisan boulangerie. About 12 cm wide, fluted golden shortcrust shell, set golden custard filling with visible lardons and a lightly browned top. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/friand",
+  "aspect": "3:2",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single French friand, freshly baked that morning by a premium Parisian artisan boulangerie. A rectangular roll of golden flaky puff pastry with a savoury meat filling showing at the ends and a lightly scored glossy top. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "products/sandwich-poulet",
+  "aspect": "4:3",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg"
+  ],
+  "prompt": "Photorealistic studio photograph of a single chicken sandwich, freshly baked that morning by a premium Parisian artisan boulangerie. Two triangles of golden toasted pain de mie stacked slightly offset, generously filled with tender roast chicken, crisp green lettuce and tomato slices. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "home/intro-right",
+  "aspect": "1:1",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg",
+   "brand/photos/products/croissant.png"
+  ],
+  "prompt": "Photorealistic studio photograph of a single classic French all-butter croissant, freshly baked that morning by a premium Parisian artisan boulangerie. Deep golden-amber crust, crisp laminated layers, gently curved, slightly turned to show its crescent shape. Shown as a floating cut-out: whole item inside the frame. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "home/intro-left",
+  "aspect": "1:1",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg",
+   "brand/photos/products/pain-suisse.png"
+  ],
+  "prompt": "Photorealistic studio photograph of a single pain suisse strié, freshly baked that morning by a premium Parisian artisan boulangerie. Elongated laminated pastry with a striped glossy golden top, vanilla cream and dark chocolate chips at the ends. Shown as a floating cut-out: whole item inside the frame. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "home/intro-top",
+  "aspect": "1:1",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg",
+   "brand/photos/products/brioche-au-sucre.png"
+  ],
+  "prompt": "Photorealistic studio photograph of a single brioche au sucre, freshly baked that morning by a premium Parisian artisan boulangerie. Round domed brioche with a shiny deep golden crust, topped with lightly toasted golden pearl sugar. Shown as a floating cut-out: whole item inside the frame. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from a three-quarter high angle of about 35 degrees, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "loader/donut",
+  "aspect": "1:1",
+  "refs": [
+   "brand/photos/croissant.jpg",
+   "brand/photos/pain-au-chocolat.jpg",
+   "brand/photos/products/brioche-au-sucre.png"
+  ],
+  "prompt": "Photorealistic studio photograph of a single round brioche au sucre, freshly baked that morning by a premium Parisian artisan boulangerie. Perfectly circular and symmetrical, shiny deep golden crust, evenly covered with lightly toasted golden pearl sugar; it will spin as a loading icon, so it must look identical at any rotation. The item sits alone in the centre of a seamless, evenly lit, very light neutral off-white paper backdrop (no horizon line, no colour cast), seen from directly above (strict top-down view), centred, matching the lighting and framing of the attached reference photos. Soft diffused daylight from the upper left, one gentle natural contact shadow directly beneath, true-to-life warm colours, the whole item in crisp focus, real baked textures. The item fills about 60% of the frame with generous empty margins. Avoid: loose crumbs or debris on the backdrop, plates, props, hands, text, logos, watermarks, coloured or textured backgrounds, glossy plastic or CGI look, oversaturation."
+ },
+ {
+  "slot": "hero/home-hero",
+  "aspect": "16:9",
+  "refs": [
+   "brand/photos/products/croissant.png",
+   "brand/photos/products/baguette-tradition.png"
+  ],
+  "prompt": "Wide cinematic interior of a Parisian artisan boulangerie at dawn. The upper half of the frame is calm and dark: deep navy-painted panelled walls fading into soft shadow, nothing busy there (a large white title will be overlaid). The lower half holds the subject: a long cream marble counter with brass trim, rows of golden croissants and pains au chocolat on navy linen, baguettes standing in wicker baskets, warm low side light raking across the crusts, shallow depth of field. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation. No people."
+ },
+ {
+  "slot": "home/about",
+  "aspect": "4:5",
+  "refs": [],
+  "prompt": "Vertical photograph of a West African woman baker in a navy apron over a cream shirt, shaping a baguette on a floured wooden bench in a bright artisan bakery workshop. Her hands and the dough are the focus, her face softly lit in three-quarter profile, flour in the air, morning window light, shallow depth of field. Conveys homemade care, every day. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation."
+ },
+ {
+  "slot": "home/featured-title",
+  "aspect": "5:4",
+  "refs": [
+   "brand/photos/products/croissant.png"
+  ],
+  "prompt": "Macro close-up of a croissant torn open to reveal its airy honeycomb crumb and crisp golden laminated layers, on navy linen, warm side light. Simple, bold, instantly readable at a very small size. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation. No people."
+ },
+ {
+  "slot": "home/quote-1",
+  "aspect": "4:5",
+  "refs": [],
+  "prompt": "Vertical close-up of a baker in a navy apron dusting flour over rows of shaped croissant dough on a wooden bench at dawn, flour suspended in a beam of warm window light, face out of frame, shallow depth of field. Conveys traditional French recipes shaped every morning. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation."
+ },
+ {
+  "slot": "home/quote-2",
+  "aspect": "4:5",
+  "refs": [
+   "brand/photos/products/baguette-tradition.png"
+  ],
+  "prompt": "Vertical still life of freshly baked baguettes de tradition cooling upright in a tall wicker basket beside a cream linen cloth and a brass scale, warm morning light from a window, steam faintly visible, shallow depth of field, calm and elegant. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation. No people."
+ },
+ {
+  "slot": "home/quote-3",
+  "aspect": "16:9",
+  "refs": [
+   "brand/photos/products/paris-brest.png",
+   "brand/photos/products/tarte-citron.png"
+  ],
+  "prompt": "Wide, simple, bold composition (it is displayed small): a glass pastry display case seen straight on, three neat rows of French pastries — Paris-Brest, lemon tart slices, marble cake, croissants — on navy ceramic trays with brass edges, soft warm light, clean background, shallow depth of field. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation. No people."
+ },
+ {
+  "slot": "home/cta",
+  "aspect": "16:9",
+  "refs": [
+   "brand/photos/products/croissant.png",
+   "brand/photos/products/pain-au-chocolat.png"
+  ],
+  "prompt": "Overhead flat lay on deep navy linen. Pastries and breads are arranged only along the left and right edges of the frame: croissants, pains au chocolat, a baguette, a Paris-Brest, cookies, cream paper bags, a brass tray. The central 80% of the frame is empty, smooth navy linen (a cream card with text will cover it). Soft even daylight from above, gentle shadows. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation. No people, nothing in the centre."
+ },
+ {
+  "slot": "about/hero",
+  "aspect": "4:5",
+  "refs": [],
+  "prompt": "Vertical interior of an elegant Parisian-style boulangerie boutique: navy panelled walls, brass shelving and pendant lights, a cream marble counter, wicker baskets of baguettes and loaves on the shelves. A West African saleswoman in a navy apron arranges bread on a shelf, seen from the side, softly out of focus. Warm afternoon light, inviting and premium. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation."
+ },
+ {
+  "slot": "about/banner",
+  "aspect": "16:9",
+  "refs": [],
+  "prompt": "Wide panoramic view of an artisan bakery workshop (fournil): a large stone deck oven with brass handles on the right, a West African baker in a navy chef jacket sliding baguettes out with a long wooden peel, flour-dusted wooden benches with proofing linens (couches) on the left, warm glow from the oven, soft morning daylight, deep perspective. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation."
+ },
+ {
+  "slot": "about/quality-1",
+  "aspect": "4:5",
+  "refs": [],
+  "prompt": "Vertical rustic still life on a worn wooden bench: an open linen sack of flour with a brass scoop, a block of butter on cream paper, brown eggs in a navy ceramic bowl, a few wheat ears, soft window light from the left. Honest, premium raw ingredients, authenticity. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation. No people."
+ },
+ {
+  "slot": "about/quality-2",
+  "aspect": "2:3",
+  "refs": [],
+  "prompt": "Tall vertical close-up of a baker's hands in a navy apron rolling triangles of laminated dough into croissants on a floured wooden bench, a wooden rolling pin nearby, visible butter layers on the cut edges, warm side light, shallow depth of field. Craft, gesture, time and attention to detail. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation."
+ },
+ {
+  "slot": "about/quality-3",
+  "aspect": "1:1",
+  "refs": [
+   "brand/photos/products/paris-brest.png"
+  ],
+  "prompt": "Square close-up of one flawless Paris-Brest on a navy ceramic plate with a thin gold rim, on cream linen, perfect piped praline cream, toasted flaked almonds, soft directional light, shallow depth of field. The perfect detail, a demanding eye. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation. No people."
+ },
+ {
+  "slot": "about/quality-4",
+  "aspect": "3:4",
+  "refs": [],
+  "prompt": "Vertical warm moment across a cream marble counter: a smiling West African saleswoman in a navy apron hands a cream paper bag with a baguette to a happy customer in everyday Cotonou clothing, both faces natural and relaxed, warm afternoon light, shallow depth of field. A human welcome that warms the heart. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation."
+ },
+ {
+  "slot": "team/chef-boulanger",
+  "aspect": "1:1",
+  "refs": [],
+  "prompt": "Professional portrait of a West African head baker, man in his forties, short hair, wearing a navy chef jacket with mandarin collar. Waist-up, centred, natural warm smile at the camera, against a plain seamless warm cream backdrop (#FDF6F0). Soft window light from the left, identical light, framing and backdrop for the whole team series. Natural skin texture, true-to-life skin tones, 85mm lens at f/2.8. Plain chest, no embroidery or badge. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation."
+ },
+ {
+  "slot": "team/cheffe-patissiere",
+  "aspect": "1:1",
+  "refs": [
+   "brand/photos/team/chef-boulanger.png"
+  ],
+  "prompt": "Professional portrait of a West African head pastry chef, woman in her thirties, hair tied back under a navy headwrap, wearing a navy chef jacket with mandarin collar. Waist-up, centred, natural warm smile at the camera, against a plain seamless warm cream backdrop (#FDF6F0). Soft window light from the left, identical light, framing and backdrop for the whole team series. Natural skin texture, true-to-life skin tones, 85mm lens at f/2.8. Plain chest, no embroidery or badge. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation."
+ },
+ {
+  "slot": "team/tourier",
+  "aspect": "1:1",
+  "refs": [
+   "brand/photos/team/chef-boulanger.png"
+  ],
+  "prompt": "Professional portrait of a young West African pastry laminator (tourier), man in his twenties, wearing a navy apron over a cream t-shirt, a light dusting of flour on his forearms. Waist-up, centred, natural warm smile at the camera, against a plain seamless warm cream backdrop (#FDF6F0). Soft window light from the left, identical light, framing and backdrop for the whole team series. Natural skin texture, true-to-life skin tones, 85mm lens at f/2.8. Plain chest, no embroidery or badge. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation."
+ },
+ {
+  "slot": "team/responsable-boutique",
+  "aspect": "1:1",
+  "refs": [
+   "brand/photos/team/chef-boulanger.png"
+  ],
+  "prompt": "Professional portrait of a West African boutique manager, woman in her thirties, natural hair neatly styled, wearing a navy apron over a cream blouse. Waist-up, centred, natural warm smile at the camera, against a plain seamless warm cream backdrop (#FDF6F0). Soft window light from the left, identical light, framing and backdrop for the whole team series. Natural skin texture, true-to-life skin tones, 85mm lens at f/2.8. Plain chest, no embroidery or badge. Editorial food and lifestyle photography for a premium Parisian boulangerie in Cotonou, warm natural daylight, true-to-life colours, real textures, subtle film grain, full-frame camera. Props only in the brand palette: deep navy blue (#00314A) linen and ceramics, Parisian gold brass accents (#D4AF37), artisan cream (#FDF6F0) linen and paper bags, small touches of terracotta. Avoid: any text, letters, signage, logos, monograms or watermarks; pink or neon colours; donuts; glossy CGI or plastic look; distorted hands or extra fingers; oversaturation."
+ }
+]

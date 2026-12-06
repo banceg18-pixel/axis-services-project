@@ -1,0 +1,35 @@
+.section {
+  position: relative;
+}
+.bg-white {
+  background: var(--wit);
+}
+.bg-grijs-100 {
+  background: var(--grijs-100);
+}
+.bg-blauw {
+  background: var(--gwk-blauw);
+  color: var(--wit);
+}
+.bg-blauw :global(h1),
+.bg-blauw :global(h2),
+.bg-blauw :global(h3) {
+  color: var(--wit);
+}
+.pad-default {
+  padding-block: 3.5rem;
+}
+.pad-large {
+  padding-block: 5rem;
+}
+.pad-none {
+  padding-block: 0;
+}
+@media (max-width: 767px) {
+  .pad-default {
+    padding-block: 2.5rem;
+  }
+  .pad-large {
+    padding-block: 3rem;
+  }
+}

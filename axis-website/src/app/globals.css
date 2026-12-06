@@ -1,0 +1,592 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==================================================================
+   Design tokens — lifted verbatim from the reference site's Webflow
+   variable set (colours, type scale, spacing, radii).
+   ================================================================== */
+:root {
+  /* colours */
+  --jet-black: #0a0a0a;
+  --black: #262626;
+  --dark-grey: #3d3d3d;
+  --border-grey: #282828;
+  --light-grey: #c9c9c9;
+  --white: #ffffff;
+  --green: #94b858;
+
+  /* type */
+  --fs-h1: 5.5vw;
+  --lh-h1: 105%;
+  --fs-h2: 3.5vw;
+  --lh-h2: 120%;
+  --fs-h3: 1.25rem; /* 20px */
+  --lh-h3: 130%;
+  --fs-h4: 1.125rem; /* 18px */
+  --lh-h4: 140%;
+  --fs-h5: 1rem; /* 16px */
+  --lh-h5: 150%;
+  --fs-h6: 0.9375rem; /* 15px */
+  --lh-h6: 150%;
+  --fs-body: 0.9375rem; /* 15px */
+  --lh-body: 150%;
+  --fs-labels: 0.875rem; /* 14px */
+  --lh-labels: 150%;
+  --fs-quotes: 1.25rem;
+  --lh-quotes: 150%;
+
+  /* spacing */
+  --gutter: 40px;
+  --gutter-mid: 30px;
+  --gutter-narrow: 20px;
+  --section-top: 150px;
+  --section-bottom: 250px;
+  --mb-xs: 10px;
+  --mb-s: 20px;
+  --mb-m: 40px;
+  --mb-l: 100px;
+
+  /* radii */
+  --radius: 7px;
+  --radius-button: 40px;
+  --radius-label: 5px;
+}
+
+/* below 992px: roomier side margins than the reference's 15px, and the
+   headings scale with the screen */
+@media (max-width: 991px) {
+  :root {
+    --gutter: 32px;
+    --fs-h1: 9vw;
+    --fs-h2: 6vw;
+  }
+}
+
+@media (max-width: 479px) {
+  :root {
+    --gutter: 20px;
+    --fs-h1: 13vw;
+    --fs-h2: 9vw;
+    --fs-h3: 1.1rem;
+    --lh-h3: 130%;
+    --fs-body: 0.875rem;
+    --fs-quotes: 1rem;
+  }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--jet-black);
+    color: var(--light-grey);
+    font-size: var(--fs-body);
+    line-height: var(--lh-body);
+    font-weight: 400;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--white);
+    font-weight: 400;
+    margin: 0;
+  }
+
+  h1 {
+    font-size: var(--fs-h1);
+    line-height: var(--lh-h1);
+    letter-spacing: -3px;
+  }
+  h2 {
+    font-size: var(--fs-h2);
+    line-height: var(--lh-h2);
+    letter-spacing: -1px;
+  }
+  h3 {
+    font-size: var(--fs-h3);
+    line-height: var(--lh-h3);
+  }
+  h4 {
+    font-size: var(--fs-h4);
+    line-height: var(--lh-h4);
+  }
+  h5 {
+    font-size: var(--fs-h5);
+    line-height: var(--lh-h5);
+    font-weight: 700;
+  }
+  h6 {
+    font-size: var(--fs-h6);
+    line-height: var(--lh-h6);
+    font-weight: 700;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  ::selection {
+    background: var(--green);
+    color: var(--jet-black);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--green);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* ---------- layout ---------- */
+  .section {
+    width: 100%;
+    padding-inline: var(--gutter);
+  }
+
+  /* the site is fluid: the container is simply the viewport minus gutters */
+  .container {
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  /* the narrow 1000px column used by most centred sections */
+  .narrow {
+    width: 100%;
+    max-width: 1000px;
+    margin-inline: auto;
+  }
+
+  .section-top {
+    padding-top: var(--section-top);
+  }
+  .section-bottom {
+    padding-bottom: var(--section-bottom);
+  }
+
+  /* ---------- type helpers ---------- */
+  .label {
+    font-family: var(--font-geist-mono), ui-monospace, monospace;
+    font-size: var(--fs-labels);
+    line-height: var(--lh-labels);
+    text-transform: uppercase;
+    color: var(--light-grey);
+  }
+
+  .body-text {
+    font-size: var(--fs-body);
+    line-height: var(--lh-body);
+    color: var(--light-grey);
+  }
+
+  /* ---------- surfaces ---------- */
+  .card {
+    background-color: var(--black);
+    border-radius: var(--radius);
+  }
+
+  .hairline {
+    border: 1px solid var(--border-grey);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* underline that grows from the left (footer + inline links) */
+  .link-underline {
+    position: relative;
+  }
+  .link-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    height: 1px;
+    width: 0;
+    background: currentColor;
+    transition: width 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+  }
+  .link-underline:hover::after {
+    width: 100%;
+  }
+
+  /* navbar: a hairline under the label that draws in from the left on hover
+     and slides out to the right when the pointer leaves */
+  .nav-underline {
+    position: relative;
+  }
+  .nav-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -3px;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.35s cubic-bezier(0.25, 0.1, 0.25, 1);
+  }
+  a:hover > .nav-underline::after,
+  a:focus-visible > .nav-underline::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  /* the globe's square dots as a texture, fading out downwards */
+  .dot-texture {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14'%3E%3Crect width='2' height='2' fill='%23fff' fill-opacity='.2'/%3E%3C/svg%3E");
+    -webkit-mask-image: linear-gradient(to bottom, #000, transparent);
+    mask-image: linear-gradient(to bottom, #000, transparent);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* first screen: the home hero fills the whole viewport (svh where
+   supported, so mobile toolbars don't push it off-screen) with the logo laid
+   over it; on other pages the logo bar keeps 10% of the viewport height */
+:root {
+  --screen-h: 100vh;
+  --nav-h: max(56px, 10vh);
+}
+@supports (height: 1svh) {
+  :root {
+    --screen-h: 100svh;
+    --nav-h: max(56px, 10svh);
+  }
+}
+
+@layer components {
+  .nav-fit {
+    height: var(--nav-h);
+  }
+  .hero-fit {
+    height: var(--screen-h);
+    min-height: 30rem;
+  }
+  /* a home section sized on the screen, from 992px up: it fills what the
+     fixed navbar leaves (90%) */
+  @media (min-width: 992px) {
+    .below-nav-fit {
+      height: calc(var(--screen-h) - var(--nav-h));
+      min-height: 40rem;
+    }
+  }
+
+  /* hero sentence: sized on its column's width (container query units) so
+     each of its three lines always stays on one line — the longest French
+     line fills ~85% of the column; re-measure if the sentence changes */
+  .hero-title {
+    font-size: 3.3vw;
+    font-size: 7.2cqi;
+    line-height: 105%;
+    letter-spacing: -0.04em;
+  }
+}
+
+@keyframes hero-image-zoom {
+  from {
+    transform: scale(1.2);
+  }
+}
+
+/* home, below 992px: the burger floating over the hero drops in once the
+   logo's band has passed */
+@keyframes hero-burger-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+.hero-burger {
+  animation: hero-burger-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.9s both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-burger {
+    animation: none;
+  }
+}
+
+/* band reveal: a white-and-green band sweeps across the element and leaves
+   its content uncovered behind it — right to left for the home photo, left
+   to right (`.band-reveal--ltr`) for the home copy, so both meet at the
+   centre of the screen. The content's clip and the band's position start
+   and end on matching values with the same timing, so the band's trailing
+   edge always sits exactly on the clip edge. Markup:
+     .band-reveal > .band-reveal-content + .band-reveal-track > .band-reveal-band */
+@keyframes band-clip-rtl {
+  from {
+    clip-path: inset(0 0 0 calc(100% + var(--band)));
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes band-move-rtl {
+  from {
+    visibility: visible;
+    transform: translateX(100%);
+  }
+  to {
+    visibility: visible;
+    transform: translateX(calc(-1 * var(--band)));
+  }
+}
+@keyframes band-clip-ltr {
+  from {
+    clip-path: inset(0 calc(100% + var(--band)) 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes band-move-ltr {
+  from {
+    visibility: visible;
+    transform: translateX(-100%);
+  }
+  to {
+    visibility: visible;
+    transform: translateX(var(--band));
+  }
+}
+
+@layer components {
+  .band-reveal {
+    --band: clamp(40px, 6vw, 96px);
+    --band-timing: var(--band-duration, 1.4s) cubic-bezier(0.65, 0, 0.35, 1) var(--band-delay, 0s);
+    position: relative;
+  }
+  /* `backwards`: hidden until it starts, then no clip at all once done */
+  .band-reveal-content {
+    animation: band-clip-rtl var(--band-timing) backwards;
+  }
+  .band-reveal-track {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  /* hidden outside its run (`backwards` + static visibility): parked flush
+     against the track's edge, sub-pixel rounding would otherwise leave a
+     1px sliver of green showing once it's done */
+  .band-reveal-band {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    visibility: hidden;
+    animation: band-move-rtl var(--band-timing) backwards;
+  }
+  /* white leading edge, green behind it */
+  .band-reveal-band::before,
+  .band-reveal-band::after {
+    content: '';
+    flex: none;
+    width: calc(var(--band) / 2);
+    height: 100%;
+  }
+  .band-reveal-band::before {
+    background: var(--white);
+  }
+  .band-reveal-band::after {
+    background: var(--green);
+  }
+  .band-reveal--ltr .band-reveal-content {
+    animation-name: band-clip-ltr;
+  }
+  .band-reveal--ltr .band-reveal-band {
+    flex-direction: row-reverse;
+    animation-name: band-move-ltr;
+  }
+  /* <BandReveal>: held on the first frame (content hidden) until in view */
+  .band-reveal[data-wait] .band-reveal-content,
+  .band-reveal[data-wait] .band-reveal-band {
+    animation-play-state: paused;
+  }
+
+  .hero-image-zoom {
+    animation: hero-image-zoom 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-image-zoom,
+    .band-reveal-content {
+      animation: none;
+    }
+    .band-reveal-track {
+      display: none;
+    }
+  }
+}
+
+/* <CurtainReveal>: two page-coloured halves part from the centre to the
+   sides, then `.curtain-content` rises in — held closed (`data-wait`) until
+   the element scrolls into view. The halves' inner edges are feathered
+   (`::after`), so what they uncover fades in rather than being cut out; they
+   travel their feather's width further to clear the element */
+@keyframes curtain-left {
+  to {
+    transform: translateX(calc(-100% - 180px));
+  }
+}
+@keyframes curtain-right {
+  to {
+    transform: translateX(calc(100% + 180px));
+  }
+}
+@keyframes curtain-content-in {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+    filter: blur(10px);
+  }
+}
+
+@layer components {
+  .curtain-half {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: 3;
+    width: calc(50% + 1px);
+    background: var(--jet-black);
+    pointer-events: none;
+  }
+  .curtain-half::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 180px;
+  }
+  .curtain-half--left {
+    left: 0;
+    animation: curtain-left 1.4s cubic-bezier(0.77, 0, 0.175, 1) 0.1s both;
+  }
+  .curtain-half--left::after {
+    left: 100%;
+    background: linear-gradient(to right, var(--jet-black), transparent);
+  }
+  .curtain-half--right {
+    right: 0;
+    animation: curtain-right 1.4s cubic-bezier(0.77, 0, 0.175, 1) 0.1s both;
+  }
+  .curtain-half--right::after {
+    right: 100%;
+    background: linear-gradient(to left, var(--jet-black), transparent);
+  }
+  .curtain-content {
+    animation: curtain-content-in 1s cubic-bezier(0.22, 1, 0.36, 1) 0.85s both;
+  }
+  .curtain[data-wait] .curtain-half,
+  .curtain[data-wait] .curtain-content {
+    animation-play-state: paused;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .curtain-half {
+      display: none;
+    }
+    .curtain-content {
+      animation: none;
+    }
+  }
+
+  /* closing call to action: no edge of its own — the page's black stays
+     untouched at the top, then a green glow slowly gathers towards the
+     bottom of the page; the globe's square dots fade out around the copy */
+  .cta-glow {
+    background:
+      radial-gradient(75% 80% at 50% 112%, rgba(148, 184, 88, 0.34), rgba(148, 184, 88, 0.12) 40%, rgba(148, 184, 88, 0.04) 68%, transparent 92%),
+      linear-gradient(to bottom, transparent 35%, rgba(148, 184, 88, 0.035));
+    /* the footer's black follows: the glow fades back out before the edge */
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+    mask-image: linear-gradient(to bottom, #000 70%, transparent);
+  }
+
+  /* the footer's company name fills its panel (the room the screen-tall
+     footer leaves it): by width or by height, whichever is smaller.
+     "axis" has no descenders, so the empty strip under the baseline is
+     clipped off and given back to the line below — the letters rise in
+     from the baseline */
+  .footer-mark-box {
+    container-type: size;
+  }
+  .footer-mark {
+    font-size: min(42cqi, 113cqh);
+    margin-bottom: -0.12em;
+    clip-path: inset(0 -0.2em 0.12em -0.2em);
+  }
+  .cta-dots {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Crect width='2' height='2' fill='%23fff' fill-opacity='.16'/%3E%3C/svg%3E");
+    -webkit-mask-image: radial-gradient(ellipse 55% 60% at 50% 62%, #000 20%, transparent 75%);
+    mask-image: radial-gradient(ellipse 55% 60% at 50% 62%, #000 20%, transparent 75%);
+  }
+}
+
+/* client logo reel — each cell alternates between two marks */
+@keyframes logo-reel {
+  0%,
+  42% {
+    transform: translateY(0);
+  }
+  50%,
+  92% {
+    transform: translateY(-56px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@layer components {
+  /* body copy that follows the responsive token (15px, 14px below 480) */
+  .text-body {
+    font-size: var(--fs-body);
+    line-height: var(--lh-body);
+  }
+}
+
+@layer components {
+  /* rhythm between sections: room to breathe without leaving a void —
+     scales with the screen height on desktop, 96px below 992px */
+  .section-gap {
+    margin-top: clamp(112px, 16vh, 180px);
+  }
+  @media (max-width: 991px) {
+    .section-gap {
+      margin-top: 96px;
+    }
+  }
+}

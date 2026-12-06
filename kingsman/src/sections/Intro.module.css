@@ -1,0 +1,5 @@
+/* 584 px: 160 px above, 160 px below the 264 px text block (measured) */
+.intro {
+  position: relative;
+  padding: calc(var(--section-y) * 1.1) 0 calc(var(--section-y) * 0.7);
+}

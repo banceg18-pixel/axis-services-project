@@ -1,0 +1,4247 @@
+[
+  {
+    "id": "2d315277-d5ec-49ca-90e5-48b8b918634a",
+    "createdAt": "2026-09-20T00:16:01.673Z",
+    "updatedAt": "2026-09-20T00:16:01.674Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulée-d-or-heraeus-certifié-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulée-d-or-heraeus-certifié-de-50-gramme/",
+        "image": "/images/barre-d-or-coul-C3-A9e-d-or-heraeus-certifi-C3-A9-de-50-gram-2a069874cd.jpg",
+        "unitPrice": 6437,
+        "unitPriceTaxExcluded": 6437,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 6437
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 6437,
+      "tax": 0,
+      "shipping": 0,
+      "total": 6437,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "be074dc7-9f50-456b-8006-a19e3c584a82",
+    "createdAt": "2026-09-20T07:46:32.578Z",
+    "updatedAt": "2026-09-20T07:46:32.681Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 10.9,
+      "total": 501.9,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "62ae06cb-8f97-4562-9f5e-505dddd89401",
+    "createdAt": "2026-09-20T07:46:32.781Z",
+    "updatedAt": "2026-09-20T07:46:32.796Z",
+    "lines": [
+      {
+        "productId": 65163,
+        "slug": "1-kg-netto-zilveren-munten-nederland-diverse-jaren",
+        "name": "1 KG netto zilveren munten Nederland diverse jaren",
+        "path": "/boutique/zilver-kopen/munten/1-kg-netto-zilveren-munten-nederland-diverse-jaren/",
+        "image": "/images/500-grammes-argent-pur-en-pi-C3-A8ces-n-C3-A9erlandaises-div-eb7ffea6ed.jpg",
+        "unitPrice": 2196,
+        "unitPriceTaxExcluded": 2196,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2196
+      },
+      {
+        "productId": 65163,
+        "slug": "1-kilo-argent-pur-en-pièces-néerlandaises-diverses-années",
+        "name": "1 kilo argent pur en pièces néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-argent-pur-en-pièces-néerlandaises-diverses-années/",
+        "image": "/images/1-kilo-argent-pur-en-pi-C3-A8ces-n-C3-A9erlandaises-diverses-f7c8d94920.jpg",
+        "unitPrice": 2207,
+        "unitPriceTaxExcluded": 2207,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2207
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 4403,
+      "tax": 0,
+      "shipping": 15,
+      "total": 4418,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "8ede2265-bb2c-4ad6-b5bb-5cb4c17dca3f",
+    "createdAt": "2026-09-20T07:46:32.828Z",
+    "updatedAt": "2026-09-20T07:46:32.828Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 19.95,
+      "total": 510.95,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "1bb90b81-dccf-4a73-9fb3-5c7baa77a162",
+    "createdAt": "2026-09-20T07:46:32.925Z",
+    "updatedAt": "2026-09-20T07:46:32.925Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 19.95,
+      "total": 510.95,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "acd86d9f-2ebe-451a-bab3-02339e3fa690",
+    "createdAt": "2026-09-20T10:19:20.041Z",
+    "updatedAt": "2026-09-20T10:19:20.117Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 10.9,
+      "total": 501.9,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "b70cd7cc-b8c7-4095-8860-7a3bb4332a6d",
+    "createdAt": "2026-09-20T10:19:20.189Z",
+    "updatedAt": "2026-09-20T10:19:20.208Z",
+    "lines": [
+      {
+        "productId": 65163,
+        "slug": "1-kg-netto-zilveren-munten-nederland-diverse-jaren",
+        "name": "1 KG netto zilveren munten Nederland diverse jaren",
+        "path": "/boutique/zilver-kopen/munten/1-kg-netto-zilveren-munten-nederland-diverse-jaren/",
+        "image": "/images/500-grammes-argent-pur-en-pi-C3-A8ces-n-C3-A9erlandaises-div-eb7ffea6ed.jpg",
+        "unitPrice": 2196,
+        "unitPriceTaxExcluded": 2196,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2196
+      },
+      {
+        "productId": 65163,
+        "slug": "1-kilo-argent-pur-en-pièces-néerlandaises-diverses-années",
+        "name": "1 kilo argent pur en pièces néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-argent-pur-en-pièces-néerlandaises-diverses-années/",
+        "image": "/images/1-kilo-argent-pur-en-pi-C3-A8ces-n-C3-A9erlandaises-diverses-f7c8d94920.jpg",
+        "unitPrice": 2207,
+        "unitPriceTaxExcluded": 2207,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2207
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 4403,
+      "tax": 0,
+      "shipping": 15,
+      "total": 4418,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "596a6b2c-7b03-4f7e-be8d-a583b579e31c",
+    "createdAt": "2026-09-20T10:19:20.235Z",
+    "updatedAt": "2026-09-20T10:19:20.235Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 19.95,
+      "total": 510.95,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "71718ee3-7b42-404b-9692-a41309457b2e",
+    "createdAt": "2026-09-20T10:19:20.308Z",
+    "updatedAt": "2026-09-20T10:19:20.308Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 19.95,
+      "total": 510.95,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "229101cd-141e-4e33-abe0-2cc14ca3feb9",
+    "createdAt": "2026-09-20T10:42:32.765Z",
+    "updatedAt": "2026-09-20T10:42:32.826Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 10.9,
+      "total": 501.9,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "11556511-b708-44fe-ba0d-698f5e218055",
+    "createdAt": "2026-09-20T10:42:32.914Z",
+    "updatedAt": "2026-09-20T10:42:32.931Z",
+    "lines": [
+      {
+        "productId": 65163,
+        "slug": "1-kg-netto-zilveren-munten-nederland-diverse-jaren",
+        "name": "1 KG netto zilveren munten Nederland diverse jaren",
+        "path": "/boutique/zilver-kopen/munten/1-kg-netto-zilveren-munten-nederland-diverse-jaren/",
+        "image": "/images/500-grammes-argent-pur-en-pi-C3-A8ces-n-C3-A9erlandaises-div-eb7ffea6ed.jpg",
+        "unitPrice": 2196,
+        "unitPriceTaxExcluded": 2196,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2196
+      },
+      {
+        "productId": 65163,
+        "slug": "1-kilo-argent-pur-en-pièces-néerlandaises-diverses-années",
+        "name": "1 kilo argent pur en pièces néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-argent-pur-en-pièces-néerlandaises-diverses-années/",
+        "image": "/images/1-kilo-argent-pur-en-pi-C3-A8ces-n-C3-A9erlandaises-diverses-f7c8d94920.jpg",
+        "unitPrice": 2207,
+        "unitPriceTaxExcluded": 2207,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2207
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 4403,
+      "tax": 0,
+      "shipping": 15,
+      "total": 4418,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "0c91765f-cbad-4c73-ae74-4667ce3b29aa",
+    "createdAt": "2026-09-20T10:42:32.961Z",
+    "updatedAt": "2026-09-20T10:42:32.961Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 19.95,
+      "total": 510.95,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "ed13e653-4347-4534-a21c-5dba8c52289a",
+    "createdAt": "2026-09-20T10:42:33.035Z",
+    "updatedAt": "2026-09-20T10:42:33.035Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 19.95,
+      "total": 510.95,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "17ab23b4-aed9-4576-b8fb-0425605cc92f",
+    "createdAt": "2026-09-20T12:14:11.389Z",
+    "updatedAt": "2026-09-20T12:14:11.396Z",
+    "lines": [
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulée-umicore-certifié-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulée-umicore-certifié-de-100-gramme/",
+        "image": "/images/barre-d-or-coul-C3-A9e-umicore-certifi-C3-A9-de-100-gramme-4ec3d14a4d.jpg",
+        "unitPrice": 12780,
+        "unitPriceTaxExcluded": 12780,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 12780
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 12780,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12780,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "9bec81a1-cded-4f7c-b4a4-21caf5569d40",
+    "createdAt": "2026-09-20T18:30:19.475Z",
+    "updatedAt": "2026-09-20T18:30:19.475Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 19.95,
+      "total": 510.95,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "6dc21878-fb03-4b48-94b4-8cb1dfdee217",
+    "createdAt": "2026-09-20T18:30:41.399Z",
+    "updatedAt": "2026-09-20T18:30:41.399Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 19.95,
+      "total": 510.95,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "7e0328fa-a990-47e4-bb7f-a770b640e839",
+    "createdAt": "2026-09-20T22:31:09.193Z",
+    "updatedAt": "2026-09-20T22:31:09.209Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 19.95,
+      "total": 510.95,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "0efe4364-1e1c-4271-8af6-0622af6490fa",
+    "createdAt": "2026-09-20T23:18:57.716Z",
+    "updatedAt": "2026-09-20T23:18:57.716Z",
+    "lines": [
+      {
+        "productId": 65182,
+        "slug": "1-ducat-autrichien-or-diverses-années",
+        "name": "1 ducat autrichien or diverses années",
+        "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+        "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+        "unitPrice": 491,
+        "unitPriceTaxExcluded": 491,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 491
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 491,
+      "tax": 0,
+      "shipping": 19.95,
+      "total": 510.95,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "647ba476-feca-4605-add1-2d9657624a54",
+    "createdAt": "2026-09-20T23:21:44.041Z",
+    "updatedAt": "2026-09-20T23:21:44.041Z",
+    "lines": [
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulée-umicore-certifié-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulée-umicore-certifié-de-100-gramme/",
+        "image": "/images/barre-d-or-coul-C3-A9e-umicore-certifi-C3-A9-de-100-gramme-4ec3d14a4d.jpg",
+        "unitPrice": 12780,
+        "unitPriceTaxExcluded": 12780,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 12780
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 12780,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12780,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "902f8ac4-86c8-4fbd-a570-9798e7168977",
+    "createdAt": "2026-09-21T12:00:37.649Z",
+    "updatedAt": "2026-09-21T12:00:37.650Z",
+    "lines": [
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulée-umicore-certifié-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulée-umicore-certifié-de-100-gramme/",
+        "image": "/images/barre-d-or-coul-C3-A9e-umicore-certifi-C3-A9-de-100-gramme-4ec3d14a4d.jpg",
+        "unitPrice": 12780,
+        "unitPriceTaxExcluded": 12780,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 12780
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 12780,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12780,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "b1989cd5-302d-4537-a687-c087dae86f49",
+    "createdAt": "2026-09-22T00:11:07.781Z",
+    "updatedAt": "2026-09-22T00:11:07.787Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "71b2c319-24d7-45d3-b3fd-025c892a2c0b",
+    "createdAt": "2026-09-22T00:11:33.208Z",
+    "updatedAt": "2026-09-22T00:11:33.208Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "a6305b5f-25d4-4a10-a161-a880eb6c94cc",
+    "createdAt": "2026-09-22T00:11:57.221Z",
+    "updatedAt": "2026-09-22T00:11:57.221Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "6aa69e6f-f149-45c2-9f08-42858db7bf9b",
+    "createdAt": "2026-09-22T00:12:21.137Z",
+    "updatedAt": "2026-09-22T00:12:21.137Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "632b236e-176c-4853-a420-43149a78a39c",
+    "createdAt": "2026-09-22T00:12:45.159Z",
+    "updatedAt": "2026-09-22T00:12:45.160Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "a9d30651-e739-4360-813e-74fde10f170f",
+    "createdAt": "2026-09-22T00:13:10.731Z",
+    "updatedAt": "2026-09-22T00:13:10.731Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "5fe93249-00b2-460b-9bb2-1566ee8d039c",
+    "createdAt": "2026-09-22T00:13:38.392Z",
+    "updatedAt": "2026-09-22T00:13:38.393Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "f13fc1ab-c76a-4b0a-b718-34dcb4ffda1a",
+    "createdAt": "2026-09-22T00:14:06.004Z",
+    "updatedAt": "2026-09-22T00:14:06.004Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "cc165151-f8e7-4439-ac76-d906be30a9df",
+    "createdAt": "2026-09-22T00:14:33.901Z",
+    "updatedAt": "2026-09-22T00:14:33.901Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "160eced2-b66b-459e-8405-e5474de2ef5a",
+    "createdAt": "2026-09-22T00:15:01.609Z",
+    "updatedAt": "2026-09-22T00:15:01.609Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "327e8116-f56e-4b43-b2c9-421d59d02c82",
+    "createdAt": "2026-09-22T00:15:28.518Z",
+    "updatedAt": "2026-09-22T00:15:28.519Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "d0f516a3-255f-4404-bc03-2c78ac55e1ab",
+    "createdAt": "2026-09-22T00:19:18.662Z",
+    "updatedAt": "2026-09-22T00:19:18.664Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "d162a46c-770e-4e2b-aa1c-bc488ec55fb6",
+    "createdAt": "2026-09-22T00:19:43.457Z",
+    "updatedAt": "2026-09-22T00:19:43.457Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "204fd0c0-bf6f-447e-baf9-7c1bc48390da",
+    "createdAt": "2026-09-22T00:20:07.217Z",
+    "updatedAt": "2026-09-22T00:20:07.217Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "1f43bac6-dfd5-4ef8-ba53-3c0dd9fd7c4f",
+    "createdAt": "2026-09-22T00:20:30.431Z",
+    "updatedAt": "2026-09-22T00:20:30.431Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "9cea0462-f723-45e1-8480-ba1cbca2e544",
+    "createdAt": "2026-09-22T00:20:53.250Z",
+    "updatedAt": "2026-09-22T00:20:53.250Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "8590ba71-b95b-4cfc-bc44-cc647a6a83a1",
+    "createdAt": "2026-09-22T00:21:17.504Z",
+    "updatedAt": "2026-09-22T00:21:17.504Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "8daa38ce-89ee-4795-9fb7-84ebebd402b0",
+    "createdAt": "2026-09-22T00:21:41.343Z",
+    "updatedAt": "2026-09-22T00:21:41.343Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "0235d280-3f81-4a03-8657-2fc84b58264a",
+    "createdAt": "2026-09-22T00:22:07.809Z",
+    "updatedAt": "2026-09-22T00:22:07.809Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "4d086fae-8961-43c7-bbd3-332375c5a03a",
+    "createdAt": "2026-09-22T00:22:33.945Z",
+    "updatedAt": "2026-09-22T00:22:33.945Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "d120ede5-9ed6-4231-8925-ca52f92a8336",
+    "createdAt": "2026-09-22T00:23:00.908Z",
+    "updatedAt": "2026-09-22T00:23:00.908Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "87ee1418-d2c9-4d9c-9eb0-730661e22752",
+    "createdAt": "2026-09-22T00:23:28.972Z",
+    "updatedAt": "2026-09-22T00:23:28.972Z",
+    "lines": [
+      {
+        "productId": 900010,
+        "slug": "lingot-d-or-10-g-modele-a",
+        "name": "Lingot d'or 10 g (modèle A)",
+        "path": "/boutique/achat-or/lingots/lingot-d-or-10-g-modele-a/",
+        "image": "/images/exemple-lingot-or-1.svg",
+        "unitPrice": 1020,
+        "unitPriceTaxExcluded": 1020,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 2040
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 2040,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2055,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "04e35f0f-4e91-4004-ac91-a936c5a7a456",
+    "createdAt": "2026-09-22T09:15:18.526Z",
+    "updatedAt": "2026-09-27T06:07:02.272Z",
+    "lines": [
+      {
+        "productId": 65163,
+        "slug": "1-kilo-argent-pur-en-pieces-neerlandaises-diverses-annees",
+        "name": "1 kilo argent pur en pièces néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-argent-pur-en-pieces-neerlandaises-diverses-annees/",
+        "image": "/images/products/1-kilo-argent-pur-en-pieces-neerlandaises-diverses-annees/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      },
+      {
+        "productId": 65497,
+        "slug": "5-oz-argent-diverses-annees",
+        "name": "5 OZ argent diverses années",
+        "path": "/boutique/achat-argent/pieces/5-oz-argent-diverses-annees/",
+        "image": "/images/products/5-oz-argent-diverses-annees/01-main.png",
+        "unitPrice": 374.5,
+        "unitPriceTaxExcluded": 374.5,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 374.5
+      },
+      {
+        "productId": 65281,
+        "slug": "un-lingot-d-or-certifie-valcambi-de-50-grammes",
+        "name": "Un lingot d or certifie Valcambi de 50 grammes",
+        "path": "/boutique/achat-or/lingots/un-lingot-d-or-certifie-valcambi-de-50-grammes/",
+        "image": "/images/products/un-lingot-d-or-certifie-valcambi-de-50-grammes/01-main.png",
+        "unitPrice": 6294,
+        "unitPriceTaxExcluded": 6294,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 6294
+      }
+    ],
+    "totals": {
+      "itemCount": 3,
+      "subtotalTaxExcluded": 8795.5,
+      "tax": 0,
+      "shipping": 0,
+      "total": 8795.5,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "49e5e9b3-33de-4466-840d-6904573a7a91",
+    "createdAt": "2026-09-22T11:32:42.021Z",
+    "updatedAt": "2026-09-22T11:32:42.022Z",
+    "lines": [
+      {
+        "productId": 900043,
+        "slug": "lingot-d-argent-10-g-modele-a",
+        "name": "Lingot d'argent 10 g (modèle A)",
+        "path": "/boutique/achat-argent/lingots/lingot-d-argent-10-g-modele-a/",
+        "image": "/images/exemple-lingot-argent-1.svg",
+        "unitPrice": 11.22,
+        "unitPriceTaxExcluded": 9.35,
+        "taxRate": 20,
+        "quantity": 3,
+        "lineTotal": 33.66
+      }
+    ],
+    "totals": {
+      "itemCount": 3,
+      "subtotalTaxExcluded": 28.05,
+      "tax": 5.61,
+      "shipping": 10.9,
+      "total": 44.56,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "f7948123-5d9a-4863-8ff3-ba856982f6e2",
+    "createdAt": "2026-09-22T11:33:22.133Z",
+    "updatedAt": "2026-09-22T11:33:22.137Z",
+    "lines": [
+      {
+        "productId": 900043,
+        "slug": "lingot-d-argent-10-g-modele-a",
+        "name": "Lingot d'argent 10 g (modèle A)",
+        "path": "/boutique/achat-argent/lingots/lingot-d-argent-10-g-modele-a/",
+        "image": "/images/exemple-lingot-argent-1.svg",
+        "unitPrice": 11.22,
+        "unitPriceTaxExcluded": 9.35,
+        "taxRate": 20,
+        "quantity": 13,
+        "lineTotal": 145.86
+      }
+    ],
+    "totals": {
+      "itemCount": 13,
+      "subtotalTaxExcluded": 121.55,
+      "tax": 24.31,
+      "shipping": 10.9,
+      "total": 156.76,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "f6137185-ee13-4e00-87e5-94b41e57fc15",
+    "createdAt": "2026-09-22T11:33:23.936Z",
+    "updatedAt": "2026-09-22T11:33:23.936Z",
+    "lines": [
+      {
+        "productId": 900043,
+        "slug": "lingot-d-argent-10-g-modele-a",
+        "name": "Lingot d'argent 10 g (modèle A)",
+        "path": "/boutique/achat-argent/lingots/lingot-d-argent-10-g-modele-a/",
+        "image": "/images/exemple-lingot-argent-1.svg",
+        "unitPrice": 11.22,
+        "unitPriceTaxExcluded": 9.35,
+        "taxRate": 20,
+        "quantity": 1,
+        "lineTotal": 11.22
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 9.35,
+      "tax": 1.87,
+      "shipping": 10.9,
+      "total": 22.12,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "3802b854-0518-42ea-96b9-50d1d5c8aa06",
+    "createdAt": "2026-09-22T11:33:24.106Z",
+    "updatedAt": "2026-09-22T11:33:24.106Z",
+    "lines": [
+      {
+        "productId": 900043,
+        "slug": "lingot-d-argent-10-g-modele-a",
+        "name": "Lingot d'argent 10 g (modèle A)",
+        "path": "/boutique/achat-argent/lingots/lingot-d-argent-10-g-modele-a/",
+        "image": "/images/exemple-lingot-argent-1.svg",
+        "unitPrice": 11.22,
+        "unitPriceTaxExcluded": 9.35,
+        "taxRate": 20,
+        "quantity": 1,
+        "lineTotal": 11.22
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 9.35,
+      "tax": 1.87,
+      "shipping": 10.9,
+      "total": 22.12,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "e5b79284-7510-437f-b8bb-a4ba85ae4a47",
+    "createdAt": "2026-09-22T11:35:39.881Z",
+    "updatedAt": "2026-09-22T11:35:39.882Z",
+    "lines": [
+      {
+        "productId": 900043,
+        "slug": "lingot-d-argent-10-g-modele-a",
+        "name": "Lingot d'argent 10 g (modèle A)",
+        "path": "/boutique/achat-argent/lingots/lingot-d-argent-10-g-modele-a/",
+        "image": "/images/exemple-lingot-argent-1.svg",
+        "unitPrice": 11.22,
+        "unitPriceTaxExcluded": 9.35,
+        "taxRate": 20,
+        "quantity": 1,
+        "lineTotal": 11.22
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 9.35,
+      "tax": 1.87,
+      "shipping": 10.9,
+      "total": 22.12,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "4e06d25f-0847-48e5-8c36-1c6dab249f38",
+    "createdAt": "2026-09-22T11:35:39.923Z",
+    "updatedAt": "2026-09-22T11:35:39.923Z",
+    "lines": [
+      {
+        "productId": 900043,
+        "slug": "lingot-d-argent-10-g-modele-a",
+        "name": "Lingot d'argent 10 g (modèle A)",
+        "path": "/boutique/achat-argent/lingots/lingot-d-argent-10-g-modele-a/",
+        "image": "/images/exemple-lingot-argent-1.svg",
+        "unitPrice": 11.22,
+        "unitPriceTaxExcluded": 9.35,
+        "taxRate": 20,
+        "quantity": 1,
+        "lineTotal": 11.22
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 9.35,
+      "tax": 1.87,
+      "shipping": 10.9,
+      "total": 22.12,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "ff2413c1-24db-4000-bf3d-4d83fcca3996",
+    "createdAt": "2026-09-22T11:38:49.529Z",
+    "updatedAt": "2026-09-22T11:38:49.539Z",
+    "lines": [
+      {
+        "productId": 900043,
+        "slug": "lingot-d-argent-10-g-modele-a",
+        "name": "Lingot d'argent 10 g (modèle A)",
+        "path": "/boutique/achat-argent/lingots/lingot-d-argent-10-g-modele-a/",
+        "image": "/images/exemple-lingot-argent-1.svg",
+        "unitPrice": 11.22,
+        "unitPriceTaxExcluded": 9.35,
+        "taxRate": 20,
+        "quantity": 1,
+        "lineTotal": 11.22
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 9.35,
+      "tax": 1.87,
+      "shipping": 10.9,
+      "total": 22.12,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "511659be-99f7-4758-878c-db116cd21d09",
+    "createdAt": "2026-09-22T11:38:49.576Z",
+    "updatedAt": "2026-09-22T11:38:49.576Z",
+    "lines": [
+      {
+        "productId": 900043,
+        "slug": "lingot-d-argent-10-g-modele-a",
+        "name": "Lingot d'argent 10 g (modèle A)",
+        "path": "/boutique/achat-argent/lingots/lingot-d-argent-10-g-modele-a/",
+        "image": "/images/exemple-lingot-argent-1.svg",
+        "unitPrice": 11.22,
+        "unitPriceTaxExcluded": 9.35,
+        "taxRate": 20,
+        "quantity": 1,
+        "lineTotal": 11.22
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 9.35,
+      "tax": 1.87,
+      "shipping": 10.9,
+      "total": 22.12,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "45952f57-7887-48f8-b5e5-56721c2b6a8b",
+    "createdAt": "2026-09-22T11:43:27.896Z",
+    "updatedAt": "2026-09-22T11:43:27.911Z",
+    "lines": [
+      {
+        "productId": 900043,
+        "slug": "lingot-d-argent-10-g-modele-a",
+        "name": "Lingot d'argent 10 g (modèle A)",
+        "path": "/boutique/achat-argent/lingots/lingot-d-argent-10-g-modele-a/",
+        "image": "/images/exemple-lingot-argent-1.svg",
+        "unitPrice": 11.22,
+        "unitPriceTaxExcluded": 9.35,
+        "taxRate": 20,
+        "quantity": 1,
+        "lineTotal": 11.22
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 9.35,
+      "tax": 1.87,
+      "shipping": 10.9,
+      "total": 22.12,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "f84dec05-b9f7-4a33-8e92-8aa3bcb005a1",
+    "createdAt": "2026-09-22T11:43:27.940Z",
+    "updatedAt": "2026-09-22T11:43:27.940Z",
+    "lines": [
+      {
+        "productId": 900043,
+        "slug": "lingot-d-argent-10-g-modele-a",
+        "name": "Lingot d'argent 10 g (modèle A)",
+        "path": "/boutique/achat-argent/lingots/lingot-d-argent-10-g-modele-a/",
+        "image": "/images/exemple-lingot-argent-1.svg",
+        "unitPrice": 11.22,
+        "unitPriceTaxExcluded": 9.35,
+        "taxRate": 20,
+        "quantity": 1,
+        "lineTotal": 11.22
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 9.35,
+      "tax": 1.87,
+      "shipping": 10.9,
+      "total": 22.12,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "43670492-aa4c-4b0d-bad1-216887763f5b",
+    "createdAt": "2026-09-22T11:44:14.764Z",
+    "updatedAt": "2026-09-22T11:44:14.764Z",
+    "lines": [
+      {
+        "productId": 900055,
+        "slug": "lingot-d-argent-1000-g-modele-a",
+        "name": "Lingot d'argent 1000 g (modèle A)",
+        "path": "/boutique/achat-argent/lingots/lingot-d-argent-1000-g-modele-a/",
+        "image": "/images/exemple-lingot-argent-1.svg",
+        "unitPrice": 1122,
+        "unitPriceTaxExcluded": 935,
+        "taxRate": 20,
+        "quantity": 2,
+        "lineTotal": 2244
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 1870,
+      "tax": 374,
+      "shipping": 15,
+      "total": 2259,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "66ba55c0-161d-4ca4-bbe5-9d6254e681b5",
+    "createdAt": "2026-09-26T22:20:11.313Z",
+    "updatedAt": "2026-09-26T22:20:11.710Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "17bc7a02-d222-498f-ac79-bb48df2d43fb",
+    "createdAt": "2026-09-26T22:20:36.905Z",
+    "updatedAt": "2026-09-26T22:20:37.155Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "83984e19-7d56-4e5c-9950-53fcd4777512",
+    "createdAt": "2026-09-26T22:23:23.785Z",
+    "updatedAt": "2026-09-26T22:23:24.106Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "37f1ad99-1d5e-4c52-b62a-d57db48ca981",
+    "createdAt": "2026-09-26T22:23:50.727Z",
+    "updatedAt": "2026-09-26T22:23:50.935Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "db0e3661-ad38-40fb-af64-52f9853ad480",
+    "createdAt": "2026-09-26T22:28:15.581Z",
+    "updatedAt": "2026-09-26T22:28:15.982Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "0229bcb2-ac5a-4c67-81de-97bc5896fd35",
+    "createdAt": "2026-09-26T22:28:45.262Z",
+    "updatedAt": "2026-09-26T22:28:45.436Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "5e834bad-1272-422e-963a-fa35b87d99e8",
+    "createdAt": "2026-09-27T05:14:52.763Z",
+    "updatedAt": "2026-09-27T05:14:52.764Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "c862add1-58a2-47d6-a262-227bd8efb6c2",
+    "createdAt": "2026-09-27T05:15:15.222Z",
+    "updatedAt": "2026-09-27T05:15:15.222Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "5361f01d-879d-4f36-9f9b-eb97ba29b15d",
+    "createdAt": "2026-09-27T05:15:34.559Z",
+    "updatedAt": "2026-09-27T05:15:34.559Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "2064c2b6-d36a-4ac1-bfad-7b6bfbe2a62e",
+    "createdAt": "2026-09-27T05:17:27.405Z",
+    "updatedAt": "2026-09-27T05:17:27.798Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "07147f17-b815-4449-b6ee-c55303241e1a",
+    "createdAt": "2026-09-27T05:17:42.476Z",
+    "updatedAt": "2026-09-27T05:17:46.257Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "f83894be-25e4-42a1-a226-d070f4fe8da0",
+    "createdAt": "2026-09-27T05:19:54.909Z",
+    "updatedAt": "2026-09-27T05:19:55.249Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "a3fdb065-223a-4cc5-a29d-89e07b6fe1e0",
+    "createdAt": "2026-09-27T05:20:16.036Z",
+    "updatedAt": "2026-09-27T05:20:17.482Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "e62a7e53-8316-4e0c-8ad0-ec8a51d0f34b",
+    "createdAt": "2026-09-27T05:22:09.449Z",
+    "updatedAt": "2026-09-27T05:22:10.135Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "6cde85a5-5677-4b44-ac14-d3bb90bf1d90",
+    "createdAt": "2026-09-27T05:22:27.175Z",
+    "updatedAt": "2026-09-27T05:22:29.743Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "60c8d405-6c08-4324-80e8-6a1d28d5796c",
+    "createdAt": "2026-09-27T05:23:30.346Z",
+    "updatedAt": "2026-09-27T05:23:30.348Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "8fa5369b-e863-480c-975e-d7471208fafc",
+    "createdAt": "2026-09-27T05:23:59.492Z",
+    "updatedAt": "2026-09-27T05:23:59.493Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "3c4fdc3e-c0a4-4147-8040-ab5f26fa23f3",
+    "createdAt": "2026-09-27T05:24:29.499Z",
+    "updatedAt": "2026-09-27T05:24:29.499Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "0ef5b273-c7a1-47fd-b336-4988d73542e2",
+    "createdAt": "2026-09-27T05:29:08.622Z",
+    "updatedAt": "2026-09-27T05:29:09.002Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "1ffe3540-c745-464e-b088-a56eeaa8e79f",
+    "createdAt": "2026-09-27T05:29:41.246Z",
+    "updatedAt": "2026-09-27T05:29:41.446Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.png",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "7dc228cb-6328-4eb4-ae9c-85b78edc92c4",
+    "createdAt": "2026-09-27T06:04:06.154Z",
+    "updatedAt": "2026-09-27T06:04:06.156Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "1d5b0220-0a79-4a36-b8d3-ae85b97297a9",
+    "createdAt": "2026-09-27T06:04:17.006Z",
+    "updatedAt": "2026-09-27T06:04:17.007Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "b8d2a50f-a8a3-47f7-9aab-0bb8feabeedd",
+    "createdAt": "2026-09-27T06:04:27.227Z",
+    "updatedAt": "2026-09-27T06:04:27.228Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "cac663ec-39ba-4b50-b3a0-f93db6ef20a1",
+    "createdAt": "2026-09-27T06:04:32.792Z",
+    "updatedAt": "2026-09-27T06:04:32.792Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "57914afd-1299-49fb-93bf-36202c5afff4",
+    "createdAt": "2026-09-27T06:05:43.447Z",
+    "updatedAt": "2026-09-27T06:05:43.447Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "eb7565e0-5d28-4b87-aeba-fe1131bd2229",
+    "createdAt": "2026-09-27T06:05:55.079Z",
+    "updatedAt": "2026-09-27T06:05:55.080Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "29751060-8540-49f4-83a9-238e83003d35",
+    "createdAt": "2026-09-27T06:06:05.074Z",
+    "updatedAt": "2026-09-27T06:06:05.075Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "8e24013a-0304-4a60-bcc6-5422aebae0d3",
+    "createdAt": "2026-09-27T06:06:12.592Z",
+    "updatedAt": "2026-09-27T06:06:12.593Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "8772c2f5-ed32-4227-b724-c72f116fe904",
+    "createdAt": "2026-09-27T06:12:22.865Z",
+    "updatedAt": "2026-09-27T06:12:23.614Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.png",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 3,
+        "lineTotal": 6381
+      }
+    ],
+    "totals": {
+      "itemCount": 3,
+      "subtotalTaxExcluded": 6381,
+      "tax": 0,
+      "shipping": 0,
+      "total": 6381,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "56b65220-f3c8-459c-9420-fe7774961cd9",
+    "createdAt": "2026-09-27T06:42:53.027Z",
+    "updatedAt": "2026-09-27T06:42:59.862Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "071bff48-f141-41ff-9e94-b0cb417398e8",
+    "createdAt": "2026-09-27T06:43:49.488Z",
+    "updatedAt": "2026-09-27T06:43:54.787Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "0f7f893b-012e-4e40-9391-96cb44469329",
+    "createdAt": "2026-09-27T06:44:33.973Z",
+    "updatedAt": "2026-09-27T06:44:42.533Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "345532fe-951a-4121-90dc-8bca703840cf",
+    "createdAt": "2026-09-27T06:48:05.782Z",
+    "updatedAt": "2026-09-27T06:48:05.798Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "dd96e838-d716-4408-90a0-123c6d72babd",
+    "createdAt": "2026-09-27T06:48:26.455Z",
+    "updatedAt": "2026-09-27T06:48:26.455Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "f81d491d-74b8-40c0-843e-ee2cf4be0b6d",
+    "createdAt": "2026-09-27T06:48:50.841Z",
+    "updatedAt": "2026-09-27T06:48:50.841Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "6040fe54-d0a8-4eb7-9747-7ab7c923f171",
+    "createdAt": "2026-09-27T06:50:27.855Z",
+    "updatedAt": "2026-09-27T06:50:27.856Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "94d83b51-64bd-4c54-a06e-81af6a7376fe",
+    "createdAt": "2026-09-27T06:50:51.644Z",
+    "updatedAt": "2026-09-27T06:50:51.645Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "99136b07-424f-4584-b7cb-65354e09d5bb",
+    "createdAt": "2026-09-27T06:51:32.914Z",
+    "updatedAt": "2026-09-27T06:51:32.914Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "2195a080-dd06-42d5-b702-269286d8e3fd",
+    "createdAt": "2026-09-27T07:05:13.248Z",
+    "updatedAt": "2026-09-27T07:05:13.248Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "1314a98f-1e4b-41a3-951b-d9912d0343d9",
+    "createdAt": "2026-09-27T07:05:51.102Z",
+    "updatedAt": "2026-09-27T07:05:55.289Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "9f123313-6a50-473e-9c57-a9ef340ce7b6",
+    "createdAt": "2026-09-27T07:06:08.961Z",
+    "updatedAt": "2026-09-27T07:06:13.133Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "1dabfce1-d426-4205-976f-2f1f3e9ebed2",
+    "createdAt": "2026-09-27T07:06:25.280Z",
+    "updatedAt": "2026-09-27T07:06:29.330Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "3f514fa2-8523-4e96-8e35-d55a804cc5de",
+    "createdAt": "2026-09-27T07:06:56.807Z",
+    "updatedAt": "2026-09-27T07:06:56.807Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "7bda662e-8522-4caa-85d7-caf03701e90d",
+    "createdAt": "2026-09-27T07:07:08.007Z",
+    "updatedAt": "2026-09-27T07:07:08.007Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "fa2c94be-4205-4040-b392-fb9cd93290c9",
+    "createdAt": "2026-09-27T07:07:19.888Z",
+    "updatedAt": "2026-09-27T07:07:19.888Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "40057b2f-ab79-4c02-9749-168862044b3a",
+    "createdAt": "2026-09-27T07:15:14.524Z",
+    "updatedAt": "2026-09-27T07:15:19.174Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "4081628f-056b-4d34-9f6a-58ce46588d09",
+    "createdAt": "2026-09-27T07:15:32.512Z",
+    "updatedAt": "2026-09-27T07:15:36.239Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "6bb820f4-0948-4c9f-a976-de751e592f36",
+    "createdAt": "2026-09-27T07:15:47.069Z",
+    "updatedAt": "2026-09-27T07:15:51.076Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "077cc7cf-3b3a-41f9-a88e-a73e751adc03",
+    "createdAt": "2026-09-27T07:16:05.208Z",
+    "updatedAt": "2026-09-27T07:16:05.208Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "4c2b01f7-7f57-4acc-8ef1-14a683c2ac77",
+    "createdAt": "2026-09-27T07:16:15.926Z",
+    "updatedAt": "2026-09-27T07:16:15.926Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "773ac3dc-d02f-4c2f-8b98-0a90d8a2ef56",
+    "createdAt": "2026-09-27T07:16:26.977Z",
+    "updatedAt": "2026-09-27T07:16:26.978Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "ede73293-3e4b-41ae-8f4a-39372e06ab75",
+    "createdAt": "2026-09-27T07:19:09.089Z",
+    "updatedAt": "2026-09-27T07:19:09.235Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "35fc8918-0182-4635-b8f0-716e4deed5ae",
+    "createdAt": "2026-09-27T07:19:26.039Z",
+    "updatedAt": "2026-09-27T07:19:26.114Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "c4e9a452-afe8-411e-b572-d030151b2b9f",
+    "createdAt": "2026-09-27T07:24:39.090Z",
+    "updatedAt": "2026-09-27T07:24:43.861Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "cacb25b0-18a1-453a-8d75-212e61c622c9",
+    "createdAt": "2026-09-27T07:24:57.832Z",
+    "updatedAt": "2026-09-27T07:25:01.720Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "5e6ae0f1-ba26-4c9f-8dd1-f35cded5a05d",
+    "createdAt": "2026-09-27T07:25:13.188Z",
+    "updatedAt": "2026-09-27T07:25:17.284Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "a207ca80-c3b5-45f9-8f49-30849beab46f",
+    "createdAt": "2026-09-27T07:25:32.372Z",
+    "updatedAt": "2026-09-27T07:25:36.317Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "83a5c092-e960-4901-b349-5700c0455862",
+    "createdAt": "2026-09-27T07:25:48.758Z",
+    "updatedAt": "2026-09-27T07:25:52.496Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "1726f5bb-987c-49a9-873a-3bfdac3e14cb",
+    "createdAt": "2026-09-27T07:26:03.429Z",
+    "updatedAt": "2026-09-27T07:26:07.702Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "95a91970-b4aa-40ae-be47-e679dee284bc",
+    "createdAt": "2026-09-27T07:26:22.032Z",
+    "updatedAt": "2026-09-27T07:26:26.034Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "539997ca-ed10-48bd-adbc-99cf838d27fa",
+    "createdAt": "2026-09-27T07:26:38.350Z",
+    "updatedAt": "2026-09-27T07:26:42.033Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "74c40b60-1712-4be1-af58-b16115eac06d",
+    "createdAt": "2026-09-27T07:26:53.555Z",
+    "updatedAt": "2026-09-27T07:26:57.662Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "d15b9297-6144-471e-bcf3-4eb38c0c46b6",
+    "createdAt": "2026-09-27T07:29:27.611Z",
+    "updatedAt": "2026-09-27T07:29:27.611Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "9442360d-b95d-4a9a-bd52-24b9c0db8d2b",
+    "createdAt": "2026-09-27T07:29:38.327Z",
+    "updatedAt": "2026-09-27T07:29:38.327Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "9a0f6520-9e65-4484-97a0-b3e8e0bc181a",
+    "createdAt": "2026-09-27T07:29:49.446Z",
+    "updatedAt": "2026-09-27T07:29:49.446Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "a89cde8e-b52a-4b66-902e-da9897214486",
+    "createdAt": "2026-09-27T08:49:17.485Z",
+    "updatedAt": "2026-09-27T08:49:18.320Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "57bd8319-d870-491a-b753-046b7fa6ac77",
+    "createdAt": "2026-09-27T08:51:35.988Z",
+    "updatedAt": "2026-09-27T08:51:37.354Z",
+    "lines": [
+      {
+        "productId": 65209,
+        "slug": "10-dollars-usa-or-diverses-annees",
+        "name": "10 dollars USA or diverses années",
+        "path": "/boutique/achat-or/pieces/10-dollars-usa-or-diverses-annees/",
+        "image": "/images/products/10-dollars-usa-or-diverses-annees/01-main.480.webp",
+        "unitPrice": 1918,
+        "unitPriceTaxExcluded": 1918,
+        "taxRate": 0,
+        "quantity": 3,
+        "lineTotal": 5754
+      }
+    ],
+    "totals": {
+      "itemCount": 3,
+      "subtotalTaxExcluded": 5754,
+      "tax": 0,
+      "shipping": 0,
+      "total": 5754,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "7661f091-dc03-4dda-b59f-f1048b0ca101",
+    "createdAt": "2026-09-27T10:12:56.260Z",
+    "updatedAt": "2026-09-27T10:13:00.757Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "16cec92c-c65f-41e7-92dc-34e205f38f15",
+    "createdAt": "2026-09-27T10:13:13.563Z",
+    "updatedAt": "2026-09-27T10:13:17.515Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "13547d2b-98f6-4654-8ea6-488b91787dde",
+    "createdAt": "2026-09-27T10:13:28.563Z",
+    "updatedAt": "2026-09-27T10:13:32.614Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "9b94c6c2-9049-4f7e-85ba-99883519eb6f",
+    "createdAt": "2026-09-27T10:13:46.704Z",
+    "updatedAt": "2026-09-27T10:13:46.704Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "5872064d-7b19-49fe-b5b6-09276bde5147",
+    "createdAt": "2026-09-27T10:13:57.548Z",
+    "updatedAt": "2026-09-27T10:13:57.548Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "1e71cfd7-c716-4f14-a7ca-8757fc153f86",
+    "createdAt": "2026-09-27T10:14:08.889Z",
+    "updatedAt": "2026-09-27T10:14:08.889Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "96145f4b-a015-4c7a-aa20-c28b4a9d3b93",
+    "createdAt": "2026-09-27T10:18:23.776Z",
+    "updatedAt": "2026-09-27T10:18:30.172Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "129c392a-f6c0-41aa-83b4-28046f0d5437",
+    "createdAt": "2026-09-27T10:18:44.855Z",
+    "updatedAt": "2026-09-27T10:18:49.009Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "c4cd6526-62ed-455f-84be-2f284d142517",
+    "createdAt": "2026-09-27T10:19:01.188Z",
+    "updatedAt": "2026-09-27T10:19:05.267Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "8289563d-d791-4be2-bcaf-d021ac426902",
+    "createdAt": "2026-09-27T10:19:19.172Z",
+    "updatedAt": "2026-09-27T10:19:19.173Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "9d2ffcd4-c0a4-42dc-8e31-f55eba3a64ad",
+    "createdAt": "2026-09-27T10:19:31.323Z",
+    "updatedAt": "2026-09-27T10:19:31.323Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "ada7a25f-6b49-436a-8746-5e97b9ded00a",
+    "createdAt": "2026-09-27T10:19:42.106Z",
+    "updatedAt": "2026-09-27T10:19:42.106Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "4e936e8a-4db2-407d-af5f-ea655fa8bf0c",
+    "createdAt": "2026-09-27T10:21:51.787Z",
+    "updatedAt": "2026-09-27T10:21:51.918Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "847cac35-173c-4cc9-835e-1bb185a19920",
+    "createdAt": "2026-09-27T10:22:08.385Z",
+    "updatedAt": "2026-09-27T10:22:08.447Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "22f7d33d-fc17-4313-95fa-e9f4bb736380",
+    "createdAt": "2026-09-27T11:41:42.206Z",
+    "updatedAt": "2026-09-27T11:41:46.536Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "da2bc993-fdd4-433a-ab33-c111595a87c2",
+    "createdAt": "2026-09-27T11:42:00.733Z",
+    "updatedAt": "2026-09-27T11:42:04.569Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "05e89422-4341-4e45-a86f-f4cdaf336ec6",
+    "createdAt": "2026-09-27T11:42:16.015Z",
+    "updatedAt": "2026-09-27T11:42:20.004Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      },
+      {
+        "productId": 65289,
+        "slug": "barre-d-or-coulee-umicore-certifie-de-100-gramme",
+        "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-umicore-certifie-de-100-gramme/",
+        "image": "/images/products/barre-d-or-coulee-umicore-certifie-de-100-gramme/01-main.480.webp",
+        "unitPrice": 12510,
+        "unitPriceTaxExcluded": 12510,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 25020
+      }
+    ],
+    "totals": {
+      "itemCount": 4,
+      "subtotalTaxExcluded": 37606,
+      "tax": 0,
+      "shipping": 20,
+      "total": 37626,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "62442ccd-2141-4a79-b292-3595d7e06a7b",
+    "createdAt": "2026-09-27T11:42:33.420Z",
+    "updatedAt": "2026-09-27T11:42:33.420Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "d0b5af95-7f77-4aff-92e5-57e27731f005",
+    "createdAt": "2026-09-27T11:42:44.739Z",
+    "updatedAt": "2026-09-27T11:42:44.739Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "014798a3-9952-4cba-bb0d-3e25df0969f3",
+    "createdAt": "2026-09-27T11:42:56.109Z",
+    "updatedAt": "2026-09-27T11:42:56.109Z",
+    "lines": [
+      {
+        "productId": 65222,
+        "slug": "1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive",
+        "name": "1 kilo net. argent en pièces de 10 florins néerlandaises diverses années",
+        "path": "/boutique/achat-argent/pieces/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/",
+        "image": "/images/products/1-kilo-net-argent-en-pieces-de-10-florins-neerlandaises-dive/01-main.480.webp",
+        "unitPrice": 2127,
+        "unitPriceTaxExcluded": 2127,
+        "taxRate": 0,
+        "quantity": 1,
+        "lineTotal": 2127
+      }
+    ],
+    "totals": {
+      "itemCount": 1,
+      "subtotalTaxExcluded": 2127,
+      "tax": 0,
+      "shipping": 15,
+      "total": 2142,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "15933903-5a9c-46d2-9138-d3da1713a64a",
+    "createdAt": "2026-09-27T11:45:38.431Z",
+    "updatedAt": "2026-09-27T11:45:38.731Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  },
+  {
+    "id": "da24d1f5-3b6c-4a3f-b61d-55f138244f16",
+    "createdAt": "2026-09-27T11:45:56.627Z",
+    "updatedAt": "2026-09-27T11:45:56.706Z",
+    "lines": [
+      {
+        "productId": 65294,
+        "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+        "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+        "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+        "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+        "unitPrice": 6293,
+        "unitPriceTaxExcluded": 6293,
+        "taxRate": 0,
+        "quantity": 2,
+        "lineTotal": 12586
+      }
+    ],
+    "totals": {
+      "itemCount": 2,
+      "subtotalTaxExcluded": 12586,
+      "tax": 0,
+      "shipping": 0,
+      "total": 12586,
+      "currency": "EUR"
+    }
+  }
+]

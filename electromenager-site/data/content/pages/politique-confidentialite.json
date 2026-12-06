@@ -1,0 +1,120 @@
+{
+ "slug": "politique-confidentialite",
+ "title": "Datenschutzerklärung",
+ "metaTitle": "Datenschutzerklärung",
+ "metaDescription": "Datenschutzerklärung und Verarbeitung personenbezogener Daten der Destocktatos GmbH, konform zur DSGVO.",
+ "data": {
+  "titlePrefix": "Daten",
+  "titleHighlight": "schutz"
+ },
+ "sections": [
+  {
+   "title": "Einleitung",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Die vorliegende Datenschutzerklärung beschreibt die Praktiken von Destocktatos hinsichtlich der Erhebung, Nutzung und Offenlegung Ihrer Informationen auf unserer Website (im Folgenden „Website“).</p><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Diese Erklärung wurde gemäß der Datenschutz-Grundverordnung (DSGVO) und dem Bundesdatenschutzgesetz (BDSG) erstellt.</p>"
+    }
+   ]
+  },
+  {
+   "title": "1. Verantwortlicher für die Datenverarbeitung",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Verantwortliche Stelle für die Erhebung und Verarbeitung personenbezogener Daten auf dieser Website ist:</p><p class=\"text-[color:var(--text-main)] opacity-90\">Destocktatos GmbH<br/>USt-IdNr.: DE310108339<br/>Geschäftstätigkeit: Groß- und Einzelhandel mit Haushaltsgeräten<br/>Friedrichstraße 176-179, 10117 Berlin, Deutschland<br/>Vertreten durch: Bernard Alexis Chabaud<br/>Finanzabteilung: Finanzabteilung<br/>E-Mail: contacts@destocktatos.com<br/>Telefon: +49 179 3516849</p>"
+    }
+   ]
+  },
+  {
+   "title": "2. Datenschutzbeauftragter",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Wir haben einen Datenschutzbeauftragten benannt, den Sie bei allen Fragen zum Schutz Ihrer personenbezogenen Daten unter <strong>contacts@destocktatos.com</strong> oder per Post an die oben genannte Anschrift erreichen.</p>"
+    }
+   ]
+  },
+  {
+   "title": "3. Erhobene Daten",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Wir erheben die folgenden Daten zu Ihnen:</p><ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li><strong>Identifikationsdaten</strong>: Name, Vorname, E-Mail-Adresse, Telefonnummer.</li><li><strong>Lieferdaten</strong>: Postanschrift, Lieferhinweise.</li><li><strong>Zahlungsdaten</strong>: wir speichern keine vollständigen Bankdaten. Diese werden direkt über Ihr Online-Banking (SEPA-Überweisung) abgewickelt.</li><li><strong>Verbindungsdaten</strong>: IP-Adresse, Browsertyp, besuchte Seiten, Datum und Uhrzeit.</li><li><strong>Bestelldaten</strong>: gekaufte Produkte, Kaufhistorie, Präferenzen.</li><li><strong>Kommunikationsdaten</strong>: wenn Sie uns per E-Mail oder über ein Formular kontaktieren, behalten wir diese Nachrichten.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "4. Zwecke und Rechtsgrundlagen der Verarbeitung",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Wir verarbeiten Ihre personenbezogenen Daten zu den folgenden Zwecken:</p><div class=\"mb-3\"><h3 class=\"text-lg font-medium text-[color:var(--text-main)] mb-2\">Auf Grundlage der Vertragserfüllung:</h3><ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li>Verwaltung Ihres Kundenkontos</li><li>Abwicklung und Verfolgung Ihrer Bestellungen</li><li>Organisation der Auslieferung der Produkte</li><li>Kundendienst und Garantieabwicklung</li><li>Beantwortung Ihrer Anfragen und Beanstandungen</li></ul></div><div class=\"mb-3\"><h3 class=\"text-lg font-medium text-[color:var(--text-main)] mb-2\">Auf Grundlage unseres berechtigten Interesses:</h3><ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li>Verbesserung unserer Produkte und Dienstleistungen</li><li>Betrugsprävention</li><li>Sicherheit unserer Website und unserer IT-Systeme</li><li>Statistische Auswertungen anonymisierter Daten</li></ul></div><div class=\"mb-3\"><h3 class=\"text-lg font-medium text-[color:var(--text-main)] mb-2\">Auf Grundlage Ihrer Einwilligung:</h3><ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li>Versand von Newslettern und Marketingmitteilungen</li><li>Personalisierung Ihres Erlebnisses auf unserer Website</li><li>Verwendung nicht für die Navigation erforderlicher Cookies</li></ul></div><div><div class=\"mb-3\"><h3 class=\"text-lg font-medium text-[color:var(--text-main)] mb-2\">Auf Grundlage rechtlicher Pflichten:</h3><ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li>Aufbewahrung von Rechnungen und Buchungsbelegen</li><li>Bearbeitung von Auskunftsersuchen zuständiger Behörden</li></ul></div></div>"
+    }
+   ]
+  },
+  {
+   "title": "5. Empfänger der Daten",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Ihre Daten werden nur an die folgenden Empfänger weitergegeben, soweit dies für die Ausführung Ihrer Bestellung oder die Erfüllung gesetzlicher Pflichten erforderlich ist:</p><ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li>Zustelldienste und Speditionspartner für die Auslieferung.</li><li>Zahlungsdienstleister (Ihre Bank und die kontoführende Bank des Shops – SEPA).</li><li>Dienstleister für Hosting und Versand transactioneller E-Mails.</li><li>Zuständige Verwaltungsbehörden auf deren rechtmäßige Anfrage.</li></ul><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Ihre Daten werden nie verkauft oder für Werbezwecke an Dritte weitergegeben.</p>"
+    }
+   ]
+  },
+  {
+   "title": "6. Datenübertragungen außerhalb der EU",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Soweit Daten über den Europäischen Wirtschaftsraum hinaus übermittelt werden, achten wir darauf, dass angemessene Garantien bestehen (Standardvertragsklauseln der EU-Kommission oder Angemessenheitsbeschluss). Die Dienstanbieter werden regelmäßig geprüft.</p>"
+    }
+   ]
+  },
+  {
+   "title": "7. Dauer der Datenspeicherung",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li>Konto- und Bestelldaten: für die Dauer der handels- und steuerrechtlichen Aufbewahrungspflichten (10 Jahre für Rechnungen).</li><li>Zahlungsdaten: nur so lange für die Abwicklung nötig; keine Bankdaten des Käufers werden über die Website gespeichert.</li><li>Newsletter: bis zur Abmeldung.</li><li>Cookies: maximal 12 Monate.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "8. Ihre Rechte",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Gemäß der geltenden Datenschutzregelung haben Sie die folgenden Rechte:</p><ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li><strong>Auskunftsrecht</strong>: Sie erhalten eine Kopie Ihrer personenbezogenen Daten.</li><li><strong>Recht auf Berichtigung</strong>: Sie können die Korrektur unrichtiger Daten verlangen.</li><li><strong>Recht auf Löschung</strong>: Sie können die Löschung Ihrer Daten verlangen (unter bestimmten Bedingungen).</li><li><strong>Recht auf Einschränkung der Verarbeitung</strong>: Sie können die vorübergehende Aussetzung verlangen.</li><li><strong>Recht auf Datenübertragbarkeit</strong>: Sie können Ihre Daten in einem strukturierten Format abrufen.</li><li><strong>Widerspruchsrecht</strong>: Sie können der Verarbeitung widersprechen (insbesondere Direktwerbung).</li><li><strong>Recht auf Widerruf der Einwilligung</strong>: jederzeit, ohne Angabe von Gründen.</li></ul><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Um diese Rechte auszuüben, schreiben Sie uns an contacts@destocktatos.com oder per Post an die im Impressum genannte Adresse. Sie können auch Beschwerde bei der zuständigen Datenschutzaufsichtsbehörde einlegen (Deutschland: Bundesbeauftragte für den Datenschutz und die Informationsfreiheit).</p>"
+    }
+   ]
+  },
+  {
+   "title": "9. Cookies und ähnliche Technologien",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Unsere Website verwendet:</p><ul class=\"list-disc list-inside space-y-2 text-[color:var(--text-main)] opacity-90\"><li><strong>Unbedingt erforderliche Cookies</strong>: Warenkorb, sichere Anmeldesitzung, Zahlungsvorgang. Ihr Warenkorb wird in jedem Fall auf Ihrem Gerät gespeichert – dies ist für den von Ihnen angeforderten Dienst erforderlich.</li><li><strong>Zustimmungsabhängige Mess-Cookies</strong>: anonyme Statistiken zur Verbesserung des Angebots, nur mit Ihrer ausdrücklichen Zustimmung.</li></ul><p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Sie können Ihre Präferenzen jederzeit über die Cookie-Einstellungen (Fußzeile) ändern.</p>"
+    }
+   ]
+  },
+  {
+   "title": "10. Sicherheit der Daten",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Wir treffen angemessene technische und organisatorische Maßnahmen, um Ihre Daten vor Vernichtung, Verlust, Verfälschung, Offenlegung, unbefugtem Zugriff oder sonstigem Missbrauch zu schützen: verschlüsselte Verbindung (HTTPS), gehashte Passwörter, beschränkte Zugriffsrechte, Protokollierung.</p>"
+    }
+   ]
+  },
+  {
+   "title": "11. Änderung der Datenschutzerklärung",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<p class=\"text-[color:var(--text-main)] opacity-90 mb-3\">Diese Erklärung kann jederzeit aktualisiert werden; die aktuelle Version ist stets auf dieser Seite abrufbar. Bei wesentlichen Änderungen informieren wir Sie auf der Website oder per E-Mail.</p>"
+    }
+   ]
+  }
+ ]
+}

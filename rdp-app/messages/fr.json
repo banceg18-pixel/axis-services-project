@@ -1,0 +1,946 @@
+{
+  "common": {
+    "brand": "RDPFlex",
+    "backHome": "Retour à l'accueil",
+    "durationDays": "{days, plural, one {# jour} other {# jours}}",
+    "vcpu": "{count} vCPU",
+    "gb": "{count} Go",
+    "windowsServer": "Windows Server {version}",
+    "or": "ou"
+  },
+  "site": {
+    "title": "RDPFlex — Serveurs RDP Windows à la demande",
+    "description": "Louez un serveur Windows accessible en Bureau à distance. Choisissez la configuration, la ville et la durée, payez en ligne et recevez vos accès en quelques minutes. Sans abonnement.",
+    "tagline": "Serveurs RDP Windows à la demande",
+    "copyright": "RDPFlex © 2026. Tous droits réservés.",
+    "copyrightShort": "© 2026 RDPFlex. Tous droits réservés.",
+    "nav": {
+      "features": "Fonctionnalités",
+      "process": "Comment ça marche",
+      "locations": "Localisations",
+      "pricing": "Tarifs",
+      "faq": "FAQ",
+      "support": "Support"
+    },
+    "login": "Se connecter",
+    "order": "Obtenir mon RDP",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "legalNav": "Informations légales",
+    "mySpace": "Mon espace"
+  },
+  "hero": {
+    "title": "Votre RDP Windows, prêt en quelques minutes",
+    "subtitle": "Choisissez la configuration, la ville et la durée, payez en ligne : vos accès arrivent par e-mail. Rien à installer.",
+    "primaryCta": "Obtenir mon RDP",
+    "secondaryCta": "Comment ça marche",
+    "reassurances": [
+      "Ville au choix",
+      "Sans abonnement",
+      "Accès administrateur",
+      "Paiement sécurisé"
+    ],
+    "videoLabel": "Vidéo : choix de la ville et de la configuration, paiement, e-mail « Votre RDP est prêt », puis ouverture du Bureau à distance."
+  },
+  "trusted": {
+    "label": "CE QUI EST INCLUS AVEC CHAQUE SERVEUR",
+    "chips": [
+      "Windows Server 2022 ou 2025",
+      "Accès administrateur complet",
+      "Livraison en quelques minutes",
+      "Ville au choix",
+      "Stockage SSD",
+      "Paiement unique, sans abonnement",
+      "Rappels avant l'échéance",
+      "Guide de connexion pas à pas",
+      "Assistance par e-mail"
+    ]
+  },
+  "features": {
+    "title": "Un serveur Windows, sans les complications",
+    "description": "Vous choisissez ce dont vous avez besoin. Nous nous occupons de la machine, de l'installation et du réseau.",
+    "modular": {
+      "title": "Des ressources à la carte",
+      "description": "vCPU, mémoire et stockage : choisissez une offre ou composez votre propre configuration."
+    },
+    "insights": {
+      "title": "Au moins ce que vous avez choisi",
+      "description": "Les ressources affichées sont un minimum garanti : le serveur livré dispose au moins de la configuration choisie.",
+      "metricLabel": "Processeur",
+      "metricValue": "24 %"
+    },
+    "network": {
+      "title": "Une ville au choix",
+      "description": "Choisissez la ville de votre serveur parmi nos emplacements dans le monde, au plus près de vous ou de vos utilisateurs."
+    },
+    "collaboration": {
+      "title": "Accessible partout",
+      "description": "Windows, macOS, Linux, Android ou iOS : connectez-vous depuis l'appareil que vous avez sous la main."
+    },
+    "key": [
+      {
+        "title": "Livraison",
+        "detail": "En quelques minutes"
+      },
+      {
+        "title": "Configuration",
+        "detail": "Ressources au choix"
+      },
+      {
+        "title": "Système",
+        "detail": "Windows Server 2022 ou 2025"
+      },
+      {
+        "title": "Assistance",
+        "detail": "Par e-mail, pour chaque serveur"
+      }
+    ],
+    "keyLabel": "Points clés"
+  },
+  "process": {
+    "label": "Comment ça marche",
+    "title": "Quatre étapes, quelques minutes",
+    "description": "De la commande à la première connexion, tout se fait en ligne, sans intervention de votre part.",
+    "steps": [
+      {
+        "title": "Choisissez une offre prête à l'emploi ou composez votre configuration.",
+        "description": "Processeurs, mémoire, stockage et version de Windows : seules les combinaisons disponibles sont proposées."
+      },
+      {
+        "title": "Sélectionnez la ville et la durée de location.",
+        "description": "Le prix et la date de fin s'affichent en direct, avant tout paiement."
+      },
+      {
+        "title": "Payez en ligne, par carte ou en USDC.",
+        "description": "Paiement unique et sécurisé. Votre serveur est créé dès la confirmation du paiement."
+      },
+      {
+        "title": "Recevez vos accès et connectez-vous.",
+        "description": "Adresse, identifiant et mot de passe arrivent par e-mail en quelques minutes, avec un guide de connexion."
+      }
+    ]
+  },
+  "capabilities": {
+    "label": "Avantages",
+    "title": "Ce sur quoi vous pouvez compter",
+    "description": "Nos engagements, sur chaque serveur que nous livrons",
+    "items": [
+      {
+        "title": "Au moins ce qui est affiché",
+        "description": "Chaque ressource du serveur livré est au moins égale à celle que vous avez choisie : processeurs, mémoire et stockage."
+      },
+      {
+        "title": "Un accès administrateur complet",
+        "description": "Vous êtes administrateur de votre serveur : installez et configurez vos logiciels librement, dans le respect des usages autorisés."
+      },
+      {
+        "title": "Un serveur rien qu'à vous",
+        "description": "Vos identifiants, votre système, vos données : aucun autre client n'accède à votre serveur."
+      },
+      {
+        "title": "Pas d'abonnement",
+        "description": "Vous payez une durée, une seule fois. Vous renouvelez seulement si vous le souhaitez."
+      },
+      {
+        "title": "Prévenu avant la fin",
+        "description": "Des rappels par e-mail avant l'échéance, pour renouveler sans interruption."
+      }
+    ]
+  },
+  "locations": {
+    "label": "Localisations",
+    "title": "Choisissez la ville de votre serveur",
+    "description": "Votre serveur tourne dans le centre de données de la ville choisie. Plus il est proche de vous, plus la session est réactive.",
+    "count": "{count, plural, one {# ville disponible} other {# villes disponibles}}",
+    "shortRentals": "Dès 1 jour",
+    "shortRentalsLegend": "« Dès 1 jour » : locations de moins de 30 jours possibles dans cette ville.",
+    "regions": {
+      "europe": "Europe",
+      "northAmerica": "Amérique du Nord",
+      "southAmerica": "Amérique du Sud",
+      "africa": "Afrique",
+      "middleEast": "Moyen-Orient",
+      "asia": "Asie",
+      "oceania": "Océanie",
+      "other": "Autres"
+    },
+    "videoLabel": "Vidéo : les villes disponibles s'allument sur une carte du monde."
+  },
+  "pricing": {
+    "title": "Des offres claires, sans surprise",
+    "description": "Choisissez une offre et une durée. Le prix exact dépend de la ville et s'affiche avant le paiement.",
+    "durationGroup": "Durée de location",
+    "currencyGroup": "Devise",
+    "currencyHint": "En USD, paiement par carte ou en USDC. En EUR, paiement par carte.",
+    "from": "À partir de",
+    "perDuration": "Paiement unique pour {duration}, sans abonnement",
+    "unavailable": "Bientôt disponible",
+    "cta": "Choisir",
+    "configure": "Configurer mon RDP",
+    "configureHint": "Besoin d'une autre configuration ? Choisissez vous-même processeurs, mémoire et stockage.",
+    "specVcpu": "{count} vCPU",
+    "specRam": "{count} Go de RAM",
+    "specDisk": "{count} Go de stockage",
+    "specOs": "Windows Server 2022 ou 2025",
+    "specLocation": "Ville au choix",
+    "videoLabel": "Vidéo : les curseurs processeurs, mémoire et stockage bougent et le prix se met à jour."
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Les questions qu'on nous pose",
+    "description": "L'essentiel à savoir avant de commander votre serveur",
+    "items": [
+      {
+        "question": "Qu'est-ce qu'un serveur RDP ?",
+        "answer": "C'est un ordinateur sous Windows, installé dans un centre de données, auquel vous vous connectez à distance depuis votre propre appareil.\nVous voyez son bureau, vous utilisez ses ressources et vous y installez vos logiciels, exactement comme sur une machine posée devant vous, sauf qu'elle reste allumée en permanence."
+      },
+      {
+        "question": "En combien de temps mon serveur est-il disponible ?",
+        "answer": "En quelques minutes après la confirmation du paiement. Vous suivez l'avancement en direct sur la page de votre commande.\nVos accès (adresse, identifiant et mot de passe) arrivent ensuite par e-mail et restent disponibles dans votre espace client."
+      },
+      {
+        "question": "Quelles durées puis-je choisir ?",
+        "answer": "Vous louez votre serveur pour {durations}. Les durées de moins de 30 jours ne sont proposées que dans certaines villes.\nLe paiement est unique : pas d'abonnement, pas de prélèvement automatique."
+      },
+      {
+        "question": "Comment renouveler mon serveur ?",
+        "answer": "Depuis votre espace client, cliquez sur « Renouveler », choisissez une durée et payez : la date de fin du même serveur est prolongée, sans réinstallation.\nNous vous prévenons par e-mail {reminders} avant l'échéance."
+      },
+      {
+        "question": "Que se passe-t-il à la fin de la location ?",
+        "answer": "Sans renouvellement, le serveur est suspendu à l'échéance : l'accès est coupé, mais vos données sont conservées {grace}.\nPassé ce délai, le serveur et ses données sont définitivement supprimés."
+      },
+      {
+        "question": "Où se trouvent les serveurs ?",
+        "answer": "Vous choisissez la ville de votre serveur parmi les emplacements disponibles, indiqués dans la section Localisations.\nLa ville affichée est celle du centre de données où tourne réellement votre serveur."
+      },
+      {
+        "question": "Quels moyens de paiement acceptez-vous ?",
+        "answer": "La carte bancaire, en euros ou en dollars. Le paiement en stablecoin USDC est proposé en dollars : choisissez la devise USD pour le voir apparaître.\nLe paiement est traité par notre prestataire de paiement sécurisé ; nous ne voyons jamais vos données de carte."
+      },
+      {
+        "question": "Depuis quels appareils puis-je me connecter ?",
+        "answer": "Depuis Windows avec « Connexion Bureau à distance », depuis macOS, iPhone, iPad et Android avec l'application gratuite Windows App de Microsoft, et depuis Linux avec Remmina.\nUn guide pas à pas accompagne vos accès."
+      },
+      {
+        "question": "Puis-je installer mes propres logiciels ?",
+        "answer": "Oui. Vous disposez d'un accès administrateur sur votre serveur : vous installez, configurez et supprimez ce que vous voulez, dans la limite des usages autorisés."
+      },
+      {
+        "question": "Puis-je être remboursé ?",
+        "answer": "Si nous ne parvenons pas à livrer votre serveur, vous êtes remboursé automatiquement et intégralement.\nUne fois le serveur livré, la location n'est pas remboursable, sauf dans les cas prévus par notre politique de remboursement."
+      },
+      {
+        "question": "Quels usages sont interdits ?",
+        "answer": "Tout usage illégal, ainsi que l'envoi de courriers indésirables, l'hameçonnage, les scans et attaques de réseaux, le minage de cryptomonnaie et la diffusion de logiciels malveillants.\nCes usages entraînent la suspension immédiate du serveur, sans remboursement. La plateforme est faite pour les usages légitimes."
+      }
+    ],
+    "graceDays": "{days, plural, =0 {quelques heures} one {pendant # jour} other {pendant # jours}}",
+    "reminderDays": "{list} {count, plural, one {jour} other {jours}}"
+  },
+  "cta": {
+    "title": "Votre serveur vous attend.",
+    "description": "Choisissez votre configuration, nous nous occupons du reste.",
+    "button": "Obtenir mon RDP"
+  },
+  "legal": {
+    "draftBanner": "Modèle à faire valider par un juriste : ce texte n'est pas encore définitif.",
+    "updated": "Version de travail du {date}",
+    "pages": {
+      "cgv": "Conditions générales de vente",
+      "aup": "Politique d'utilisation acceptable",
+      "privacy": "Politique de confidentialité",
+      "refund": "Politique de remboursement"
+    },
+    "credits": "Drapeaux : Twemoji (Twitter, Inc. et contributeurs), licence CC BY 4.0. Cartes des vidéos : Natural Earth (domaine public)."
+  },
+  "funnel": {
+    "metaTitle": "Commander un RDP — RDPFlex",
+    "title": "Commandez votre serveur RDP",
+    "steps": {
+      "configuration": "Configuration",
+      "ville": "Ville",
+      "duree": "Durée",
+      "compte": "Compte",
+      "recap": "Récapitulatif",
+      "paiement": "Paiement",
+      "livraison": "Livraison"
+    },
+    "stepper": "Étapes de la commande",
+    "back": "Retour",
+    "continue": "Continuer",
+    "maintenanceTitle": "Les commandes sont momentanément suspendues",
+    "maintenanceBody": "Une maintenance est en cours. Réessayez un peu plus tard ; vos serveurs actifs ne sont pas concernés.",
+    "configuration": {
+      "title": "Choisissez votre configuration",
+      "subtitle": "Une offre prête à l'emploi, ou une configuration sur mesure.",
+      "offerFrom": "À partir de {price} pour 30 jours",
+      "selected": "Sélectionnée",
+      "customTitle": "Configuration libre",
+      "customDescription": "Choisissez vous-même processeurs, mémoire, stockage et version de Windows.",
+      "vcpu": "Processeurs",
+      "ram": "Mémoire",
+      "disk": "Stockage",
+      "windows": "Version de Windows Server",
+      "customHint": "Seules les combinaisons disponibles sont proposées. Le serveur livré dispose au moins de ces ressources.",
+      "noOffer": "Aucune configuration n'est disponible pour le moment."
+    },
+    "city": {
+      "title": "Choisissez la ville",
+      "subtitle": "La ville du centre de données où tournera votre serveur.",
+      "price": "{price} pour {duration}",
+      "none": "Aucune ville ne peut livrer cette configuration pour le moment. Essayez une configuration plus petite."
+    },
+    "duration": {
+      "title": "Choisissez la durée",
+      "subtitle": "Paiement unique, sans abonnement. Vous pourrez renouveler avant la fin.",
+      "endsOn": "Jusqu'au {date}",
+      "shortUnavailable": "Les locations de moins de 30 jours ne sont pas disponibles dans cette ville."
+    },
+    "account": {
+      "title": "Votre compte",
+      "subtitleSignedOut": "Créez votre compte ou connectez-vous pour continuer. Votre sélection est conservée.",
+      "subtitleSignedIn": "Dernières informations avant le récapitulatif.",
+      "tabRegister": "Créer un compte",
+      "tabLogin": "J'ai déjà un compte",
+      "signedInAs": "Connecté en tant que {email}",
+      "billingCountry": "Pays de facturation",
+      "chooseCountry": "Choisissez un pays",
+      "serverName": "Nom de votre RDP (facultatif)",
+      "serverNameHint": "15 caractères maximum : lettres, chiffres et tirets. Il devient aussi le nom de la machine Windows.",
+      "acceptTerms": "J'accepte les <link>conditions générales de vente</link>.",
+      "acceptAup": "J'accepte la <link>politique d'utilisation acceptable</link> : spam, hameçonnage, attaques de réseaux et minage sont interdits.",
+      "submit": "Voir le récapitulatif",
+      "pending": "Calcul du prix…"
+    },
+    "summary": {
+      "title": "Votre commande",
+      "offer": "Offre {name}",
+      "custom": "Configuration libre",
+      "resources": "{vcpu} vCPU · {ram} Go · {disk} Go",
+      "city": "Ville",
+      "duration": "Durée",
+      "endsOn": "Fin estimée",
+      "total": "Total",
+      "from": "À partir de",
+      "empty": "Choisissez une configuration pour voir le prix.",
+      "delivery": "Livraison en quelques minutes après le paiement.",
+      "details": "Détails",
+      "hide": "Masquer"
+    },
+    "currency": {
+      "label": "Devise",
+      "hint": "USD : carte ou USDC. EUR : carte."
+    },
+    "errors": {
+      "sessionExpired": "Votre session a expiré. Connectez-vous de nouveau.",
+      "fields": "Vérifiez les champs signalés.",
+      "billingCountry": "Choisissez votre pays de facturation.",
+      "serverName": "15 caractères maximum : lettres, chiffres et tirets, sans tiret au début ni à la fin, et pas uniquement des chiffres.",
+      "acceptTerms": "Vous devez accepter les conditions générales de vente.",
+      "acceptAup": "Vous devez accepter la politique d'utilisation acceptable.",
+      "maintenance": "Les commandes sont momentanément suspendues pour maintenance. Réessayez un peu plus tard.",
+      "unavailable": "Cette configuration n'est plus disponible dans cette ville pour cette durée. Revenez à l'étape précédente pour en choisir une autre.",
+      "newAccountLimit": "Votre compte est récent : le nombre de serveurs actifs est limité pour le moment. Contactez le support si vous avez besoin de plus.",
+      "tooMany": "Trop de tentatives en peu de temps. Patientez quelques minutes avant de réessayer."
+    }
+  },
+  "order": {
+    "metaTitle": "Récapitulatif de commande — RDPFlex",
+    "title": "Récapitulatif",
+    "reference": "Commande {reference}",
+    "configuration": "Configuration",
+    "offer": "Offre {name}",
+    "custom": "Configuration libre",
+    "resources": "{vcpu} vCPU · {ram} Go de mémoire · {disk} Go de stockage",
+    "minimumNote": "Minimum garanti : le serveur livré dispose au moins de ces ressources.",
+    "windows": "Windows Server {version}",
+    "city": "Ville",
+    "duration": "Durée",
+    "endsOn": "Fin estimée",
+    "endsOnValue": "{date}, à compter de la livraison",
+    "serverName": "Nom du RDP",
+    "serverNameDefault": "Attribué automatiquement",
+    "total": "Total à payer",
+    "totalPaid": "Total payé",
+    "delivery": "Livraison indicative : quelques minutes après le paiement.",
+    "validUntil": "Prix garanti jusqu'à {time}",
+    "remaining": "encore {minutes} min",
+    "expired": "Ce prix n'est plus garanti. Actualisez-le pour continuer.",
+    "refresh": "Actualiser le prix",
+    "switchCurrency": "Payer en {currency}",
+    "currencyNote": "Le paiement en USDC n'est possible qu'en dollars (USD).",
+    "verifyTitle": "Confirmez votre adresse e-mail pour payer",
+    "verifyBody": "Un lien de confirmation a été envoyé à {email}. Il vous ramènera ici.",
+    "pay": "Payer {amount}",
+    "modify": "Modifier la commande",
+    "unavailable": "Cette configuration n'est plus disponible. Modifiez votre commande pour en choisir une autre.",
+    "notQuoted": "Cette commande n'attend plus de paiement.",
+    "mySpace": "Mon espace",
+    "payLocked": "Le paiement s'active dès que votre adresse e-mail est confirmée.",
+    "errors": {
+      "email": "Confirmez d'abord votre adresse e-mail : le lien vous a été envoyé par e-mail.",
+      "devis": "Le prix n'est plus garanti : actualisez-le avant de payer.",
+      "maintenance": "Les paiements sont momentanément suspendus pour maintenance. Réessayez un peu plus tard.",
+      "limite": "Votre compte est récent : le nombre de serveurs actifs est limité pour le moment. Contactez le support.",
+      "paiement": "Le paiement n'a pas pu démarrer. Réessayez dans un instant.",
+      "compte": "Ce compte est suspendu. Contactez le support.",
+      "trop": "Trop de tentatives de paiement en peu de temps. Patientez quelques minutes avant de réessayer."
+    },
+    "awaitingTitle": "Paiement en cours",
+    "awaitingBody": "La page de paiement sécurisée est ouverte. Si vous l'avez fermée, reprenez le paiement.",
+    "resume": "Reprendre le paiement",
+    "confirming": "Nous attendons la confirmation de votre paiement. Cette page se met à jour toute seule.",
+    "cryptoPending": "Votre paiement en USDC est en cours de confirmation. Cette page se met à jour toute seule.",
+    "cancelled": "Paiement annulé. Vous pouvez réessayer quand vous le souhaitez.",
+    "paidTitle": "Paiement confirmé",
+    "paidBody": "Votre serveur est en cours de préparation. Vous recevrez vos accès par e-mail dans quelques minutes.",
+    "paidOn": "Payé le {date} par {method}",
+    "methods": {
+      "card": "carte bancaire",
+      "crypto": "USDC",
+      "other": "un autre moyen de paiement"
+    },
+    "refundedTitle": "Commande remboursée",
+    "refundedBody": "Le remboursement a été effectué sur votre moyen de paiement. Il apparaît sous 5 à 10 jours ouvrés selon votre banque.",
+    "payment": "Paiement",
+    "expiresOn": "Fin de location",
+    "tracker": {
+      "label": "Livraison de votre RDP",
+      "title": "Livraison en cours",
+      "body": "Votre serveur est en préparation. Cette page se met à jour toute seule ; vos accès vous seront aussi envoyés par e-mail.",
+      "paid": "Paiement confirmé",
+      "creating": "Création du serveur",
+      "creatingHint": "Réservation des ressources et installation de Windows Server.",
+      "configuring": "Configuration de Windows",
+      "configuringHint": "Mot de passe administrateur, Bureau à distance, pare-feu.",
+      "verifying": "Test de la connexion Bureau à distance",
+      "verifyingHint": "Nous vérifions que votre RDP répond avant de vous l'envoyer.",
+      "ready": "RDP prêt",
+      "retrySameCity": "Un premier essai n'a pas abouti : nous préparons votre serveur sur une autre infrastructure, toujours à {city}.",
+      "retryOtherCity": "Aucune infrastructure n'était disponible à {city} : nous préparons votre serveur à {other}, dans le même pays."
+    },
+    "ready": {
+      "title": "Votre RDP est prêt",
+      "body": "Vos accès vous ont été envoyés par e-mail, avec le fichier de connexion .rdp. Vous les retrouvez aussi dans votre espace.",
+      "address": "Adresse IP",
+      "username": "Identifiant",
+      "open": "Ouvrir dans mon espace",
+      "guide": "Guide de connexion"
+    },
+    "failedTitle": "Livraison impossible",
+    "failedBody": "Nous n'avons pas pu créer votre serveur dans cette ville ni dans le même pays. Le remboursement intégral est lancé ; un e-mail vous a été envoyé.",
+    "suspendedTitle": "RDP suspendu",
+    "suspendedBody": "L'accès à votre serveur est coupé, vos données sont conservées. Renouvelez-le depuis votre espace pour le réactiver.",
+    "deletedTitle": "RDP supprimé",
+    "deletedBody": "Ce serveur et ses données ont été supprimés."
+  },
+  "auth": {
+    "login": {
+      "metaTitle": "Connexion — RDPFlex",
+      "title": "Connexion",
+      "subtitle": "Accédez à votre espace et à vos serveurs RDP.",
+      "email": "Adresse e-mail",
+      "emailPlaceholder": "vous@exemple.com",
+      "password": "Mot de passe",
+      "submit": "Se connecter",
+      "pending": "Connexion…",
+      "forgot": "Mot de passe oublié ?",
+      "noAccount": "Pas encore de compte ?",
+      "createAccount": "Créer un compte"
+    },
+    "register": {
+      "metaTitle": "Créer un compte — RDPFlex",
+      "title": "Créer un compte",
+      "subtitle": "Quelques secondes pour commencer à louer votre RDP.",
+      "name": "Nom",
+      "namePlaceholder": "Jean Dupont",
+      "email": "Adresse e-mail",
+      "password": "Mot de passe",
+      "passwordHint": "8 caractères minimum",
+      "submit": "Créer mon compte",
+      "pending": "Création…",
+      "haveAccount": "Déjà inscrit ?",
+      "signIn": "Se connecter"
+    },
+    "forgot": {
+      "metaTitle": "Mot de passe oublié — RDPFlex",
+      "title": "Mot de passe oublié",
+      "subtitle": "Indiquez votre adresse e-mail. Si un compte existe, vous recevrez un lien pour choisir un nouveau mot de passe.",
+      "email": "Adresse e-mail",
+      "submit": "Envoyer le lien",
+      "pending": "Envoi…",
+      "sent": "Si un compte existe pour cette adresse, un e-mail vient de vous être envoyé. Le lien est valable une heure.",
+      "back": "Retour à la connexion"
+    },
+    "reset": {
+      "metaTitle": "Nouveau mot de passe — RDPFlex",
+      "title": "Nouveau mot de passe",
+      "subtitle": "Choisissez un mot de passe d'au moins 8 caractères.",
+      "password": "Nouveau mot de passe",
+      "confirm": "Confirmez le mot de passe",
+      "submit": "Enregistrer",
+      "pending": "Enregistrement…",
+      "mismatch": "Les deux mots de passe ne correspondent pas.",
+      "success": "Votre mot de passe a été modifié. Vous pouvez vous connecter.",
+      "invalidLink": "Ce lien n'est plus valable. Demandez-en un nouveau.",
+      "requestNew": "Demander un nouveau lien",
+      "toLogin": "Se connecter"
+    },
+    "twoFactor": {
+      "metaTitle": "Vérification en deux étapes — RDPFlex",
+      "title": "Vérification en deux étapes",
+      "subtitle": "Saisissez le code à 6 chiffres affiché par votre application d'authentification.",
+      "code": "Code",
+      "backupCode": "Code de secours",
+      "backupSubtitle": "Saisissez l'un des codes de secours fournis lors de l'activation.",
+      "trustDevice": "Faire confiance à cet appareil pendant 30 jours",
+      "submit": "Vérifier",
+      "pending": "Vérification…",
+      "useBackup": "Utiliser un code de secours",
+      "useApp": "Utiliser l'application d'authentification"
+    },
+    "errors": {
+      "INVALID_EMAIL_OR_PASSWORD": "E-mail ou mot de passe incorrect.",
+      "USER_ALREADY_EXISTS": "Un compte existe déjà avec cette adresse. Connectez-vous.",
+      "USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL": "Un compte existe déjà avec cette adresse. Connectez-vous.",
+      "INVALID_EMAIL": "Adresse e-mail invalide.",
+      "PASSWORD_TOO_SHORT": "Le mot de passe doit contenir au moins 8 caractères.",
+      "PASSWORD_TOO_LONG": "Le mot de passe est trop long (72 caractères maximum).",
+      "INVALID_TOKEN": "Ce lien n'est plus valable. Demandez-en un nouveau.",
+      "TOKEN_EXPIRED": "Ce lien a expiré. Demandez-en un nouveau.",
+      "INVALID_CODE": "Code incorrect.",
+      "INVALID_BACKUP_CODE": "Code de secours incorrect.",
+      "INVALID_TWO_FACTOR_COOKIE": "La vérification a expiré. Reconnectez-vous.",
+      "ACCOUNT_TEMPORARILY_LOCKED": "Trop d'essais incorrects. Votre compte est bloqué pendant 15 minutes.",
+      "ACCOUNT_BLOCKED": "Ce compte est suspendu. Contactez le support.",
+      "TOO_MANY_REQUESTS": "Trop de tentatives. Réessayez dans quelques minutes.",
+      "INVALID_PASSWORD": "Mot de passe incorrect.",
+      "default": "Une erreur est survenue. Réessayez."
+    }
+  },
+  "account": {
+    "metaTitle": "Mon espace — RDPFlex",
+    "greeting": "Bonjour {name}",
+    "intro": "Votre espace est prêt. Vos serveurs RDP, leurs statuts et leurs dates d'expiration apparaîtront ici.",
+    "email": "E-mail",
+    "logout": "Se déconnecter",
+    "logoutPending": "Déconnexion…",
+    "admin": "Back-office",
+    "verifyTitle": "Confirmez votre adresse e-mail",
+    "verifyBody": "Nous vous avons envoyé un lien de confirmation à {email}.",
+    "verifyResend": "Renvoyer le lien",
+    "verifySent": "Lien envoyé. Pensez à vérifier vos courriers indésirables.",
+    "verified": "Adresse e-mail confirmée. Merci !"
+  },
+  "emails": {
+    "footer": "Cet e-mail vous a été envoyé par RDPFlex à la suite d'une action sur votre compte.",
+    "ignore": "Si vous n'êtes pas à l'origine de cette demande, ignorez simplement cet e-mail.",
+    "linkFallback": "Si le bouton ne fonctionne pas, copiez ce lien dans votre navigateur :",
+    "verify": {
+      "subject": "Confirmez votre adresse e-mail",
+      "preview": "Un clic pour confirmer votre compte RDPFlex.",
+      "title": "Confirmez votre adresse e-mail",
+      "greeting": "Bonjour {name},",
+      "body": "Merci d'avoir créé votre compte RDPFlex. Confirmez votre adresse e-mail pour sécuriser votre compte et pouvoir payer vos commandes. Le lien est valable 24 heures.",
+      "cta": "Confirmer mon adresse"
+    },
+    "reset": {
+      "subject": "Réinitialisation de votre mot de passe",
+      "preview": "Choisissez un nouveau mot de passe pour votre compte RDPFlex.",
+      "title": "Choisissez un nouveau mot de passe",
+      "greeting": "Bonjour {name},",
+      "body": "Vous avez demandé à réinitialiser le mot de passe de votre compte RDPFlex. Le lien est valable une heure.",
+      "cta": "Choisir un nouveau mot de passe"
+    },
+    "orderReceived": {
+      "subject": "Commande {reference} reçue : livraison en cours",
+      "preview": "Paiement confirmé, votre serveur est en préparation.",
+      "title": "Commande reçue, livraison en cours",
+      "greeting": "Bonjour {name},",
+      "body": "Nous avons bien reçu votre paiement de {amount} pour la commande {reference}. Votre serveur est en cours de préparation : vous recevrez vos accès par e-mail dans quelques minutes.",
+      "configuration": "Configuration",
+      "city": "Ville",
+      "duration": "Durée",
+      "total": "Total payé",
+      "cta": "Suivre ma commande"
+    },
+    "greeting": "Bonjour {name},",
+    "serverFooter": "Cet e-mail concerne un RDP de votre compte RDPFlex. Une question ? Écrivez à support@rdpflex.com.",
+    "ready": {
+      "subject": "Votre RDP {name} est prêt",
+      "preview": "Vos accès Bureau à distance sont dans cet e-mail.",
+      "title": "Votre RDP est prêt",
+      "body": "Votre serveur Windows est livré et accessible dès maintenant. Voici vos accès :",
+      "bodyNoPassword": "Votre serveur Windows est livré et accessible dès maintenant. Pour votre sécurité, le mot de passe est disponible dans votre espace client.",
+      "city": "Ville",
+      "address": "Adresse IP",
+      "port": "Port",
+      "username": "Identifiant",
+      "password": "Mot de passe",
+      "passwordInSpace": "Dans votre espace client",
+      "windows": "Windows",
+      "expires": "Fin de location",
+      "attachment": "Le fichier {file} joint à cet e-mail ouvre la connexion avec l'adresse et l'identifiant déjà remplis : seul le mot de passe vous sera demandé.",
+      "stepsTitle": "Se connecter",
+      "stepWindows": "Sur Windows : double-cliquez le fichier .rdp joint, ou ouvrez « Connexion Bureau à distance » (mstsc) et saisissez l'adresse IP.",
+      "stepOther": "Sur macOS, iPhone, iPad ou Android : installez l'application gratuite Windows App de Microsoft, puis ajoutez un PC avec l'adresse IP.",
+      "stepLinux": "Sur Linux : utilisez Remmina avec le protocole RDP.",
+      "stepLogin": "Saisissez l'identifiant et le mot de passe, puis acceptez le certificat du serveur.",
+      "security": "Changez le mot de passe dès votre première connexion (Ctrl + Alt + Fin, puis « Modifier un mot de passe ») et lancez Windows Update.",
+      "rules": "Spam, hameçonnage, scans et attaques réseau, minage de cryptomonnaie et contenus illégaux sont interdits. Le port 25 sortant est bloqué.",
+      "cta": "Ouvrir mon espace",
+      "guide": "Guide de connexion complet"
+    },
+    "deliveryFailed": {
+      "subject": "Commande {reference} : livraison impossible, remboursement lancé",
+      "preview": "Votre paiement vous est intégralement remboursé.",
+      "title": "Nous n'avons pas pu livrer votre RDP",
+      "body": "Malgré plusieurs tentatives, nous n'avons pas pu créer votre serveur à {city}, ni dans une autre ville du même pays. Nous ne déplaçons jamais un serveur dans un autre pays sans votre accord.",
+      "refund": "Le remboursement intégral de {amount} est lancé sur votre moyen de paiement. Selon votre banque, il apparaît sous 5 à 10 jours ouvrés.",
+      "support": "Notre équipe est prévenue. Répondez à cet e-mail ou écrivez à support@rdpflex.com si vous souhaitez une autre ville.",
+      "cta": "Voir ma commande"
+    },
+    "reminder": {
+      "subject": "Votre RDP {name} expire dans {days, plural, one {# jour} other {# jours}}",
+      "preview": "Renouvelez pour garder votre serveur et vos données.",
+      "title": "Votre RDP expire bientôt",
+      "body": "Votre RDP {name} à {city} arrive à échéance le {date}. Renouvelez-le pour garder votre serveur, vos fichiers et votre adresse IP.",
+      "after": "Sans renouvellement, il sera suspendu à cette date, puis supprimé définitivement le {deleteDate}.",
+      "cta": "Renouveler mon RDP"
+    },
+    "suspended": {
+      "subject": "Votre RDP {name} est suspendu",
+      "preview": "Renouvelez avant la suppression pour retrouver votre serveur.",
+      "title": "Votre RDP est suspendu",
+      "body": "Votre location est arrivée à échéance le {date} : l'accès à votre serveur est coupé, mais vos données sont conservées.",
+      "deadline": "Renouvelez avant le {deleteDate} pour le réactiver tel quel. Après cette date, le serveur et toutes ses données seront supprimés définitivement.",
+      "cta": "Renouveler maintenant"
+    },
+    "suspendedByUs": {
+      "subject": "Votre RDP {name} est suspendu",
+      "preview": "Notre équipe a suspendu votre serveur.",
+      "title": "Votre RDP est suspendu",
+      "body": "Notre équipe a suspendu votre RDP {name}. Vos données sont conservées.",
+      "reason": "Motif : {reason}",
+      "support": "Pour toute question, répondez à cet e-mail ou écrivez à support@rdpflex.com.",
+      "cta": "Ouvrir mon espace"
+    },
+    "reactivated": {
+      "subject": "Votre RDP {name} est réactivé",
+      "preview": "Votre serveur est de nouveau accessible.",
+      "title": "Votre RDP est réactivé",
+      "body": "Votre RDP {name} est de nouveau accessible, avec toutes vos données. Fin de location : {date}.",
+      "cta": "Ouvrir mon espace"
+    },
+    "deleted": {
+      "subject": "Votre RDP {name} a été supprimé",
+      "preview": "Le délai de grâce est terminé.",
+      "title": "Votre RDP a été supprimé",
+      "body": "Le délai de grâce s'est terminé le {date} sans renouvellement : le serveur {name} et ses données ont été supprimés définitivement.",
+      "bodyByUs": "Votre serveur {name} et ses données ont été supprimés le {date}.",
+      "again": "Vous pouvez commander un nouveau RDP à tout moment.",
+      "cta": "Commander un RDP"
+    },
+    "renewed": {
+      "subject": "Renouvellement confirmé : {name} jusqu'au {date}",
+      "preview": "Votre RDP est prolongé.",
+      "title": "Renouvellement confirmé",
+      "body": "Merci ! Votre paiement de {amount} est confirmé : votre RDP {name} est prolongé de {days, plural, one {# jour} other {# jours}}.",
+      "newDate": "Nouvelle fin de location",
+      "reactivated": "Votre serveur était suspendu : il est réactivé, avec toutes vos données.",
+      "cta": "Ouvrir mon espace"
+    }
+  },
+  "payment": {
+    "productName": "Serveur RDP Windows — {resources} — {duration}",
+    "productDescription": "{offer} · {city} · Windows Server {version} · commande {reference}",
+    "renewalName": "Renouvellement du RDP {name} — {duration}",
+    "renewalDescription": "{offer} · {city} · commande {reference}"
+  },
+  "space": {
+    "nav": {
+      "label": "Espace client",
+      "servers": "Mes RDP",
+      "orders": "Commandes et reçus",
+      "account": "Compte",
+      "support": "Support"
+    },
+    "newOrder": "Commander un RDP",
+    "logout": "Se déconnecter",
+    "admin": "Back-office",
+    "status": {
+      "active": "Actif",
+      "suspended": "Suspendu",
+      "delivering": "En livraison",
+      "deleted": "Supprimé",
+      "failed": "Livraison impossible",
+      "refunded": "Remboursé",
+      "awaiting": "À payer"
+    },
+    "countdown": {
+      "left": "Expire dans {time}",
+      "expired": "Expiré",
+      "days": "{days} j {hours} h",
+      "hours": "{hours} h {minutes} min",
+      "minutes": "{minutes} min"
+    },
+    "dashboard": {
+      "metaTitle": "Mes RDP — RDPFlex",
+      "title": "Mes RDP",
+      "greeting": "Bonjour {name}",
+      "emptyTitle": "Aucun RDP pour le moment",
+      "emptyBody": "Choisissez une configuration, une ville et une durée : votre serveur Windows est prêt en quelques minutes.",
+      "open": "Ouvrir",
+      "renew": "Renouveler",
+      "track": "Suivre la livraison",
+      "pendingTitle": "Commandes à finaliser",
+      "pendingBody": "Ces commandes attendent leur paiement.",
+      "resume": "Reprendre",
+      "endedTitle": "RDP terminés",
+      "expires": "Fin de location : {date}",
+      "ended": "Terminé le {date}",
+      "videoLabel": "Vidéo : la fiche d'un RDP avec son compte à rebours, le rappel par e-mail et le renouvellement."
+    },
+    "server": {
+      "metaTitle": "RDP {name} — RDPFlex",
+      "back": "Mes RDP",
+      "reference": "Commande {reference}",
+      "access": "Accès Bureau à distance",
+      "address": "Adresse IP",
+      "port": "Port",
+      "username": "Identifiant",
+      "password": "Mot de passe",
+      "copy": "Copier",
+      "copied": "Copié",
+      "copyAll": "Copier l'adresse et l'identifiant",
+      "download": "Télécharger le fichier .rdp",
+      "guide": "Guide de connexion",
+      "reveal": "Afficher le mot de passe",
+      "revealHelp": "Pour votre sécurité, confirmez le mot de passe de votre compte RDPFlex.",
+      "accountPassword": "Mot de passe de votre compte",
+      "revealSubmit": "Afficher",
+      "revealPending": "Vérification…",
+      "revealWrong": "Mot de passe incorrect.",
+      "revealLimited": "Trop d'essais. Réessayez dans 15 minutes.",
+      "revealHide": "Masquer",
+      "passwordTip": "Changez ce mot de passe à votre première connexion. Nous ne pourrons pas afficher le nouveau.",
+      "details": "Serveur",
+      "configuration": "Configuration",
+      "windows": "Windows",
+      "city": "Ville",
+      "readyAt": "Livré le",
+      "expiresAt": "Fin de location",
+      "actions": "Actions",
+      "renew": "Renouveler",
+      "reboot": "Redémarrer le serveur",
+      "rebootConfirm": "Le serveur va redémarrer : les sessions ouvertes seront fermées. Continuer ?",
+      "rebootPending": "Redémarrage…",
+      "rebootDone": "Redémarrage demandé. Le serveur est de nouveau accessible d'ici une à deux minutes.",
+      "rebootFailed": "Le redémarrage n'a pas pu être lancé. Réessayez ou contactez le support.",
+      "rebootLimited": "Un redémarrage a déjà été demandé il y a moins de 5 minutes.",
+      "support": "Contacter le support",
+      "suspendedTitle": "RDP suspendu",
+      "suspendedBody": "L'accès est coupé depuis le {date}, vos données sont conservées jusqu'au {deleteDate}. Renouvelez pour le réactiver tel quel.",
+      "suspendedByUsBody": "Notre équipe a suspendu ce RDP. Contactez le support pour en savoir plus.",
+      "expiringTitle": "Bientôt à échéance",
+      "expiringBody": "Ce RDP expire le {date}. Renouvelez-le pour garder vos données et votre adresse IP.",
+      "renewedTitle": "Renouvellement en cours de confirmation",
+      "renewedBody": "Merci ! La nouvelle date apparaît ici dès que le paiement est confirmé.",
+      "deliveringTitle": "Livraison en cours",
+      "deliveringBody": "Votre serveur est en préparation : suivez sa livraison sur la page de la commande.",
+      "deletedTitle": "RDP supprimé",
+      "deletedBody": "Ce serveur et ses données ont été supprimés.",
+      "renewals": "Renouvellements"
+    },
+    "renew": {
+      "metaTitle": "Renouveler {name} — RDPFlex",
+      "title": "Renouveler {name}",
+      "intro": "Le même serveur, la même adresse IP et vos données sont conservés. La nouvelle durée s'ajoute à la date de fin actuelle{suspended, select, true { (ou à aujourd'hui, le serveur étant suspendu)} other {}}.",
+      "current": "Fin actuelle : {date}",
+      "duration": "Durée",
+      "newEnd": "Nouvelle fin : {date}",
+      "pay": "Payer {amount}",
+      "currency": "Devise",
+      "cancelled": "Paiement annulé : votre RDP n'a pas été prolongé.",
+      "errors": {
+        "statut": "Ce RDP ne peut plus être renouvelé.",
+        "email": "Confirmez d'abord votre adresse e-mail.",
+        "compte": "Ce compte est suspendu. Contactez le support.",
+        "litige": "Un litige de paiement est en cours sur cette commande : contactez le support.",
+        "duree": "Cette durée n'est plus proposée. Choisissez-en une autre.",
+        "paiement": "Le paiement n'a pas pu démarrer. Réessayez dans un instant.",
+        "trop": "Trop de tentatives en peu de temps. Patientez quelques minutes avant de réessayer."
+      }
+    },
+    "orders": {
+      "metaTitle": "Commandes et reçus — RDPFlex",
+      "title": "Commandes et reçus",
+      "intro": "Tous vos paiements, avec un reçu à télécharger pour chacun.",
+      "empty": "Aucun paiement pour le moment.",
+      "date": "Date",
+      "object": "Objet",
+      "amount": "Montant",
+      "status": "Statut",
+      "receipt": "Reçu",
+      "download": "PDF",
+      "order": "Commande {reference}",
+      "renewal": "Renouvellement {reference}",
+      "paymentStatus": {
+        "pending": "En attente",
+        "succeeded": "Payé",
+        "failed": "Échoué",
+        "expired": "Expiré",
+        "refunded": "Remboursé",
+        "partially_refunded": "Remboursé en partie",
+        "disputed": "Contesté"
+      }
+    },
+    "account": {
+      "metaTitle": "Compte — RDPFlex",
+      "title": "Compte",
+      "profile": "Informations",
+      "name": "Nom",
+      "email": "Adresse e-mail",
+      "emailHint": "Pour changer d'adresse e-mail, contactez le support.",
+      "saveName": "Enregistrer",
+      "saved": "Enregistré.",
+      "password": "Mot de passe",
+      "currentPassword": "Mot de passe actuel",
+      "newPassword": "Nouveau mot de passe",
+      "newPasswordHint": "10 caractères minimum.",
+      "changePassword": "Changer le mot de passe",
+      "passwordChanged": "Mot de passe changé. Vos autres sessions ont été déconnectées.",
+      "twoFactor": "Double authentification",
+      "twoFactorOn": "Activée : un code de votre application vous est demandé à chaque connexion.",
+      "twoFactorOff": "Recommandée : ajoutez un code à usage unique à votre mot de passe.",
+      "twoFactorEnable": "Activer la double authentification",
+      "pending": "Enregistrement…",
+      "enabled": "Activée",
+      "disabled": "Désactivée"
+    },
+    "support": {
+      "metaTitle": "Support — RDPFlex",
+      "title": "Support",
+      "intro": "Une question, un problème de connexion ? Écrivez-nous : nous répondons par e-mail, en général dans la journée.",
+      "server": "RDP concerné",
+      "serverNone": "Aucun en particulier",
+      "subject": "Sujet",
+      "message": "Message",
+      "messageHint": "Décrivez ce qui se passe et, si possible, le message d'erreur affiché.",
+      "send": "Envoyer",
+      "sending": "Envoi…",
+      "sent": "Message envoyé. Vous recevrez une réponse à {email}.",
+      "tooMany": "Vous avez déjà envoyé plusieurs messages récemment. Nous vous répondons au plus vite.",
+      "guideHint": "Problème de connexion ? Le guide répond aux questions les plus fréquentes.",
+      "guide": "Voir le guide de connexion",
+      "history": "Vos derniers messages",
+      "open": "En cours",
+      "closed": "Traité"
+    },
+    "errors": {
+      "invalid": "Certains champs sont invalides."
+    }
+  },
+  "guide": {
+    "metaTitle": "Se connecter à son RDP — Guide RDPFlex",
+    "metaDescription": "Comment ouvrir votre serveur Windows RDPFlex en Bureau à distance depuis Windows, macOS, iPhone, iPad, Android ou Linux, puis le sécuriser.",
+    "eyebrow": "Guide de connexion",
+    "title": "Se connecter à votre RDP",
+    "intro": "Il vous faut trois informations, envoyées par e-mail et visibles dans votre espace : l'adresse IP, l'identifiant et le mot de passe. Choisissez ensuite votre appareil.",
+    "toc": "Sur cette page",
+    "needTitle": "Ce qu'il vous faut",
+    "need": [
+      "L'adresse IP du serveur (par exemple 203.0.113.10)",
+      "L'identifiant, en général Administrator",
+      "Le mot de passe, dans l'e-mail « Votre RDP est prêt » ou dans votre espace"
+    ],
+    "windows": {
+      "title": "Windows",
+      "steps": [
+        "Le plus simple : double-cliquez le fichier .rdp joint à l'e-mail ou téléchargé depuis votre espace.",
+        "Sinon, ouvrez « Connexion Bureau à distance » : touche Windows, tapez mstsc, puis Entrée.",
+        "Saisissez l'adresse IP dans « Ordinateur », puis cliquez sur « Connexion ».",
+        "Entrez l'identifiant et le mot de passe, puis acceptez le certificat du serveur (« Oui »)."
+      ],
+      "videoLabel": "Vidéo : Connexion Bureau à distance, saisie de l'adresse IP et des identifiants, puis ouverture du bureau Windows."
+    },
+    "apple": {
+      "title": "macOS, iPhone et iPad",
+      "steps": [
+        "Installez l'application gratuite Windows App de Microsoft depuis l'App Store.",
+        "Touchez « + », puis « Ajouter un PC », et saisissez l'adresse IP.",
+        "Ouvrez le PC ajouté, entrez l'identifiant et le mot de passe, puis acceptez le certificat."
+      ],
+      "videoLabel": "Vidéo : dans Windows App, ajout d'un PC avec l'adresse IP, saisie des identifiants, puis ouverture du bureau."
+    },
+    "android": {
+      "title": "Android",
+      "steps": [
+        "Installez l'application gratuite Windows App de Microsoft depuis Google Play.",
+        "Ajoutez un PC avec l'adresse IP du serveur.",
+        "Connectez-vous avec l'identifiant et le mot de passe."
+      ]
+    },
+    "linux": {
+      "title": "Linux",
+      "steps": [
+        "Installez Remmina (souvent déjà présent ; sinon : sudo apt install remmina remmina-plugin-rdp).",
+        "Créez une connexion avec le protocole RDP et l'adresse IP comme serveur.",
+        "Renseignez l'identifiant et le mot de passe, puis connectez-vous."
+      ]
+    },
+    "after": {
+      "title": "Une fois connecté",
+      "steps": [
+        "Changez le mot de passe : Ctrl + Alt + Fin (ou Ctrl + Alt + Suppr), puis « Modifier un mot de passe ». Notez-le : nous ne pourrons pas l'afficher.",
+        "Lancez Windows Update (Paramètres, puis Windows Update) et installez les mises à jour.",
+        "Installez vos logiciels : le serveur est à vous pendant toute la durée de location."
+      ]
+    },
+    "rules": {
+      "title": "Usages interdits",
+      "body": "Spam, hameçonnage, scans et attaques réseau, minage de cryptomonnaie et contenus illégaux sont interdits ; le port 25 sortant est bloqué. Un abus entraîne la suspension immédiate du serveur.",
+      "link": "Politique d'utilisation acceptable"
+    },
+    "trouble": {
+      "title": "Ça ne se connecte pas ?",
+      "items": [
+        "Attendez deux minutes après la livraison ou un redémarrage : Windows termine son démarrage.",
+        "Vérifiez l'adresse IP et le port (3389 sauf indication contraire).",
+        "Un réseau d'entreprise ou public peut bloquer le Bureau à distance : essayez depuis une autre connexion.",
+        "Toujours bloqué ? Redémarrez le serveur depuis votre espace, ou écrivez-nous."
+      ]
+    },
+    "support": {
+      "title": "Besoin d'aide ?",
+      "body": "Écrivez-nous depuis votre espace (rubrique Support) en précisant le RDP concerné, ou à support@rdpflex.com.",
+      "cta": "Contacter le support"
+    }
+  },
+  "abuse": {
+    "footer": "Signaler un abus",
+    "metaTitle": "Signaler un abus — RDPFlex",
+    "metaDescription": "Signalez une activité abusive provenant d'une adresse IP RDPFlex : spam, hameçonnage, attaque, scan, contenu illégal.",
+    "title": "Signaler un abus",
+    "intro": "Spam, hameçonnage, attaque ou scan réseau, contenu illégal : signalez une activité provenant d'un serveur RDPFlex. Chaque signalement est examiné par notre équipe, qui peut suspendre le serveur immédiatement.",
+    "ip": "Adresse IP concernée",
+    "ipHint": "L'adresse du serveur à l'origine de l'activité.",
+    "email": "Votre adresse e-mail",
+    "emailHint": "Facultative, pour que nous puissions vous répondre.",
+    "description": "Description",
+    "descriptionHint": "Dates et heures (avec fuseau), type d'activité, extraits de journaux ou en-têtes d'e-mail.",
+    "send": "Envoyer le signalement",
+    "sending": "Envoi…",
+    "sent": "Merci : votre signalement a été transmis à notre équipe.",
+    "tooMany": "Trop de signalements envoyés. Réessayez plus tard ou écrivez à abuse@rdpflex.com.",
+    "invalid": "Vérifiez les champs signalés.",
+    "emailAlt": "Vous pouvez aussi écrire à abuse@rdpflex.com."
+  },
+  "behind": {
+    "label": "En coulisses",
+    "title": "Ce qui se passe après votre paiement",
+    "description": "La plateforme choisit l'infrastructure de la ville demandée, crée et vérifie votre serveur, puis vous envoie vos accès. L'équipe surveille et répond au support.",
+    "videoLabel": "Vidéo : la commande arrive, l'infrastructure est choisie, le serveur est créé et vérifié, les accès sont envoyés ; l'équipe surveille et répond."
+  }
+}

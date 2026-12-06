@@ -1,0 +1,15 @@
+# Files never uploaded by `vercel deploy` (secrets, local data, tooling).
+.env
+.env.*
+!.env.example
+.pgdata
+node_modules
+.next
+test-results
+playwright-report
+apps
+e2e
+deploy
+Dockerfile
+.dockerignore
+.github

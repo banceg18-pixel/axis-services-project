@@ -1,0 +1,252 @@
+{
+ "pages": [
+  {
+   "route": "/vendre/",
+   "key": "vendre"
+  },
+  {
+   "route": "/vendre/or/bijoux/",
+   "key": "vendre__or__bijoux"
+  },
+  {
+   "route": "/vendre/or/bijoux/bracelets-en-or/",
+   "key": "vendre__or__bijoux__bracelets-en-or"
+  },
+  {
+   "route": "/vendre/or/bijoux/chaines-en-or/",
+   "key": "vendre__or__bijoux__chaines-en-or"
+  },
+  {
+   "route": "/vendre/or/bijoux/bagues-en-or/",
+   "key": "vendre__or__bijoux__bagues-en-or"
+  },
+  {
+   "route": "/vendre/or/bijoux/bijoux-en-or-locaux/",
+   "key": "vendre__or__bijoux__bijoux-en-or-locaux"
+  },
+  {
+   "route": "/vendre/or/bijoux/boucles-d-oreilles-en-or/",
+   "key": "vendre__or__bijoux__boucles-d-oreilles-en-or"
+  },
+  {
+   "route": "/vendre/or/pieces/",
+   "key": "vendre__or__pieces"
+  },
+  {
+   "route": "/vendre/or/pieces/leopold-belge-en-or/",
+   "key": "vendre__or__pieces__leopold-belge-en-or"
+  },
+  {
+   "route": "/vendre/or/pieces/krugerrand-en-or/",
+   "key": "vendre__or__pieces__krugerrand-en-or"
+  },
+  {
+   "route": "/vendre/or/pieces/maple-leaf-en-or/",
+   "key": "vendre__or__pieces__maple-leaf-en-or"
+  },
+  {
+   "route": "/vendre/or/pieces/vreneli-suisse-en-or/",
+   "key": "vendre__or__pieces__vreneli-suisse-en-or"
+  },
+  {
+   "route": "/vendre/or/pieces/napoleon-francais-en-or/",
+   "key": "vendre__or__pieces__napoleon-francais-en-or"
+  },
+  {
+   "route": "/vendre/or/lingots/",
+   "key": "vendre__or__lingots"
+  },
+  {
+   "route": "/vendre/or/lingots/lingot-d-or-de-1000-grammes/",
+   "key": "vendre__or__lingots__lingot-d-or-de-1000-grammes"
+  },
+  {
+   "route": "/vendre/or/lingots/lingot-d-or-de-500-grammes/",
+   "key": "vendre__or__lingots__lingot-d-or-de-500-grammes"
+  },
+  {
+   "route": "/vendre/or/lingots/lingot-d-or-de-250-grammes/",
+   "key": "vendre__or__lingots__lingot-d-or-de-250-grammes"
+  },
+  {
+   "route": "/vendre/or/lingots/lingot-d-or-de-100-grammes/",
+   "key": "vendre__or__lingots__lingot-d-or-de-100-grammes"
+  },
+  {
+   "route": "/vendre/or/lingots/lingot-d-or-de-50-grammes/",
+   "key": "vendre__or__lingots__lingot-d-or-de-50-grammes"
+  },
+  {
+   "route": "/vendre/or/or-dentaire/",
+   "key": "vendre__or__or-dentaire"
+  },
+  {
+   "route": "/vendre/or/bijoux/bijoux-anciens-en-or/",
+   "key": "vendre__or__bijoux__bijoux-anciens-en-or"
+  },
+  {
+   "route": "/vendre/argent/",
+   "key": "vendre__argent"
+  },
+  {
+   "route": "/vendre/argent/bijoux-anciens-en-argent/",
+   "key": "vendre__argent__bijoux-anciens-en-argent"
+  },
+  {
+   "route": "/vendre/argent/divers-objets-en-argent/",
+   "key": "vendre__argent__divers-objets-en-argent"
+  },
+  {
+   "route": "/vendre/argent/des-lingots-d-argent/",
+   "key": "vendre__argent__des-lingots-d-argent"
+  },
+  {
+   "route": "/vendre/argent/coupes-en-argent/",
+   "key": "vendre__argent__coupes-en-argent"
+  },
+  {
+   "route": "/vendre/argent/les-couverts-en-argent/",
+   "key": "vendre__argent__les-couverts-en-argent"
+  },
+  {
+   "route": "/vendre/diamants/",
+   "key": "vendre__diamants"
+  },
+  {
+   "route": "/vendre/montres/",
+   "key": "vendre__montres"
+  },
+  {
+   "route": "/vendre/platine/",
+   "key": "vendre__platine"
+  },
+  {
+   "route": "/vendre/platine/des-lingots-en-platine/",
+   "key": "vendre__platine__des-lingots-en-platine"
+  },
+  {
+   "route": "/vendre/collection/",
+   "key": "vendre__collection"
+  },
+  {
+   "route": "/vendre/collections-numismatiques/",
+   "key": "vendre__collections-numismatiques"
+  },
+  {
+   "route": "/vendre/billets-de-banque/",
+   "key": "vendre__billets-de-banque"
+  },
+  {
+   "route": "/vendre/or/",
+   "key": "vendre__or"
+  },
+  {
+   "route": "/vendre/or/bijoux/broches-en-or/",
+   "key": "vendre__or__bijoux__broches-en-or"
+  },
+  {
+   "route": "/vendre/or/pieces/souverain-britannique-en-or/",
+   "key": "vendre__or__pieces__souverain-britannique-en-or"
+  },
+  {
+   "route": "/vendre/or/pieces/ducat-neerlandais-en-or/",
+   "key": "vendre__or__pieces__ducat-neerlandais-en-or"
+  },
+  {
+   "route": "/vendre/or/pieces/cinq-florins-neerlandais-en-or/",
+   "key": "vendre__or__pieces__cinq-florins-neerlandais-en-or"
+  },
+  {
+   "route": "/vendre/or/pieces/american-eagle-en-or/",
+   "key": "vendre__or__pieces__american-eagle-en-or"
+  },
+  {
+   "route": "/vendre/or/pieces/autres-pieces-d-or/",
+   "key": "vendre__or__pieces__autres-pieces-d-or"
+  },
+  {
+   "route": "/vendre/or/lingots/lingot-d-or-d-1-gramme/",
+   "key": "vendre__or__lingots__lingot-d-or-d-1-gramme"
+  },
+  {
+   "route": "/vendre/or/lingots/lingot-d-or-de-10-grammes/",
+   "key": "vendre__or__lingots__lingot-d-or-de-10-grammes"
+  },
+  {
+   "route": "/vendre/or/lingots/lingot-d-or-de-2-5-grammes/",
+   "key": "vendre__or__lingots__lingot-d-or-de-2-5-grammes"
+  },
+  {
+   "route": "/vendre/or/lingots/lingot-d-or-de-20-grammes/",
+   "key": "vendre__or__lingots__lingot-d-or-de-20-grammes"
+  },
+  {
+   "route": "/vendre/or/lingots/lingot-d-or-de-31-1-grammes-1-troy-ounce/",
+   "key": "vendre__or__lingots__lingot-d-or-de-31-1-grammes-1-troy-ounce"
+  },
+  {
+   "route": "/vendre/or/lingots/lingot-d-or-de-5-grammes/",
+   "key": "vendre__or__lingots__lingot-d-or-de-5-grammes"
+  },
+  {
+   "route": "/vendre/argent/les-pieces-de-monnaie-en-argent/",
+   "key": "vendre__argent__les-pieces-de-monnaie-en-argent"
+  },
+  {
+   "route": "/vendre/argent/les-plats-en-argent/",
+   "key": "vendre__argent__les-plats-en-argent"
+  },
+  {
+   "route": "/vendre/argent/chandeliers-en-argent/",
+   "key": "vendre__argent__chandeliers-en-argent"
+  },
+  {
+   "route": "/vendre/argent/les-jetons-en-argent/",
+   "key": "vendre__argent__les-jetons-en-argent"
+  },
+  {
+   "route": "/vendre/argent/un-service-en-argent/",
+   "key": "vendre__argent__un-service-en-argent"
+  },
+  {
+   "route": "/vendre/argent/des-bijoux-en-argent/",
+   "key": "vendre__argent__des-bijoux-en-argent"
+  },
+  {
+   "route": "/vendre/vente-de-platine/",
+   "key": "vendre__vente-de-platine"
+  }
+ ],
+ "redirects": [
+  {
+   "source": "/vendre/bijoux-en-or/",
+   "destination": "/vendre/or/bijoux/"
+  },
+  {
+   "source": "/vendre/pieces-d-or/",
+   "destination": "/vendre/or/pieces/"
+  },
+  {
+   "source": "/vendre/lingots-d-or/",
+   "destination": "/vendre/or/lingots/"
+  },
+  {
+   "source": "/vendre/montres/montres-en-or/",
+   "destination": "/vendre/montres/"
+  },
+  {
+   "source": "/vendre/bijoux-en-or/chaines-en-or/",
+   "destination": "/vendre/or/bijoux/chaines-en-or/"
+  },
+  {
+   "source": "/vendre/or-dentaire/",
+   "destination": "/vendre/or/or-dentaire/"
+  }
+ ],
+ "favicons": {
+  "icon32": "/wp-content/themes/goudwisselkantoor/ferrari/gwk-styleguide/img/fr/favicon/favicon-32x32.png",
+  "icon16": "/wp-content/themes/goudwisselkantoor/ferrari/gwk-styleguide/img/fr/favicon/favicon-16x16.png",
+  "apple": "/wp-content/themes/goudwisselkantoor/ferrari/gwk-styleguide/img/fr/favicon/apple-touch-icon.png",
+  "ico": "/wp-content/themes/goudwisselkantoor/ferrari/gwk-styleguide/img/fr/favicon/favicon.ico"
+ }
+}

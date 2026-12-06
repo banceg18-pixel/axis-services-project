@@ -1,0 +1,39 @@
+# Déploiement VPS : voir DEPLOY_VPS.md
+services:
+  app:
+    build:
+      context: .
+      args:
+        VITE_LIVENESS_ENABLED: ${VITE_LIVENESS_ENABLED:-false}
+    env_file: .env
+    environment:
+      # Hors de database/ : un volume monté là masquerait les nouvelles migrations
+      DB_DATABASE: /var/www/data/database.sqlite
+    volumes:
+      - storage:/var/www/backend/storage   # documents des dossiers, PDF, logs
+      - data:/var/www/data                 # base SQLite
+    ports:
+      # Local uniquement : utile si un nginx hôte fait le proxy à la place de Caddy
+      - "127.0.0.1:8080:10000"
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2.8-alpine
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN:?DOMAIN manquant dans .env}
+    volumes:
+      - ./docker/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data     # certificats HTTPS Let's Encrypt
+      - caddy_config:/config
+    depends_on:
+      - app
+    restart: unless-stopped
+
+volumes:
+  storage:
+  data:
+  caddy_data:
+  caddy_config:

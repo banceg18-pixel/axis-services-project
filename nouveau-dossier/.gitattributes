@@ -1,0 +1,6 @@
+# Les scripts et configs exécutés sur le VPS Linux doivent rester en LF,
+# même clonés/édités sous Windows (un CRLF casse le shebang et bash).
+*.sh            text eol=lf
+deploy/**       text eol=lf
+*.yml           text eol=lf
+*.yaml          text eol=lf

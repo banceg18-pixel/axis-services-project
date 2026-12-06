@@ -1,0 +1,344 @@
+.summary {
+  display: grid;
+  gap: 18px;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 76px 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 12px;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid #e4e1dc;
+}
+
+.thumb {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 14px;
+  background: radial-gradient(circle at 50% 40%, #2a2420, #0b0a09);
+}
+.thumb img {
+  width: 64px;
+  height: auto;
+}
+.count {
+  position: absolute;
+  right: -6px;
+  top: -6px;
+  display: grid;
+  place-items: center;
+  min-width: 26px;
+  height: 26px;
+  padding-inline: 6px;
+  border-radius: 999px;
+  background: var(--k-ember, #f26a1b);
+  color: var(--k-night, #0b0a09);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.itemName {
+  font-size: 13px;
+  font-weight: 700;
+  color: #6f6963;
+}
+.itemTitle {
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 1.25;
+}
+.itemPrice {
+  display: grid;
+  justify-items: end;
+  font-size: 17px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+.itemPrice s {
+  font-size: 13px;
+  font-weight: 700;
+  color: #8f8a84;
+}
+
+.fieldset {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.legend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #6f6963;
+}
+
+.option {
+  position: relative;
+  display: grid;
+  grid-template-columns: 22px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1.5px solid #e1ddd7;
+  background: #ffffff;
+  cursor: pointer;
+  transition:
+    border-color 0.25s var(--ease-framer),
+    background-color 0.25s var(--ease-framer);
+}
+.option[data-checked] {
+  border-color: var(--k-ember, #f26a1b);
+  background: #fff8f3;
+}
+.option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.option:has(input:focus-visible) {
+  outline: 2px solid var(--k-ember, #f26a1b);
+  outline-offset: 2px;
+}
+.radio {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #c9c4bd;
+  transition: border 0.25s var(--ease-out);
+}
+.option[data-checked] .radio {
+  border: 7px solid var(--k-ember, #f26a1b);
+}
+.optionText {
+  display: grid;
+  gap: 2px;
+  font-size: 15px;
+  line-height: 1.3;
+}
+.optionText span {
+  font-size: 13px;
+  color: #6f6963;
+}
+.optionPrice {
+  font-size: 15px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.totals {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 16px 0 0;
+  border-top: 1px dashed #d6d1ca;
+}
+.totals div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 15px;
+}
+.totals dt {
+  color: #5e5a55;
+}
+.totals dd {
+  margin: 0;
+  font-weight: 800;
+}
+.discount dt,
+.discount dd {
+  color: var(--k-ember-deep, #b8451a);
+}
+.total {
+  padding-top: 8px;
+  font-size: 19px !important;
+}
+.total dt {
+  color: inherit;
+  font-weight: 900;
+}
+.total dd {
+  font-weight: 900;
+}
+
+.agree {
+  position: relative;
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: 12px;
+  align-items: start;
+  font-size: 14px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+.agree input {
+  position: absolute;
+  opacity: 0;
+  width: 24px;
+  height: 24px;
+}
+.box {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  border: 2px solid #c9c4bd;
+  color: transparent;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s,
+    color 0.2s;
+}
+.agree input:checked + .box {
+  background: var(--k-ember, #f26a1b);
+  border-color: var(--k-ember, #f26a1b);
+  color: var(--k-night, #0b0a09);
+}
+.agree input:focus-visible + .box {
+  outline: 2px solid var(--k-ember, #f26a1b);
+  outline-offset: 2px;
+}
+.agree a {
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pay {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 58px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: var(--k-ember, #f26a1b);
+  color: var(--k-night, #0b0a09);
+  font-size: 16px;
+  font-weight: 900;
+  transition:
+    background-color 0.3s var(--ease-framer),
+    transform 0.45s var(--ease-out),
+    opacity 0.3s;
+}
+.pay:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.payShine,
+a.pay::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(115deg, transparent 32%, rgba(255, 255, 255, 0.55) 50%, transparent 68%);
+  transform: translateX(-130%);
+  transition: transform 0.9s var(--ease-out);
+}
+a.pay::before {
+  content: "";
+}
+@media (hover: hover) {
+  .pay:not(:disabled):hover {
+    background: var(--k-ember-hot, #ff8a2a);
+    transform: translateY(-2px);
+  }
+  .pay:not(:disabled):hover .payShine,
+  a.pay:hover::before {
+    transform: translateX(130%);
+  }
+}
+
+.secure {
+  font-size: 12.5px;
+  line-height: 1.45;
+  text-align: center;
+  color: #6f6963;
+}
+
+.payment {
+  display: grid;
+  gap: 12px;
+}
+.mount {
+  min-height: 420px;
+}
+
+.back {
+  justify-self: start;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 800;
+  color: #5e5a55;
+}
+@media (hover: hover) {
+  .back:hover {
+    color: var(--k-ember-deep, #b8451a);
+  }
+}
+
+.notice {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  text-align: center;
+}
+.noticeIcon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #fff1e8;
+  color: var(--k-ember-deep, #b8451a);
+}
+.noticeTitle {
+  font-size: 20px;
+  font-weight: 900;
+}
+.noticeText {
+  max-width: 400px;
+  font-size: 15px;
+  color: #5e5a55;
+}
+.notice .back {
+  justify-self: center;
+}
+
+@media (max-width: 399.98px) {
+  .item {
+    grid-template-columns: 60px 1fr;
+  }
+  .thumb {
+    width: 60px;
+    height: 60px;
+  }
+  .thumb img {
+    width: 50px;
+  }
+  .itemPrice {
+    grid-column: 1 / -1;
+    justify-items: start;
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+  }
+}

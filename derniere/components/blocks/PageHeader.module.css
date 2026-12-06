@@ -1,0 +1,54 @@
+.header {
+  background: var(--gwk-blauw);
+  color: var(--wit);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.inner {
+  padding-block: 2.5rem 2.75rem;
+  position: relative;
+  max-width: 820px;
+}
+.crumbs {
+  margin-bottom: 1rem;
+}
+.crumbs :global(.breadcrumb),
+.crumbs :global(a),
+.crumbs :global([aria-current='page']) {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+.title {
+  color: var(--wit);
+  font: var(--h--large);
+}
+.intro {
+  color: rgba(255, 255, 255, 0.9);
+  font: var(--p--intro);
+  margin-top: 1rem;
+  max-width: 60ch;
+}
+.withImage {
+  min-height: 340px;
+  display: flex;
+  align-items: flex-end;
+}
+.media {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.image {
+  object-fit: cover;
+  object-position: center;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 31, 120, 0.35) 0%, rgba(0, 31, 120, 0.88) 100%);
+}
+@media (max-width: 767px) {
+  .withImage {
+    min-height: 240px;
+  }
+}

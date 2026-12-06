@@ -1,0 +1,143 @@
+/* Bento: 3 × 427×356 cards, 16 px gaps, radius 32 (measured) */
+.section {
+  position: relative;
+  z-index: 1;
+  padding: 40px 0 var(--section-y);
+}
+
+.bento {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  max-width: calc(1312px + 2 * var(--gutter));
+  margin: 120px auto 0;
+  padding-inline: var(--gutter);
+  counter-reset: none;
+}
+
+.card {
+  position: relative;
+  min-height: clamp(260px, 22vw, 340px);
+  padding: clamp(28px, 2.8vw, 40px);
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  isolation: isolate;
+  color: #fff;
+  box-shadow: inset 0 0 0 8px rgba(255, 255, 255, 0.14);
+}
+
+.card[data-index="0"] {
+  background: var(--bento-1);
+  color: var(--bento-fg-1);
+}
+.card[data-index="1"] {
+  background: var(--bento-2);
+  color: var(--bento-fg-2);
+}
+.card[data-index="2"] {
+  background: var(--bento-3);
+  color: var(--bento-fg-3);
+}
+
+/* Kingsman: the three materials of the product — carbon, ember frame, white sachet */
+/* thin, quiet edges (no heavy frames, no drop shadows) */
+[data-theme="kingsman"] .card[data-index="0"] {
+  background-color: var(--k-carbon);
+  background-image: var(--carbon-weave);
+  background-size: 8px 8px;
+  box-shadow: inset 0 0 0 1px rgba(242, 106, 27, 0.45);
+}
+[data-theme="kingsman"] .card[data-index="1"] {
+  box-shadow: none;
+}
+[data-theme="kingsman"] .card[data-index="2"] {
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.ellipse {
+  position: absolute;
+  width: 712px;
+  aspect-ratio: 1;
+  left: 70%;
+  top: 30%;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  z-index: -1;
+}
+[data-theme="kingsman"] .card[data-index="2"] .ellipse {
+  background: rgba(242, 106, 27, 0.07);
+}
+[data-theme="kingsman"] .card[data-index="0"] .ellipse {
+  background: rgba(242, 106, 27, 0.08);
+}
+
+.corner {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+}
+
+.kicker {
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.title {
+  margin-top: 22px;
+  font-size: var(--fs-title);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+[data-theme="kingsman"] .kicker {
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: 0;
+}
+[data-theme="kingsman"] .card[data-index="0"] .kicker {
+  color: var(--k-ember);
+}
+[data-theme="kingsman"] .card[data-index="2"] .kicker {
+  color: var(--k-ember-deep);
+}
+
+.text {
+  margin-top: 22px;
+  max-width: 300px;
+  font-size: 16px;
+  line-height: 1.7;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 1199.98px) {
+  .bento {
+    grid-template-columns: 1fr 1fr;
+  }
+  .card[data-index="0"] {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .section {
+    padding: 24px 0 var(--section-y);
+  }
+  .bento {
+    grid-template-columns: 1fr;
+    margin-top: 48px;
+  }
+  .card {
+    min-height: 0;
+    padding: 32px 28px 36px;
+  }
+  .title {
+    margin-top: 12px;
+    font-size: 30px;
+  }
+  .text {
+    margin-top: 12px;
+  }
+}

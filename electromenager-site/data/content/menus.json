@@ -1,0 +1,16 @@
+{
+  "header": [
+    { "label": "Über uns", "href": "/a-propos" },
+    { "label": "Shop", "href": "/boutique", "dataCy": "nav-boutique" },
+    { "label": "Angebote", "href": "/promotions" },
+    { "label": "Kontakt", "href": "/contact" },
+    { "label": "Services", "href": "/services" },
+    { "label": "Ratgeber", "href": "/conseils" },
+    { "label": "FAQ", "href": "/faq" }
+  ],
+  "footerLegal": [
+    { "label": "Impressum", "href": "/mentions-legales" },
+    { "label": "Allgemeine Geschäftsbedingungen (AGB)", "href": "/cgv" },
+    { "label": "Datenschutzerklärung", "href": "/politique-confidentialite" }
+  ]
+}

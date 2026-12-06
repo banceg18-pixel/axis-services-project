@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "anvers",
+    "name": "Anvers",
+    "country": "BE",
+    "bureauSlugs": [
+      "antwerpen-elisabethlaan",
+      "antwerpen-nationalestraat",
+      "brasschaat",
+      "heist-op-den-berg",
+      "herentals",
+      "kapellen",
+      "kontich",
+      "lier",
+      "mechelen",
+      "mol",
+      "schilde",
+      "turnhout"
+    ]
+  },
+  {
+    "slug": "brabant-flamand",
+    "name": "Brabant flamand",
+    "country": "BE",
+    "bureauSlugs": [
+      "aarschot",
+      "diest",
+      "dilbeek",
+      "halle",
+      "heverlee-2",
+      "keerbergen",
+      "louvain",
+      "overijse",
+      "tirlemont",
+      "vilvoorde",
+      "wemmel"
+    ]
+  },
+  {
+    "slug": "brabant-wallon",
+    "name": "Brabant wallon",
+    "country": "BE",
+    "bureauSlugs": [
+      "nivelles",
+      "waterloo",
+      "wavre"
+    ]
+  },
+  {
+    "slug": "brabant-septentrional",
+    "name": "Brabant-Septentrional",
+    "country": "NL",
+    "bureauSlugs": [
+      "baarle-nassau",
+      "bergen-op-zoom",
+      "best",
+      "breda",
+      "den-bosch",
+      "eindhoven",
+      "helmond",
+      "oosterhout",
+      "oss",
+      "roosendaal",
+      "rosmalen",
+      "tilburg",
+      "uden",
+      "vught"
+    ]
+  },
+  {
+    "slug": "bruxelles",
+    "name": "Bruxelles",
+    "country": "BE",
+    "bureauSlugs": [
+      "berchem-sainte-agathe",
+      "ixelles",
+      "woluwe-saint-lambert"
+    ]
+  },
+  {
+    "slug": "drenthe",
+    "name": "Drenthe",
+    "country": "NL",
+    "bureauSlugs": [
+      "assen",
+      "emmen",
+      "hoogeveen"
+    ]
+  },
+  {
+    "slug": "flandre-occidentale",
+    "name": "Flandre occidentale",
+    "country": "BE",
+    "bureauSlugs": [
+      "bruges",
+      "ieper-oude-veurnestraat",
+      "kortrijk",
+      "nieuwpoort",
+      "oostende",
+      "roeselare",
+      "torhout",
+      "wevelgem"
+    ]
+  },
+  {
+    "slug": "flandre-orientale",
+    "name": "Flandre orientale",
+    "country": "BE",
+    "bureauSlugs": [
+      "alost",
+      "dendermonde",
+      "eeklo",
+      "erpe-mere",
+      "gand",
+      "gand-sint-denijs-westrem",
+      "geraardsbergen",
+      "lochristi",
+      "ninove",
+      "sint-niklaas",
+      "wondelgem",
+      "zulte",
+      "sint-martens-latem-2"
+    ]
+  },
+  {
+    "slug": "flevoland",
+    "name": "Flevoland",
+    "country": "NL",
+    "bureauSlugs": [
+      "almere",
+      "dronten",
+      "emmeloord",
+      "lelystad"
+    ]
+  },
+  {
+    "slug": "frise",
+    "name": "Frise",
+    "country": "NL",
+    "bureauSlugs": [
+      "drachten",
+      "heerenveen",
+      "leeuwarden",
+      "sneek"
+    ]
+  },
+  {
+    "slug": "groningue",
+    "name": "Groningue",
+    "country": "NL",
+    "bureauSlugs": [
+      "groningen"
+    ]
+  },
+  {
+    "slug": "gueldre",
+    "name": "Gueldre",
+    "country": "NL",
+    "bureauSlugs": [
+      "arnhem",
+      "culemborg",
+      "doetinchem",
+      "ede",
+      "elst",
+      "harderwijk",
+      "lochem",
+      "nijmegen",
+      "tiel",
+      "wijchen"
+    ]
+  },
+  {
+    "slug": "hainaut",
+    "name": "Hainaut",
+    "country": "BE",
+    "bureauSlugs": [
+      "charleroi",
+      "gerpinnes",
+      "hornu",
+      "jurbise",
+      "la-louviere",
+      "tournai"
+    ]
+  },
+  {
+    "slug": "hollande-meridionale",
+    "name": "Hollande méridionale",
+    "country": "NL",
+    "bureauSlugs": [
+      "alblasserdam",
+      "alphen-aan-den-rijn",
+      "barendrecht",
+      "berkel-en-rodenrijs",
+      "brielle",
+      "capelle-aan-den-ijssel",
+      "delft",
+      "den-haag-laan-van-wateringse-veld",
+      "den-haag-theresiastraat",
+      "den-haag-valkenbosplein",
+      "dordrecht",
+      "gorinchem__trashed",
+      "gouda",
+      "hellevoetsluis",
+      "hillegom",
+      "katwijk",
+      "klaaswaal",
+      "leiden-haarlemmerstraat-2",
+      "maassluis",
+      "middelharnis",
+      "nieuwerkerk-aan-den-ijssel",
+      "oud-beijerland",
+      "ridderkerk",
+      "rotterdam-beijerlandselaan",
+      "rotterdam-dorpsweg",
+      "rotterdam-hoogstraat",
+      "schiedam",
+      "zoetermeer",
+      "zwijndrecht"
+    ]
+  },
+  {
+    "slug": "hollande-septentrionale",
+    "name": "Hollande-Septentrionale",
+    "country": "NL",
+    "bureauSlugs": [
+      "alkmaar",
+      "amstelveen",
+      "amsterdam-ceintuurbaan",
+      "amsterdam-de-clercqstraat",
+      "amsterdam-middenweg",
+      "beverwijk-2",
+      "bussum",
+      "haarlem",
+      "hilversum",
+      "hoorn",
+      "purmerend",
+      "schagen-2",
+      "zaandam"
+    ]
+  },
+  {
+    "slug": "liege",
+    "name": "Liège",
+    "country": "BE",
+    "bureauSlugs": [
+      "ans",
+      "liege",
+      "nandrin-2",
+      "seraing"
+    ]
+  },
+  {
+    "slug": "limbourg",
+    "name": "Limbourg",
+    "country": "BE",
+    "bureauSlugs": [
+      "beringen",
+      "bree-2",
+      "genk",
+      "hasselt",
+      "pelt",
+      "sint-truiden",
+      "heerlen",
+      "maastricht-wolfstraat",
+      "roermond",
+      "sittard",
+      "venlo",
+      "weert"
+    ]
+  },
+  {
+    "slug": "namur",
+    "name": "Namur",
+    "country": "BE",
+    "bureauSlugs": [
+      "namur",
+      "namur-jambes"
+    ]
+  },
+  {
+    "slug": "overijssel",
+    "name": "Overijssel",
+    "country": "NL",
+    "bureauSlugs": [
+      "deventer",
+      "enschede",
+      "hengelo",
+      "steenwijk",
+      "wierden",
+      "zwolle"
+    ]
+  },
+  {
+    "slug": "rhenanie-du-nord-westphalie",
+    "name": "Rhénanie du Nord-Westphalie",
+    "country": "NL",
+    "bureauSlugs": [
+      "recklinghausen",
+      "aachen",
+      "bergisch-gladbach",
+      "bielefeld",
+      "bochum",
+      "bonn",
+      "cologne",
+      "dortmund",
+      "duisburg",
+      "dusseldorf",
+      "essen",
+      "gelsenkirchen-2",
+      "hagen-2",
+      "herne-an-der-kreuzkirche-2",
+      "krefeld",
+      "lunen",
+      "monchengladbach",
+      "oberhausen",
+      "solingen",
+      "wuppertal"
+    ]
+  },
+  {
+    "slug": "utrecht",
+    "name": "Utrecht",
+    "country": "NL",
+    "bureauSlugs": [
+      "amersfoort",
+      "houten",
+      "utrecht",
+      "utrecht-balijelaan",
+      "veenendaal",
+      "zeist"
+    ]
+  },
+  {
+    "slug": "zelande",
+    "name": "Zélande",
+    "country": "NL",
+    "bureauSlugs": [
+      "goes",
+      "hulst-2",
+      "sluis",
+      "terneuzen"
+    ]
+  }
+]

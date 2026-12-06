@@ -1,0 +1,31 @@
+# Dépendances
+node_modules/
+vendor/
+.venv/
+venv/
+.dart_tool/
+.pub-cache/
+Pods/
+
+# Builds / caches
+.next/
+dist/
+build/
+out/
+coverage/
+.turbo/
+.cache/
+*.tsbuildinfo
+
+# Secrets — ne JAMAIS versionner
+.env
+.env.*
+!.env.example
+*.local.md
+INFOS-CLIENT.md
+ACCES-EN-LIGNE.md
+_ACCES-PRIVE-axis/
+
+# Divers
+.DS_Store
+Thumbs.db

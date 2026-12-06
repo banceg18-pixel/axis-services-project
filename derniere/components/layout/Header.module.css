@@ -1,0 +1,379 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  background: var(--wit);
+  box-shadow: var(--shadow-header);
+}
+
+/* ---------- Barre supérieure (bleue) ---------- */
+.topbar {
+  background: var(--gwk-blauw);
+  color: var(--wit);
+  font: 400 0.8125rem/1 var(--font-interstate);
+}
+.topbarInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 38px;
+  padding-block: 0.35rem;
+}
+.topbarList {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+.topbarList a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--wit);
+  transition: var(--default-animation);
+}
+.topbarList a:hover {
+  color: var(--geel);
+}
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--groen);
+  display: inline-block;
+}
+.tpMini {
+  height: 14px;
+  width: auto;
+  display: inline-block;
+}
+
+/* Sélecteur de langue */
+.lang {
+  position: relative;
+}
+.langBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--wit);
+}
+.langMenu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  background: var(--wit);
+  color: var(--gwk-blauw);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: 0.5rem 0;
+  min-width: 180px;
+  z-index: var(--z-dropdown);
+}
+.langMenu a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: var(--gwk-blauw);
+  white-space: nowrap;
+}
+.langMenu a:hover {
+  background: var(--grijs-100);
+  color: var(--gwk-blauw);
+}
+
+/* ---------- Bandeau principal ---------- */
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-block: 1rem;
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.logo img {
+  height: 56px;
+  width: auto;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--gwk-blauw);
+  font: 700 0.95rem/1.2 var(--font-interstate);
+  transition: var(--default-animation);
+}
+.action:hover {
+  color: var(--lichtblauw);
+}
+.action .gicoWrap {
+  font-size: 1.6rem;
+  color: var(--gwk-blauw);
+}
+.actionPhone small {
+  display: block;
+  font-weight: 300;
+  font-size: 0.75rem;
+  color: var(--grijs-700);
+}
+.actionStack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* ---------- Navigation principale (méga-menu) ---------- */
+.nav {
+  border-top: 1px solid var(--grijs-300);
+}
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.navItem {
+  position: relative;
+}
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1rem 1rem;
+  font: 700 1rem/1 var(--font-interstate);
+  color: var(--gwk-blauw);
+  transition: var(--default-animation);
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+.navLink:hover,
+.navItem[data-open='true'] .navLink {
+  color: var(--lichtblauw);
+}
+.navIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1.5px solid currentColor;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+}
+.chev {
+  font-size: 0.7rem;
+  transition: transform 0.3s ease;
+}
+.navItem[data-open='true'] .chev {
+  transform: rotate(180deg);
+}
+
+/* Panneau déroulant (desktop) */
+.dropdown {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  background: var(--wit);
+  box-shadow: var(--shadow-card);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  padding: 1.75rem 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem 2.5rem;
+  min-width: 640px;
+  max-width: 900px;
+  z-index: var(--z-dropdown);
+}
+.col h3 {
+  font: 900 1rem/1.2 var(--font-interstate);
+  color: var(--gwk-blauw);
+  margin-bottom: 0.75rem;
+}
+.col h3 a:hover {
+  color: var(--lichtblauw);
+}
+.col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.col a {
+  color: var(--grijs-900);
+  font: 300 0.95rem/1.3 var(--font-interstate);
+  transition: var(--default-animation);
+}
+.col a:hover {
+  color: var(--lichtblauw);
+}
+.more {
+  font-weight: 700 !important;
+  color: var(--lichtblauw) !important;
+}
+
+/* ---------- Hamburger + drawer mobile ---------- */
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 8px;
+}
+.burger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: var(--gwk-blauw);
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+/* Conteneur qui clippe le drawer hors-écran (évite tout débordement horizontal).
+   `transform` en fait le bloc conteneur des enfants `fixed` → `overflow:hidden` les clippe. */
+/* Monté seulement à l'ouverture → aucun débordement horizontal quand fermé. */
+.drawerRoot {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: var(--z-mobile-menu);
+}
+
+.drawer {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: min(88vw, 400px);
+  max-width: 100%;
+  background: var(--wit);
+  animation: drawerIn 0.35s cubic-bezier(0.85, 0, 0.15, 1);
+  overflow-y: auto;
+  padding: 1rem 1.25rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-shadow: -8px 0 30px rgba(0, 0, 0, 0.15);
+}
+@keyframes drawerIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  animation: overlayIn 0.3s;
+}
+@keyframes overlayIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.drawerHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--grijs-300);
+}
+.drawerClose {
+  font-size: 1.5rem;
+  color: var(--gwk-blauw);
+  width: 44px;
+  height: 44px;
+}
+.acc {
+  border-bottom: 1px solid var(--grijs-300);
+}
+.accHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.9rem 0.25rem;
+  font: 700 1.05rem/1 var(--font-interstate);
+  color: var(--gwk-blauw);
+}
+.accPanel {
+  display: none;
+  padding: 0 0.5rem 0.75rem;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.accPanel[data-open='true'] {
+  display: flex;
+}
+.accPanel a {
+  color: var(--grijs-900);
+  font: 300 0.95rem/1.3 var(--font-interstate);
+  padding: 0.2rem 0;
+}
+.accPanel h4 {
+  font: 900 0.85rem/1 var(--font-interstate);
+  text-transform: uppercase;
+  color: var(--grijs-700);
+  margin-top: 0.5rem;
+}
+.drawerActions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1023px) {
+  .topbarList .hideMd {
+    display: none;
+  }
+  .nav {
+    display: none;
+  }
+  .actions .action span.actionLabel {
+    display: none;
+  }
+  .burger {
+    display: flex;
+  }
+  .logo img {
+    height: 44px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .drawerRoot,
+  .drawer,
+  .overlay,
+  .burger {
+    display: none;
+  }
+}
+
+@media (max-width: 639px) {
+  .topbar {
+    display: none;
+  }
+  .actions {
+    gap: 0.75rem;
+  }
+}

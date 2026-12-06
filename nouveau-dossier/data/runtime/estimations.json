@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bd276d92-37bb-469c-9c60-380b131dba7f",
+    "reference": "EST-MU9IIY9O-A1A4",
+    "createdAt": "2026-09-20T07:46:33.084Z",
+    "material": "or",
+    "kind": "bijoux",
+    "karat": "18",
+    "weightGrams": 25,
+    "estimate": {
+      "low": 2009.74,
+      "high": 2221.29,
+      "currency": "EUR",
+      "spotPerGram": 121.32
+    },
+    "firstName": null,
+    "lastName": null,
+    "email": "marie.martin@example.com",
+    "phone": null,
+    "notes": null
+  },
+  {
+    "id": "bbf0589d-8e31-4a8b-81e3-0d18202eb10c",
+    "reference": "EST-MU9NZFUM-C841",
+    "createdAt": "2026-09-20T10:19:20.446Z",
+    "material": "or",
+    "kind": "bijoux",
+    "karat": "18",
+    "weightGrams": 25,
+    "estimate": {
+      "low": 2008.91,
+      "high": 2220.38,
+      "currency": "EUR",
+      "spotPerGram": 121.27
+    },
+    "firstName": null,
+    "lastName": null,
+    "email": "marie.martin@example.com",
+    "phone": null,
+    "notes": null
+  },
+  {
+    "id": "cd20ceb4-6f4c-41e8-b7b9-596de12e5372",
+    "reference": "EST-MU9OTAH5-7525",
+    "createdAt": "2026-09-20T10:42:33.161Z",
+    "material": "or",
+    "kind": "bijoux",
+    "karat": "18",
+    "weightGrams": 25,
+    "estimate": {
+      "low": 2006.76,
+      "high": 2218,
+      "currency": "EUR",
+      "spotPerGram": 121.14
+    },
+    "firstName": null,
+    "lastName": null,
+    "email": "marie.martin@example.com",
+    "phone": null,
+    "notes": null
+  }
+]

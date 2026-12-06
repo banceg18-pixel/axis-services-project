@@ -1,0 +1,17 @@
+/* Framer "Collection Scroll" + "Collection Button" (docs/audit/shop.md) */
+.scroll { display: flex; justify-content: center; gap: 10px; }
+.pill { display: flex; gap: 8px; padding: 4px; box-shadow: inset 0 0 0 1px var(--c-pink); /* Framer borders are overlays: no layout space */ border-radius: 100px; width: min-content; }
+.link { display: flex; align-items: center; gap: 8px; padding: 12px; color: var(--fc); border-radius: 0; flex: none; }
+.title { color: inherit; white-space: pre; }
+.icon { position: relative; width: 20px; height: 20px; flex: none; overflow: clip; }
+.icon svg { position: absolute; top: 0; left: 0; width: 20px; height: 20px; transition: transform 0.4s cubic-bezier(0.44, 0, 0, 1); }
+.iconHover { transform: translateY(20px); }
+.link:not(.on):hover .iconDefault { transform: scale(0); }
+.link:not(.on):hover .iconHover { transform: translateY(0); }
+.on { background: var(--c-pink); border-radius: 100px; color: var(--c-white); }
+@media (max-width: 809.98px) {
+  /* 5 pills don't fit 390px: swipeable row, no page overflow */
+  .scroll { justify-content: flex-start; gap: 0; padding: 0 20px; overflow-x: auto; scrollbar-width: none; }
+  .scroll::-webkit-scrollbar { display: none; }
+  .pill { box-shadow: none; padding: 0; }
+}

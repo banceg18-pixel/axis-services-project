@@ -1,0 +1,893 @@
+[
+  {
+    "id": "2bb1cea9-34a8-4501-82da-6656bc3fc40b",
+    "reference": "CDO-MU92G2Z1-AD7B",
+    "createdAt": "2026-09-20T00:16:25.364Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "2d315277-d5ec-49ca-90e5-48b8b918634a",
+      "createdAt": "2026-09-20T00:16:01.673Z",
+      "updatedAt": "2026-09-20T00:16:25.356Z",
+      "lines": [
+        {
+          "productId": 65294,
+          "slug": "barre-d-or-coulée-d-or-heraeus-certifié-de-50-gramme",
+          "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+          "path": "/boutique/achat-or/lingots/barre-d-or-coulée-d-or-heraeus-certifié-de-50-gramme/",
+          "image": "/images/barre-d-or-coul-C3-A9e-d-or-heraeus-certifi-C3-A9-de-50-gram-2a069874cd.jpg",
+          "unitPrice": 6437,
+          "unitPriceTaxExcluded": 6437,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 6437
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 6437,
+        "tax": 0,
+        "shipping": 20,
+        "total": 6457,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Chris",
+      "lastName": "GBODO",
+      "email": "chrisvianneymaoule@gmail.com",
+      "phone": "+33633259121",
+      "address": "Godomey, Bénin",
+      "postalCode": "75001",
+      "city": "Cotonou",
+      "country": "FR"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "bancontact",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "fe78f024-0f80-4252-ba93-9ef6c91cb74e",
+    "reference": "CDO-MU9IIY3N-6DE0",
+    "createdAt": "2026-09-20T07:46:32.872Z",
+    "status": "paid",
+    "cart": {
+      "id": "8ede2265-bb2c-4ad6-b5bb-5cb4c17dca3f",
+      "createdAt": "2026-09-20T07:46:32.828Z",
+      "updatedAt": "2026-09-20T07:46:32.867Z",
+      "lines": [
+        {
+          "productId": 65182,
+          "slug": "1-ducat-autrichien-or-diverses-années",
+          "name": "1 ducat autrichien or diverses années",
+          "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+          "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+          "unitPrice": 491,
+          "unitPriceTaxExcluded": 491,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 491
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 491,
+        "tax": 0,
+        "shipping": 19.95,
+        "total": 510.95,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Jean",
+      "lastName": "Dupont",
+      "email": "jean.dupont@example.com",
+      "phone": "+32 2 123 45 67",
+      "address": "Rue de la Loi 1",
+      "postalCode": "1000",
+      "city": "Bruxelles",
+      "country": "BE"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "bancontact",
+      "status": "captured"
+    }
+  },
+  {
+    "id": "47f46316-1beb-4d63-ab40-eb24968e7c5c",
+    "reference": "CDO-MU9IIY6O-FDCB",
+    "createdAt": "2026-09-20T07:46:32.976Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "1bb90b81-dccf-4a73-9fb3-5c7baa77a162",
+      "createdAt": "2026-09-20T07:46:32.925Z",
+      "updatedAt": "2026-09-20T07:46:32.976Z",
+      "lines": [
+        {
+          "productId": 65182,
+          "slug": "1-ducat-autrichien-or-diverses-années",
+          "name": "1 ducat autrichien or diverses années",
+          "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+          "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+          "unitPrice": 491,
+          "unitPriceTaxExcluded": 491,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 491
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 491,
+        "tax": 0,
+        "shipping": 10.9,
+        "total": 501.9,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Jean",
+      "lastName": "Dupont",
+      "email": "jean.dupont@example.com",
+      "phone": null,
+      "address": null,
+      "postalCode": null,
+      "city": null,
+      "country": null
+    },
+    "delivery": {
+      "method": "pickup",
+      "pickupLocationId": "13137"
+    },
+    "payment": {
+      "method": "especes",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "ddff9f5c-5b68-4d85-a2a1-576d3f70e0a4",
+    "reference": "CDO-MU9NZFPK-466A",
+    "createdAt": "2026-09-20T10:19:20.264Z",
+    "status": "paid",
+    "cart": {
+      "id": "596a6b2c-7b03-4f7e-be8d-a583b579e31c",
+      "createdAt": "2026-09-20T10:19:20.235Z",
+      "updatedAt": "2026-09-20T10:19:20.264Z",
+      "lines": [
+        {
+          "productId": 65182,
+          "slug": "1-ducat-autrichien-or-diverses-années",
+          "name": "1 ducat autrichien or diverses années",
+          "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+          "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+          "unitPrice": 491,
+          "unitPriceTaxExcluded": 491,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 491
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 491,
+        "tax": 0,
+        "shipping": 19.95,
+        "total": 510.95,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Jean",
+      "lastName": "Dupont",
+      "email": "jean.dupont@example.com",
+      "phone": "+32 2 123 45 67",
+      "address": "Rue de la Loi 1",
+      "postalCode": "1000",
+      "city": "Bruxelles",
+      "country": "BE"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "bancontact",
+      "status": "captured"
+    }
+  },
+  {
+    "id": "06634668-962f-490e-b3db-0bdab161913c",
+    "reference": "CDO-MU9NZFRK-F642",
+    "createdAt": "2026-09-20T10:19:20.336Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "71718ee3-7b42-404b-9692-a41309457b2e",
+      "createdAt": "2026-09-20T10:19:20.308Z",
+      "updatedAt": "2026-09-20T10:19:20.336Z",
+      "lines": [
+        {
+          "productId": 65182,
+          "slug": "1-ducat-autrichien-or-diverses-années",
+          "name": "1 ducat autrichien or diverses années",
+          "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+          "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+          "unitPrice": 491,
+          "unitPriceTaxExcluded": 491,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 491
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 491,
+        "tax": 0,
+        "shipping": 10.9,
+        "total": 501.9,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Jean",
+      "lastName": "Dupont",
+      "email": "jean.dupont@example.com",
+      "phone": null,
+      "address": null,
+      "postalCode": null,
+      "city": null,
+      "country": null
+    },
+    "delivery": {
+      "method": "pickup",
+      "pickupLocationId": "13137"
+    },
+    "payment": {
+      "method": "especes",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "06cf7f66-ddbf-46f0-946a-0b2c0946bd64",
+    "reference": "CDO-MU9OTAC8-BD35",
+    "createdAt": "2026-09-20T10:42:32.990Z",
+    "status": "paid",
+    "cart": {
+      "id": "0c91765f-cbad-4c73-ae74-4667ce3b29aa",
+      "createdAt": "2026-09-20T10:42:32.961Z",
+      "updatedAt": "2026-09-20T10:42:32.983Z",
+      "lines": [
+        {
+          "productId": 65182,
+          "slug": "1-ducat-autrichien-or-diverses-années",
+          "name": "1 ducat autrichien or diverses années",
+          "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+          "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+          "unitPrice": 491,
+          "unitPriceTaxExcluded": 491,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 491
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 491,
+        "tax": 0,
+        "shipping": 19.95,
+        "total": 510.95,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Jean",
+      "lastName": "Dupont",
+      "email": "jean.dupont@example.com",
+      "phone": "+32 2 123 45 67",
+      "address": "Rue de la Loi 1",
+      "postalCode": "1000",
+      "city": "Bruxelles",
+      "country": "BE"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "bancontact",
+      "status": "captured"
+    }
+  },
+  {
+    "id": "e9242418-fcab-4b36-af79-3edb18b1864e",
+    "reference": "CDO-MU9OTAE9-3296",
+    "createdAt": "2026-09-20T10:42:33.057Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "ed13e653-4347-4534-a21c-5dba8c52289a",
+      "createdAt": "2026-09-20T10:42:33.035Z",
+      "updatedAt": "2026-09-20T10:42:33.057Z",
+      "lines": [
+        {
+          "productId": 65182,
+          "slug": "1-ducat-autrichien-or-diverses-années",
+          "name": "1 ducat autrichien or diverses années",
+          "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+          "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+          "unitPrice": 491,
+          "unitPriceTaxExcluded": 491,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 491
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 491,
+        "tax": 0,
+        "shipping": 10.9,
+        "total": 501.9,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Jean",
+      "lastName": "Dupont",
+      "email": "jean.dupont@example.com",
+      "phone": null,
+      "address": null,
+      "postalCode": null,
+      "city": null,
+      "country": null
+    },
+    "delivery": {
+      "method": "pickup",
+      "pickupLocationId": "13137"
+    },
+    "payment": {
+      "method": "especes",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "a8a9b4ae-2dde-4fd8-91ea-3fed4c0690e2",
+    "reference": "CDO-MU9S3UO4-AE3C",
+    "createdAt": "2026-09-20T12:14:44.758Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "17ab23b4-aed9-4576-b8fb-0425605cc92f",
+      "createdAt": "2026-09-20T12:14:11.389Z",
+      "updatedAt": "2026-09-20T12:14:44.737Z",
+      "lines": [
+        {
+          "productId": 65289,
+          "slug": "barre-d-or-coulée-umicore-certifié-de-100-gramme",
+          "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+          "path": "/boutique/achat-or/lingots/barre-d-or-coulée-umicore-certifié-de-100-gramme/",
+          "image": "/images/barre-d-or-coul-C3-A9e-umicore-certifi-C3-A9-de-100-gramme-4ec3d14a4d.jpg",
+          "unitPrice": 12780,
+          "unitPriceTaxExcluded": 12780,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 12780
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 12780,
+        "tax": 0,
+        "shipping": 20,
+        "total": 12800,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Chris",
+      "lastName": "GBODO",
+      "email": "chrisvianneymaoule@gmail.com",
+      "phone": "+2290166435456",
+      "address": "Godomey, Bénin",
+      "postalCode": "75001",
+      "city": "Cotonou",
+      "country": "FR"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "virement",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "47df8fb4-aeee-4192-abd4-8e0ed9fbe62c",
+    "reference": "CDO-MUA5IUM2-8FC0",
+    "createdAt": "2026-09-20T18:30:19.514Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "9bec81a1-cded-4f7c-b4a4-21caf5569d40",
+      "createdAt": "2026-09-20T18:30:19.475Z",
+      "updatedAt": "2026-09-20T18:30:19.514Z",
+      "lines": [
+        {
+          "productId": 65182,
+          "slug": "1-ducat-autrichien-or-diverses-années",
+          "name": "1 ducat autrichien or diverses années",
+          "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+          "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+          "unitPrice": 491,
+          "unitPriceTaxExcluded": 491,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 491
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 491,
+        "tax": 0,
+        "shipping": 19.95,
+        "total": 510.95,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Jean",
+      "lastName": "Testeur",
+      "email": "client-test@example.com",
+      "phone": "+32 470 00 00 00",
+      "address": "Rue de la Loi 1",
+      "postalCode": "1000",
+      "city": "Bruxelles",
+      "country": "BE"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "virement",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "da8b4135-4b03-4b22-9319-2c6b9aa11622",
+    "reference": "CDO-MUA5JBIO-3D77",
+    "createdAt": "2026-09-20T18:30:41.426Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "6dc21878-fb03-4b48-94b4-8cb1dfdee217",
+      "createdAt": "2026-09-20T18:30:41.399Z",
+      "updatedAt": "2026-09-20T18:30:41.424Z",
+      "lines": [
+        {
+          "productId": 65182,
+          "slug": "1-ducat-autrichien-or-diverses-années",
+          "name": "1 ducat autrichien or diverses années",
+          "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+          "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+          "unitPrice": 491,
+          "unitPriceTaxExcluded": 491,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 491
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 491,
+        "tax": 0,
+        "shipping": 19.95,
+        "total": 510.95,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Jean",
+      "lastName": "Testeur",
+      "email": "client-test@example.com",
+      "phone": "+32 470 00 00 00",
+      "address": "Rue de la Loi 1",
+      "postalCode": "1000",
+      "city": "Bruxelles",
+      "country": "BE"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "virement",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "9233f7c2-ae2b-4490-b70e-3641874f305b",
+    "reference": "CDO-MUAE4KFJ-7E0B",
+    "createdAt": "2026-09-20T22:31:09.841Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "7e0328fa-a990-47e4-bb7f-a770b640e839",
+      "createdAt": "2026-09-20T22:31:09.193Z",
+      "updatedAt": "2026-09-20T22:31:09.674Z",
+      "lines": [
+        {
+          "productId": 65182,
+          "slug": "1-ducat-autrichien-or-diverses-années",
+          "name": "1 ducat autrichien or diverses années",
+          "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+          "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+          "unitPrice": 491,
+          "unitPriceTaxExcluded": 491,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 491
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 491,
+        "tax": 0,
+        "shipping": 19.95,
+        "total": 510.95,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Jean",
+      "lastName": "Testeur",
+      "email": "client-test@example.com",
+      "phone": "+32 470 00 00 00",
+      "address": "Rue de la Loi 1",
+      "postalCode": "1000",
+      "city": "Bruxelles",
+      "country": "BE"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "virement",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "31b9b449-4474-40df-97a3-6062833663f5",
+    "reference": "CDO-MUAFU1GF-63A3",
+    "createdAt": "2026-09-20T23:18:57.759Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "0efe4364-1e1c-4271-8af6-0622af6490fa",
+      "createdAt": "2026-09-20T23:18:57.716Z",
+      "updatedAt": "2026-09-20T23:18:57.759Z",
+      "lines": [
+        {
+          "productId": 65182,
+          "slug": "1-ducat-autrichien-or-diverses-années",
+          "name": "1 ducat autrichien or diverses années",
+          "path": "/boutique/achat-or/pieces/1-ducat-autrichien-or-diverses-années/",
+          "image": "/images/1-ducat-autrichien-or-diverses-ann-C3-A9es-1cc9a858c9.jpg",
+          "unitPrice": 491,
+          "unitPriceTaxExcluded": 491,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 491
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 491,
+        "tax": 0,
+        "shipping": 19.95,
+        "total": 510.95,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Jean",
+      "lastName": "Testeur",
+      "email": "client-test@example.com",
+      "phone": "+32 470 00 00 00",
+      "address": "Rue de la Loi 1",
+      "postalCode": "1000",
+      "city": "Bruxelles",
+      "country": "BE"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "virement",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "24489290-df2c-4de2-aeb5-1dd5245749d2",
+    "reference": "CDO-MUAFY3HR-F4C3",
+    "createdAt": "2026-09-20T23:22:07.037Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "647ba476-feca-4605-add1-2d9657624a54",
+      "createdAt": "2026-09-20T23:21:44.041Z",
+      "updatedAt": "2026-09-20T23:22:07.023Z",
+      "lines": [
+        {
+          "productId": 65289,
+          "slug": "barre-d-or-coulée-umicore-certifié-de-100-gramme",
+          "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+          "path": "/boutique/achat-or/lingots/barre-d-or-coulée-umicore-certifié-de-100-gramme/",
+          "image": "/images/barre-d-or-coul-C3-A9e-umicore-certifi-C3-A9-de-100-gramme-4ec3d14a4d.jpg",
+          "unitPrice": 12780,
+          "unitPriceTaxExcluded": 12780,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 12780
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 12780,
+        "tax": 0,
+        "shipping": 20,
+        "total": 12800,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Chris",
+      "lastName": "GBODO",
+      "email": "chrisvianneymaoule@gmail.com",
+      "phone": "+2290166435456",
+      "address": "Godomey, Bénin",
+      "postalCode": "75001",
+      "city": "Cotonou",
+      "country": "FR"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "bancontact",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "d72f7c99-aa89-45b7-aa11-209a6abcbeab",
+    "reference": "CDO-MUB72OX1-A2D4",
+    "createdAt": "2026-09-21T12:01:31.056Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "902f8ac4-86c8-4fbd-a570-9798e7168977",
+      "createdAt": "2026-09-21T12:00:37.649Z",
+      "updatedAt": "2026-09-21T12:01:31.044Z",
+      "lines": [
+        {
+          "productId": 65289,
+          "slug": "barre-d-or-coulée-umicore-certifié-de-100-gramme",
+          "name": "Barre d'or coulée Umicore certifié de 100 gramme",
+          "path": "/boutique/achat-or/lingots/barre-d-or-coulée-umicore-certifié-de-100-gramme/",
+          "image": "/images/barre-d-or-coul-C3-A9e-umicore-certifi-C3-A9-de-100-gramme-4ec3d14a4d.jpg",
+          "unitPrice": 12780,
+          "unitPriceTaxExcluded": 12780,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 12780
+        }
+      ],
+      "totals": {
+        "itemCount": 1,
+        "subtotalTaxExcluded": 12780,
+        "tax": 0,
+        "shipping": 20,
+        "total": 12800,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Gabriel",
+      "lastName": "BANCE",
+      "email": "fadekola@protonmail.com",
+      "phone": "+33633259121",
+      "address": "France, PARIS",
+      "postalCode": "75001",
+      "city": "Paris",
+      "country": "FR"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "bancontact",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "1b9cbbf0-1ba9-4f0b-8ef0-abe5283de764",
+    "reference": "MJ-MUJF59WW-5A6D",
+    "createdAt": "2026-09-27T06:09:37.925Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "04e35f0f-4e91-4004-ac91-a936c5a7a456",
+      "createdAt": "2026-09-22T09:15:18.526Z",
+      "updatedAt": "2026-09-27T06:09:37.863Z",
+      "lines": [
+        {
+          "productId": 65163,
+          "slug": "1-kilo-argent-pur-en-pieces-neerlandaises-diverses-annees",
+          "name": "1 kilo argent pur en pièces néerlandaises diverses années",
+          "path": "/boutique/achat-argent/pieces/1-kilo-argent-pur-en-pieces-neerlandaises-diverses-annees/",
+          "image": "/images/products/1-kilo-argent-pur-en-pieces-neerlandaises-diverses-annees/01-main.png",
+          "unitPrice": 2127,
+          "unitPriceTaxExcluded": 2127,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 2127
+        },
+        {
+          "productId": 65497,
+          "slug": "5-oz-argent-diverses-annees",
+          "name": "5 OZ argent diverses années",
+          "path": "/boutique/achat-argent/pieces/5-oz-argent-diverses-annees/",
+          "image": "/images/products/5-oz-argent-diverses-annees/01-main.png",
+          "unitPrice": 374.5,
+          "unitPriceTaxExcluded": 374.5,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 374.5
+        },
+        {
+          "productId": 65281,
+          "slug": "un-lingot-d-or-certifie-valcambi-de-50-grammes",
+          "name": "Un lingot d or certifie Valcambi de 50 grammes",
+          "path": "/boutique/achat-or/lingots/un-lingot-d-or-certifie-valcambi-de-50-grammes/",
+          "image": "/images/products/un-lingot-d-or-certifie-valcambi-de-50-grammes/01-main.png",
+          "unitPrice": 6294,
+          "unitPriceTaxExcluded": 6294,
+          "taxRate": 0,
+          "quantity": 1,
+          "lineTotal": 6294
+        }
+      ],
+      "totals": {
+        "itemCount": 3,
+        "subtotalTaxExcluded": 8795.5,
+        "tax": 0,
+        "shipping": 20,
+        "total": 8815.5,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Chris",
+      "lastName": "GBODO",
+      "email": "chrisvianneymaoule@gmail.com",
+      "phone": "+2290152575495",
+      "address": "Godomey, Bénin",
+      "postalCode": "75001",
+      "city": "Cotonou",
+      "country": "FR"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "virement",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "2d20fc88-d7fa-49a5-a6b1-02a2ba3308ce",
+    "reference": "MJ-MUJKW18K-01C4",
+    "createdAt": "2026-09-27T08:50:24.465Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "a89cde8e-b52a-4b66-902e-da9897214486",
+      "createdAt": "2026-09-27T08:49:17.485Z",
+      "updatedAt": "2026-09-27T08:50:24.400Z",
+      "lines": [
+        {
+          "productId": 65294,
+          "slug": "barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme",
+          "name": "Barre d'or coulée d'or Heraeus certifié de 50 gramme",
+          "path": "/boutique/achat-or/lingots/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/",
+          "image": "/images/products/barre-d-or-coulee-d-or-heraeus-certifie-de-50-gramme/01-main.480.webp",
+          "unitPrice": 6293,
+          "unitPriceTaxExcluded": 6293,
+          "taxRate": 0,
+          "quantity": 2,
+          "lineTotal": 12586
+        }
+      ],
+      "totals": {
+        "itemCount": 2,
+        "subtotalTaxExcluded": 12586,
+        "tax": 0,
+        "shipping": 20,
+        "total": 12606,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Chris",
+      "lastName": "GBODO",
+      "email": "chrisvianneymaoule@gmail.com",
+      "phone": "+2290152575495",
+      "address": "Godomey, Bénin",
+      "postalCode": "75001",
+      "city": "Cotonou",
+      "country": "FR"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "virement",
+      "status": "pending"
+    }
+  },
+  {
+    "id": "b88945d4-68a4-42e6-a303-af36d79b329f",
+    "reference": "MJ-MUJKY7I1-F5F7",
+    "createdAt": "2026-09-27T08:52:05.888Z",
+    "status": "awaiting_payment",
+    "cart": {
+      "id": "57bd8319-d870-491a-b753-046b7fa6ac77",
+      "createdAt": "2026-09-27T08:51:35.988Z",
+      "updatedAt": "2026-09-27T08:52:05.857Z",
+      "lines": [
+        {
+          "productId": 65209,
+          "slug": "10-dollars-usa-or-diverses-annees",
+          "name": "10 dollars USA or diverses années",
+          "path": "/boutique/achat-or/pieces/10-dollars-usa-or-diverses-annees/",
+          "image": "/images/products/10-dollars-usa-or-diverses-annees/01-main.480.webp",
+          "unitPrice": 1918,
+          "unitPriceTaxExcluded": 1918,
+          "taxRate": 0,
+          "quantity": 3,
+          "lineTotal": 5754
+        }
+      ],
+      "totals": {
+        "itemCount": 3,
+        "subtotalTaxExcluded": 5754,
+        "tax": 0,
+        "shipping": 20,
+        "total": 5774,
+        "currency": "EUR"
+      }
+    },
+    "customer": {
+      "firstName": "Chris",
+      "lastName": "GBODO",
+      "email": "chrisvianneymaoule@gmail.com",
+      "phone": "+33633259121",
+      "address": "Godomey, Bénin",
+      "postalCode": "75001",
+      "city": "Cotonou",
+      "country": "FR"
+    },
+    "delivery": {
+      "method": "shipping",
+      "pickupLocationId": null
+    },
+    "payment": {
+      "method": "virement",
+      "status": "pending"
+    }
+  }
+]

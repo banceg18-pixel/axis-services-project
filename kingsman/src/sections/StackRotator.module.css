@@ -1,0 +1,694 @@
+/* StackRotator: 800 px stage, halo Ø1425, background words 304 px (measured) */
+.section {
+  --card-w: 503px;
+  --card-h: 640px;
+  --product-w: 417px;
+  --product-h: 582px;
+  position: relative;
+  z-index: 0;
+  height: 800px;
+  overflow-x: clip;
+  touch-action: pan-y;
+}
+
+.halo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1425px;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(50% 50% at 50% 50%, var(--halo) 0%, transparent 100%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.bgTextWrap {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bgText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: clamp(104px, 17vw, 264px);
+  line-height: 0.88;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--bg-text);
+  white-space: nowrap;
+  user-select: none;
+}
+
+/* K7: the letters are filled with the carbon weave of the box */
+.carbon {
+  background-image: var(--carbon-weave), linear-gradient(180deg, #e6e3de, #d8d4ce);
+  background-size: 8px 8px, 100% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.stage {
+  position: relative;
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+
+.cards {
+  position: relative;
+  width: var(--card-w);
+  height: var(--card-h);
+}
+
+.card {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: var(--card-w);
+  height: var(--card-h);
+  transform-origin: 50% 50%;
+}
+
+.productCard {
+  width: var(--product-w);
+  height: var(--product-h);
+}
+
+.card[data-depth="1"] {
+  transform: rotate(-9deg);
+}
+.card[data-depth="2"] {
+  transform: rotate(9deg);
+}
+.card[data-depth="3"] {
+  transform: scale(0.9);
+}
+
+.shell,
+.inner {
+  width: 100%;
+  height: 100%;
+}
+
+.inner {
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.face {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  box-shadow: 0 3px 10px rgba(75, 80, 94, 0.1), 0 24px 60px rgba(30, 30, 40, 0.12);
+  background: #fff;
+}
+
+.back {
+  transform: rotateY(180deg);
+}
+
+/* ---------- arrows ---------- */
+.arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(150, 150, 156, 0.55);
+  color: #fff;
+  transform: translateY(-50%);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  transition:
+    background-color 0.25s var(--ease-framer),
+    transform 0.25s var(--ease-framer);
+}
+.prev {
+  left: calc(50% - 344px - 28px);
+}
+.next {
+  left: calc(50% + 344px - 28px);
+}
+@media (hover: hover) {
+  .arrow:hover {
+    background: var(--accent);
+  }
+}
+.arrow:active {
+  transform: translateY(-50%) scale(0.94);
+}
+[data-theme="kingsman"] .arrow {
+  background: rgba(20, 18, 16, 0.55);
+}
+[data-theme="kingsman"] .arrow:hover {
+  background: var(--k-ember);
+  color: var(--k-night);
+}
+
+/* ---------- flip trigger: "+" with circular label ---------- */
+.more {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+}
+.ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  animation: spin 14s linear infinite;
+}
+.moreDot {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #fff;
+  color: #111;
+  transition: transform 0.3s var(--ease-out), background-color 0.25s;
+}
+@media (hover: hover) {
+  .more:hover .moreDot {
+    transform: scale(1.12);
+    background: var(--btn-hover);
+    color: #fff;
+  }
+}
+.product .more {
+  color: var(--accent);
+}
+.product .moreDot {
+  background: var(--accent);
+  color: #fff;
+}
+[data-theme="kingsman"] .moreDot {
+  background: var(--k-cream);
+  color: var(--k-night);
+}
+[data-theme="kingsman"] .product .moreDot {
+  background: var(--k-ember);
+  color: var(--k-night);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- product card ---------- */
+.product {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(63% 63% at 50% 45%, #ffffff 70%, #eef0f6 100%);
+}
+[data-theme="kingsman"] .product {
+  background: radial-gradient(70% 60% at 50% 45%, #ffffff 55%, var(--k-porcelain-2) 100%);
+}
+
+.brand {
+  position: absolute;
+  top: 26px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #111;
+}
+.brandName {
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.brandSub {
+  margin-top: 6px;
+  font-size: 11px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+[data-theme="kingsman"] .brandName {
+  font-weight: 800;
+  font-size: 38px;
+  letter-spacing: 0;
+  color: var(--k-ember-deep);
+}
+[data-theme="kingsman"] .brandSub {
+  letter-spacing: 0.18em;
+  color: var(--k-ink);
+}
+
+.molecule {
+  position: absolute;
+  inset: 22% 6% 26%;
+  background: url("/reference/molecule.svg") center / contain no-repeat;
+  opacity: 0.35;
+}
+[data-theme="kingsman"] .molecule {
+  background: radial-gradient(closest-side, rgba(242, 106, 27, 0.2), transparent 70%);
+  opacity: 1;
+}
+
+.productImg {
+  position: absolute;
+  left: 50%;
+  top: 47%;
+  width: 180px;
+  transform: translate(-50%, -50%) rotate(-7deg);
+  filter: drop-shadow(-24px 30px 26px rgba(0, 0, 0, 0.22));
+}
+[data-theme="kingsman"] .productImg {
+  width: 300px;
+  transform: translate(-50%, -50%) rotate(-4deg);
+  filter: drop-shadow(-10px 28px 26px rgba(60, 30, 10, 0.28));
+}
+.productImg img {
+  width: 100%;
+  height: auto;
+}
+
+.labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.label {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 125px;
+}
+.label[data-slot="0"] {
+  left: 36px;
+  top: 38%;
+}
+.label[data-slot="1"] {
+  right: 30px;
+  top: 27%;
+  align-items: flex-end;
+  text-align: right;
+}
+.label[data-slot="2"] {
+  right: 26px;
+  top: 53%;
+  align-items: flex-end;
+  text-align: right;
+}
+.label[data-slot="3"] {
+  left: 32px;
+  top: 66%;
+}
+.labelName {
+  width: 100%;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #c9ccd6;
+  font-size: 14px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #1e40af;
+}
+[data-theme="kingsman"] .labelName {
+  color: var(--k-ember-deep);
+  border-color: #d8d4ce;
+  font-weight: 700;
+}
+.labelRole {
+  font-size: 12px;
+  line-height: 1.3;
+  letter-spacing: 0.03em;
+  color: #666;
+}
+
+.productText {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 22px;
+  color: #3d3d3d;
+}
+.productTitle {
+  font-size: 40px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.productSub {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #666;
+}
+[data-theme="kingsman"] .productTitle {
+  color: var(--k-ink);
+}
+
+/* ---------- photo card ---------- */
+.photo {
+  position: absolute;
+  inset: 0;
+  background: #111;
+  color: #fff;
+}
+.photoPicture,
+.photoImg {
+  width: 100%;
+  height: 100%;
+}
+.photoImg {
+  object-fit: cover;
+}
+.photoShade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.72) 100%);
+}
+.photoText {
+  position: absolute;
+  left: 28px;
+  right: 28px;
+  bottom: 28px;
+}
+.photoTitle {
+  font-size: 40px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.photoSubtitle {
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.photoLine {
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+[data-theme="kingsman"] .photoSubtitle {
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: 0;
+  color: var(--k-ember-hot);
+}
+
+/* ---------- back face ---------- */
+.backFace {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  background: #fff;
+  color: #111;
+}
+[data-theme="kingsman"] .backFace {
+  background-color: var(--k-carbon);
+  background-image: var(--carbon-weave);
+  background-size: 8px 8px;
+  color: var(--k-cream);
+}
+.backHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.backLogo {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #5b21f0;
+}
+[data-theme="kingsman"] .backLogo {
+  font-weight: 800;
+  font-size: 24px;
+  letter-spacing: 0;
+  color: var(--k-ember);
+}
+.close {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #f1f1f4;
+  transition: background-color 0.25s;
+}
+[data-theme="kingsman"] .close {
+  background: rgba(244, 239, 232, 0.08);
+}
+@media (hover: hover) {
+  .close:hover {
+    background: var(--btn-hover);
+    color: #fff;
+  }
+}
+.backVisual {
+  flex: 1;
+  min-height: 120px;
+  margin: 12px 0 16px;
+  background: url("/reference/molecule.svg") center / contain no-repeat;
+}
+[data-theme="kingsman"] .backVisual {
+  background: url("/media/crest-113.webp") center / auto 78% no-repeat;
+  filter: drop-shadow(0 0 28px rgba(242, 106, 27, 0.35));
+}
+.rows {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+}
+.row dt {
+  font-size: 10px;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #4e5a8a;
+}
+[data-theme="kingsman"] .row dt {
+  color: var(--k-ember);
+}
+.row dd {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+  color: #666;
+}
+[data-theme="kingsman"] .row dd {
+  color: #c9c2b8;
+}
+.row dd.strong {
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: inherit;
+}
+.footnote {
+  margin-top: 14px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #8a8a8a;
+}
+[data-theme="kingsman"] .footnote {
+  color: #8f887f;
+}
+
+/* ---------- tablet & mobile ---------- */
+/* tablets and short laptop screens: the whole stack at 84 % */
+@media (max-width: 1199.98px) and (min-width: 768px), (min-width: 768px) and (max-height: 860px) {
+  .section {
+    height: 700px;
+  }
+  .cards {
+    zoom: 0.84;
+  }
+  .prev {
+    left: calc(50% - 300px - 28px);
+  }
+  .next {
+    left: calc(50% + 300px - 28px);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .section {
+    --card-w: 300px;
+    --card-h: 400px;
+    --product-w: 280px;
+    --product-h: 392px;
+    height: 600px;
+  }
+  .halo {
+    width: 900px;
+  }
+  /* arrows side by side under the card, never over it */
+  .prev,
+  .next {
+    top: auto;
+    bottom: 10px;
+    transform: none;
+  }
+  .prev {
+    left: calc(50% - 52px);
+  }
+  .next {
+    left: calc(50% + 8px);
+  }
+  .arrow {
+    width: 44px;
+    height: 44px;
+  }
+  .brand {
+    top: 18px;
+  }
+  .brandName {
+    font-size: 24px;
+  }
+  [data-theme="kingsman"] .brandName {
+    font-size: 34px;
+  }
+  .productImg {
+    width: 118px;
+  }
+  [data-theme="kingsman"] .productImg {
+    width: 190px;
+  }
+  .label {
+    min-width: 92px;
+  }
+  .label[data-slot="0"] {
+    left: 18px;
+  }
+  .label[data-slot="1"] {
+    right: 16px;
+  }
+  .label[data-slot="2"] {
+    right: 14px;
+  }
+  .label[data-slot="3"] {
+    left: 16px;
+  }
+  .labelName {
+    font-size: 11px;
+  }
+  .labelRole {
+    font-size: 10px;
+  }
+  .productTitle,
+  .photoTitle {
+    font-size: 26px;
+  }
+  .productText {
+    left: 18px;
+    bottom: 16px;
+  }
+  .productSub,
+  .photoLine {
+    font-size: 12px;
+  }
+  .photoText {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+  }
+  .photoSubtitle {
+    font-size: 18px;
+  }
+  [data-theme="kingsman"] .photoSubtitle {
+    font-size: 21px;
+  }
+  .more {
+    top: 10px;
+    right: 10px;
+    width: 64px;
+    height: 64px;
+  }
+  .backFace {
+    padding: 16px;
+  }
+  .close {
+    width: 44px;
+    height: 44px;
+  }
+  .backVisual {
+    min-height: 60px;
+    margin: 6px 0 8px;
+  }
+  .rows {
+    gap: 8px;
+  }
+  .row dd {
+    font-size: 11px;
+  }
+  .row dd.strong {
+    font-size: 14px;
+  }
+  .footnote {
+    font-size: 10px;
+    margin-top: 8px;
+  }
+}
+
+/* Kingsman photo cards: the photo keeps a landscape crop close to its native
+   resolution (sharp on HiDPI screens), the copy sits on the box's carbon. */
+[data-theme="kingsman"] .photo {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--k-carbon);
+  background-image: var(--carbon-weave);
+  background-size: 8px 8px;
+}
+[data-theme="kingsman"] .photoPicture {
+  height: 60%;
+  flex: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 82%, transparent);
+  mask-image: linear-gradient(180deg, #000 82%, transparent);
+}
+[data-theme="kingsman"] .photoShade {
+  display: none;
+}
+[data-theme="kingsman"] .photoText {
+  position: static;
+  margin-top: auto;
+  padding: 0 28px 30px;
+}
+[data-theme="kingsman"] .photoLine {
+  color: #c9c2b8;
+}
+@media (max-width: 767.98px) {
+  [data-theme="kingsman"] .photoText {
+    padding: 0 20px 20px;
+  }
+}

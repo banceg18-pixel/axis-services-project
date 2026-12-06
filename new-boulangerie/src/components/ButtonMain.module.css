@@ -1,0 +1,16 @@
+/* framer-cXo6S: 11abo5p (Container) / 1mm4i2c (Icon Base) */
+.button { display: inline-flex; cursor: pointer; text-decoration: none; }
+.container { display: flex; align-items: center; gap: 12px; padding: 4px 20px 4px 4px; border-radius: 1000px; background: var(--c-cream); box-shadow: inset -2px -2px 4px rgba(0, 0, 0, 0.35); }
+.on { padding: 4px 4px 4px 20px; }
+.on .icon { order: 1; }
+.on .label { order: 0; }
+.icon { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 12px; border-radius: 1000px; background: var(--c-pink-light); flex: none; }
+.icon svg { width: 20px; height: 20px; fill: none; stroke: var(--c-navy); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.label { white-space: pre; display: block; }
+.pink .container { background: var(--c-pink); }
+.pink .label { color: var(--c-cream); }
+@media (max-width: 1199.98px) {
+  .container { padding: 4px 16px 4px 4px; }
+  .icon { width: 40px; height: 40px; }
+  .icon svg { width: 16px; height: 16px; }
+}

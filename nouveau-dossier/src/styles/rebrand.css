@@ -1,0 +1,280 @@
+/* Contrast fixes for the blue → gold rebrand.
+ *
+ * scripts/recolor-brand.mjs swaps the brand blues (#001F78 navy, #3B82F6) for a
+ * deep gold that reads on white and carries white text. A few accents, however,
+ * were a *light* gold (#AE9A63) placed on the old navy — now light-gold on
+ * deep-gold, which is unreadable. This sheet, loaded last, restores their
+ * legibility without touching the rest of the palette.
+ */
+
+/* The decorative light gold (#AE9A63) is also used as heading text — 2.76:1 on
+ * white, just under the 3:1 large-text threshold. Nudged darker so heading
+ * accents pass, while staying lighter than the deep gold so the two-tone
+ * headings keep their contrast. Backgrounds/borders using it only darken
+ * slightly. */
+:root {
+  --gwk-goud: #9c8548;
+}
+
+/* Deep-gold text on white: keep bold emphasis dark (the light gold #AE9A63 the
+ * theme used for <strong> inside blue text is invisible on white). Weight alone
+ * carries the emphasis. */
+.text--gwk-blauw strong,
+.text--gwk-blauw b {
+  color: inherit;
+}
+
+/* White text on a (now gold) background: its <strong> was the light gold, which
+ * disappears on gold. Use the bright brand yellow so it stands out. */
+.text--wit strong,
+.text--wit b {
+  color: var(--geel);
+}
+
+/* Hero / header banners sit on the gold background; their gold accent word
+ * needs to become bright too. */
+.hero-header__content strong,
+.slider-box strong,
+.swiper-hero .swiper-slide .slider-box strong,
+.page-header strong {
+  color: var(--geel);
+}
+
+/* The gold "1984" mark in the logo used to sit beside the navy wordmark; both
+ * are gold now, so lift the mark to the brighter CTA gold for separation. */
+.main-bar__logo img {
+  /* no-op placeholder: the logo SVG is recoloured at the file level, kept here
+     so the rebrand's logo handling is discoverable in one place. */
+}
+
+/* Links that were the bright blue keep the gold, but underline on hover so they
+ * remain distinguishable from body text now that both are gold. */
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* The footer background was navy and is now deep gold. Its light-grey body text
+ * (#EDEDED / #A8A9AF) and its gold headings become low-contrast on gold, so
+ * force footer text to white and its headings/accents to pure white. */
+.footer,
+.footer p,
+.footer li,
+.footer span,
+.footer a,
+.footer .text--grijs-100,
+.footer .text--grijs-300,
+.footer .text--grijs-500,
+footer,
+footer p,
+footer li,
+footer span,
+footer a {
+  color: #ffffff;
+}
+
+.footer h1,
+.footer h2,
+.footer h3,
+.footer h4,
+.footer strong,
+.footer b,
+.footer .text--gwk-goud,
+.footer .hx,
+footer h3,
+footer h4,
+footer strong {
+  color: #ffffff;
+}
+
+/* Keep a hint of hierarchy: sub-labels slightly dimmed but still readable
+ * (#f0e9d8 on deep gold ≈ 4.5:1). */
+.footer .footer__subscribe--sub,
+.footer small,
+footer small {
+  color: #f0e9d8;
+}
+
+/* --------------------------------------------------------------------------
+ * Header compaction — slimmer logo band + navigation bar
+ *
+ * The source theme gives the logo band 18px top/bottom padding around a 70px
+ * logo, and the nav bar 30px of lead-in above 15px-padded links — a tall,
+ * heavy header. These overrides tighten both bands (padding + logo/icon size)
+ * for a cleaner, more compact look, without touching colours or the top
+ * "Avis clients" bar. `.header` prefixes lift specificity above the theme so
+ * the result no longer depends on stylesheet ordering; HeaderOffset re-measures
+ * the shorter header and shifts the page offset up on its own.
+ * ------------------------------------------------------------------------ */
+
+/* The theme scopes its header rules as `body .header …` (and `body .header--small`
+ * for the scrolled state), a higher specificity than a plain class override can
+ * reach cleanly. These few deliberate declarations use `!important` — as the
+ * project's other layout guards do — so the compaction wins the cascade in every
+ * header state without having to mirror each scoped variant. */
+
+/* Logo band: tighter vertical padding + smaller wordmark (desktop). */
+.header .main-bar .col-lg-12 {
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+}
+.header .main-bar__logo img {
+  height: 52px !important;
+}
+
+/* Contact / rendez-vous / cart controls: smaller glyphs, tighter spacing. */
+.header .main-bar__menu-icon i {
+  font-size: 24px !important;
+}
+.header .main-bar__menu-icon {
+  margin-right: 22px !important;
+}
+
+@media (max-width: 1023.98px) {
+  .header .main-bar__logo img {
+    height: 40px !important;
+  }
+  .header .main-bar__menu-icon i {
+    font-size: 22px !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .header .main-bar .col-lg-12 {
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
+  .header .main-bar__logo img {
+    height: 34px !important;
+  }
+}
+
+/* Nav bar (desktop only): less lead-in above the menu and slimmer link
+ * hit-boxes. The chevron is absolutely positioned at the link's right edge, so
+ * the right padding must stay wide enough to clear the label (a too-tight value
+ * made the caret overlap the text). The mobile drawer keeps the theme spacing. */
+@media (min-width: 1024px) {
+  .header .bottom-bar ul.main-menu {
+    padding-top: 12px !important;
+  }
+  .header .bottom-bar ul.main-menu li.menu-item > a {
+    position: relative;
+    padding: 9px 24px 9px 12px !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * Mobile / tablet drawer — guarantee a tapped submenu is shown
+ *
+ * On ≤1023.98px the top-level items open a submenu panel via the `.active`
+ * class (React `mobilePath`). This forces that active panel — and its deeper
+ * sub-panel — visible with top priority, so no theme rule, hover state or
+ * fold class can ever leave a tapped submenu hidden. Snappy and reliable.
+ * ------------------------------------------------------------------------ */
+@media (max-width: 1023.98px) {
+  .header .bottom-bar ul.main-menu li.menu-item ul.menu-item__list.active,
+  .header .bottom-bar ul.main-menu li.menu-item ul.menu-item__list--sub.active {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    transform: none !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * Top bar — slimmer band, "Service client" link + language globe
+ * ------------------------------------------------------------------------ */
+
+/* Slimmer band + smaller items than the theme's 10px padding. */
+.header .top-bar {
+  padding: 6px 0 !important;
+}
+.header .top-bar .trust-badge {
+  font-size: 12px;
+}
+.header .top-bar ul.top-menu li a,
+.header .top-bar ul.usp-list li a {
+  font-size: 13px;
+}
+/* Comfortable gap between the text links and the globe. */
+.header .top-bar ul.top-menu li.top-menu__item--text {
+  margin-right: 22px;
+}
+
+/* Language globe: visible at every width, and revealed on hover (the theme only
+ * opened it on focus/click). `.top-menu__language-picker` is already fully
+ * styled by the theme — we only trigger its visible state. */
+.header .top-bar ul.top-menu li.top-menu__select-language {
+  display: block;
+  cursor: pointer;
+}
+.header .top-bar ul.top-menu li.top-menu__select-language:hover .top-menu__language-picker,
+.header .top-bar ul.top-menu li.top-menu__select-language:focus-within .top-menu__language-picker {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(10px);
+  pointer-events: auto;
+}
+/* Currently selected language stands out in the list. */
+.top-menu__language-picker .wpml-ls-item.is-active .wpml-ls-native {
+  font-weight: 700;
+  color: var(--gwk-goud);
+}
+
+/* Phone (≤767px): the top bar keeps ONLY the language globe — the "Contact" and
+ * "Service client" text, the USP list and the trust badge all fold away. */
+@media (max-width: 767.98px) {
+  .header .top-bar {
+    display: block !important;
+    padding: 4px 0 !important;
+  }
+  .header .top-bar .usp-list,
+  .header .top-bar .trust-badge,
+  .header .top-bar ul.top-menu li.top-menu__item--text {
+    display: none !important;
+  }
+  .header .top-bar ul.top-menu {
+    margin-left: auto;
+  }
+  .header .top-bar ul.top-menu li.top-menu__select-language {
+    display: block !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * Home hero — fill the screen below the fixed header
+ *
+ * The theme caps the hero at `clamp(400px, 100vh - 200px, 600px)`, sized for
+ * the old ~200px header and never taller than 600px, which left empty space
+ * under it on large screens. Scoped to the home hero (page.tsx wraps it in
+ * `.home-hero`), the buy page's (`.buy-hero`, BuyLandingPage.tsx) and the sell
+ * pages' (first section of `.vendre-page-content`), it now
+ * fills the exact viewport height left below the header — the background
+ * photo (object-fit: cover) scales to match.
+ *
+ * Desktop only: below 1024px the theme switches the hero to a stacked layout
+ * (image on top, blue panel underneath, natural height). Forcing a full-viewport
+ * height there would leave a tall empty band, so the override stays desktop-scoped. */
+@media (min-width: 1024px) {
+  .home-hero .glb-pagina-header .hero-header,
+  .home-hero .hero-header,
+  .buy-hero .hero-header,
+  .vendre-page-content > .glb-pagina-header:first-child .hero-header {
+    height: calc(100vh - var(--cdo-header-height, 160px)) !important;
+    height: calc(100dvh - var(--cdo-header-height, 160px)) !important;
+    max-height: none !important;
+    min-height: 420px;
+  }
+}
+
+/* The yellow CTA button carried navy text, now recoloured to gold — gold on
+ * yellow is unreadable. Restore a very dark ink so it reads on the yellow. */
+.button--cta,
+.button--cta:hover,
+.button--cta:focus,
+.button--cta:active,
+a.button--cta,
+.cta-geel,
+.button.cta-geel {
+  color: #2e2400 !important;
+}

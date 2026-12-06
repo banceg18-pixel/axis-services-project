@@ -1,0 +1,39 @@
+{
+  "slug": "contact",
+  "title": "Kontakt",
+  "data": {
+    "formTitle": "Kontaktformular",
+    "infoTitle": "Unsere Kontaktdaten",
+    "address": {
+      "title": "Adresse",
+      "lines": [
+        "Friedrichstraße 176-179",
+        "10117 Berlin",
+        "Deutschland"
+      ]
+    },
+    "phone": {
+      "title": "Telefon",
+      "value": "+49 179 3516849",
+      "tel": "+491793516849",
+      "note": "Montag bis Samstag von 9:00 bis 19:00 Uhr"
+    },
+    "email": {
+      "title": "E-Mail",
+      "value": "contacts@destocktatos.com",
+      "note": "Wir antworten in der Regel innerhalb von 24 Stunden"
+    },
+    "hours": {
+      "title": "Öffnungszeiten",
+      "value": "Montag - Samstag: 09:00 - 19:00 Uhr"
+    },
+    "urgent": {
+      "title": "Dringende Unterstützung?",
+      "text": "Unser Kundenservice steht Ihnen gerne zur Verfügung.",
+      "cta": "Problem melden",
+      "link": "/signaler-bug"
+    },
+    "mapTitle": "Unser Standort in Berlin",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Friedrichstraße+176-179+10117+Berlin&output=embed"
+  }
+}

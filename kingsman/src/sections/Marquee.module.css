@@ -1,0 +1,109 @@
+/* Logobar: 204 px, eyebrow 55 px from top, band centred, 1 px rule (measured) */
+.marquee {
+  position: relative;
+  height: 204px;
+  padding-top: 52px;
+  border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+  text-align: center;
+  color: #d2d6e2;
+}
+
+[data-theme="kingsman"] .eyebrow {
+  color: var(--eyebrow);
+}
+
+.viewport {
+  margin-top: 46px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: marquee var(--marquee-duration, 60s) linear infinite;
+}
+
+.marquee[data-paused] .track {
+  animation-play-state: paused;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+}
+
+.item {
+  flex: none;
+  min-width: 148px;
+  padding-inline: 36px;
+  text-align: center;
+  font-size: 22px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #555b66;
+  white-space: nowrap;
+}
+
+/* reference: alternate "masthead" styles so the placeholders read as logos */
+[data-theme="reference"] .item[data-variant="1"] {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+[data-theme="reference"] .item[data-variant="2"] {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 18px;
+}
+
+/* Kingsman: brand values set like a seal, separated by an ember diamond */
+[data-theme="kingsman"] .item {
+  position: relative;
+  padding-inline: 34px;
+  font-size: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--k-ink);
+}
+[data-theme="kingsman"] .item[data-variant="1"] {
+  font-weight: 800;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 20px;
+  color: var(--k-ember-deep);
+}
+[data-theme="kingsman"] .item::after {
+  content: "";
+  position: absolute;
+  right: -4px;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  background: var(--k-ember);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .marquee {
+    height: 168px;
+    padding-top: 40px;
+  }
+  .viewport {
+    margin-top: 34px;
+  }
+  .item {
+    font-size: 18px;
+    padding-inline: 24px;
+  }
+}

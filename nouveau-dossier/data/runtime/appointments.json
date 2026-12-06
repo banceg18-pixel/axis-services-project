@@ -1,0 +1,50 @@
+[
+  {
+    "id": "3132fae1-08cc-45d7-8cc4-6a62427b249e",
+    "reference": "RDV-MU9IIYBZ-D86B",
+    "createdAt": "2026-09-20T07:46:33.167Z",
+    "locationId": "13137",
+    "locationTitle": "Gerpinnes",
+    "date": "2026-09-22",
+    "time": "09:30",
+    "purpose": "estimation",
+    "firstName": "Paul",
+    "lastName": "Durand",
+    "email": "paul.durand@example.com",
+    "phone": null,
+    "notes": null,
+    "status": "booked"
+  },
+  {
+    "id": "937a67f5-f5ba-4562-ba55-5a6ad00119c2",
+    "reference": "RDV-MU9NZFX0-606F",
+    "createdAt": "2026-09-20T10:19:20.532Z",
+    "locationId": "13137",
+    "locationTitle": "Gerpinnes",
+    "date": "2026-09-22",
+    "time": "10:00",
+    "purpose": "estimation",
+    "firstName": "Paul",
+    "lastName": "Durand",
+    "email": "paul.durand@example.com",
+    "phone": null,
+    "notes": null,
+    "status": "booked"
+  },
+  {
+    "id": "b8752ea4-78f3-4da7-bcf0-0eeec212738f",
+    "reference": "RDV-MU9OTAJD-E4F4",
+    "createdAt": "2026-09-20T10:42:33.241Z",
+    "locationId": "13137",
+    "locationTitle": "Gerpinnes",
+    "date": "2026-09-22",
+    "time": "10:30",
+    "purpose": "estimation",
+    "firstName": "Paul",
+    "lastName": "Durand",
+    "email": "paul.durand@example.com",
+    "phone": null,
+    "notes": null,
+    "status": "booked"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "name": "saro-clone",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "har": "node scripts/record-har.mjs",
+    "determinism": "node scripts/check-determinism.mjs",
+    "extract": "node scripts/extract.mjs",
+    "audit": "node scripts/audit.mjs",
+    "comportements": "node scripts/comportements.mjs",
+    "report": "node scripts/report.mjs",
+    "assets": "node scripts/assets.mjs",
+    "shots:ref": "node scripts/shots.mjs original",
+    "shots:clone": "node scripts/shots.mjs clone",
+    "snapshot": "node scripts/snapshot.mjs",
+    "state:diff": "node scripts/state-diff.mjs",
+    "compare": "node scripts/compare.mjs",
+    "curves": "node scripts/compare-curves.mjs",
+    "code:compare": "node scripts/compare-code-components.mjs",
+    "interact": "node scripts/interact-diff.mjs",
+    "test:e2e": "node --test tests/functional/*.test.mjs",
+    "test:diff": "node --test tests/scenarios/*.test.mjs",
+    "check:launch": "node scripts/check-launch.mjs"
+  },
+  "dependencies": {
+    "marked": "^18.4.0",
+    "motion": "^14.14.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "node-html-parser": "^9.0.10",
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.65.2",
+    "pngjs": "^7.0.0",
+    "prettier": "^3.10.2",
+    "sharp": "^0.35.6",
+    "typescript": "^5"
+  }
+}

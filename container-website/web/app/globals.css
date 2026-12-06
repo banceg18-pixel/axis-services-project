@@ -1,0 +1,278 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------ *
+ * "Container" design system — semantic tokens.
+ * Primitive scales (cobalt/lime/steel/carbon/hazard/red) are resolved
+ * inline to concrete hex here; components only ever use the semantic
+ * roles exposed through Tailwind (surface, ink, primary, accent…).
+ * Light theme on :root, dark theme under .dark (opt-in, not auto).
+ * ------------------------------------------------------------------ */
+:root {
+  --c-surface: #f5f5f9;          /* steel-50  */
+  --c-surface-raised: #ffffff;   /* steel-0   */
+  --c-surface-sunken: #e6e6ee;   /* steel-100 */
+  --c-surface-brand: #121212;    /* Simon Transit charcoal */
+  --c-surface-inverse: #2a2928;  /* carbon-700 */
+
+  --c-line: #d3d3dd;             /* steel-200 */
+  --c-line-strong: #737382;      /* steel-500 */
+
+  --c-ink: #1b1b23;              /* steel-900 */
+  --c-ink-muted: #595968;        /* steel-600 */
+  --c-ink-inverse: #f5f5f9;      /* steel-50  */
+  --c-ink-inverse-muted: #b6b6c2;/* steel-300 */
+
+  --c-on-brand: #ffffff;         /* steel-0   */
+
+  --c-primary: #e9021e;          /* Simon Transit red */
+  --c-primary-hover: #c10019;    /* red, darker */
+  --c-primary-soft: #ffe8ea;     /* red, tint */
+  --c-on-primary: #ffffff;       /* steel-0   */
+  --c-link: #c10019;             /* red, darker */
+
+  --c-accent: #e9021e;           /* red (no yellow on the site) */
+  --c-accent-hover: #c10019;     /* red, darker */
+  --c-accent-soft: #ffe8ea;      /* red, tint */
+  --c-accent-ink: #a50016;       /* red, ink */
+  --c-on-accent: #ffffff;        /* white */
+
+  --c-hazard: #737382;           /* neutral (no yellow) */
+  --c-hazard-soft: #ececf2;      /* neutral tint */
+  --c-hazard-ink: #3d3d4a;       /* neutral ink */
+  --c-on-hazard: #ffffff;        /* white */
+
+  --c-danger: #cc2823;           /* red-600 */
+  --c-danger-soft: #fff2f0;      /* red-50  */
+  --c-danger-ink: #aa1f1b;       /* red-700 */
+  --c-on-danger: #ffffff;        /* steel-0 */
+
+  --c-info-soft: #f4f6ff;        /* cobalt-50  */
+  --c-info-ink: #3036a5;         /* cobalt-700 */
+
+  --c-focus: #e9021e;            /* red */
+
+  --shadow-sm: 0 1px 2px #1b1b2314, 0 1px 3px #1b1b231f;
+  --shadow-md: 0 2px 4px #1b1b2314, 0 8px 20px -4px #1b1b2326;
+  --shadow-lg: 0 4px 10px #1b1b231a, 0 20px 44px -8px #1b1b2338;
+  --ring-focus: 0 0 0 2px #ffffff, 0 0 0 4px #e9021e;
+  --ring-focus-inverse: 0 0 0 3px #ffffff;
+}
+
+.dark {
+  --c-surface: #101016;
+  --c-surface-raised: #1b1b23;
+  --c-surface-sunken: #0a0a0f;
+  --c-surface-brand: #222584;
+  --c-surface-inverse: #1b1a19;
+
+  --c-line: #2c2b35;
+  --c-line-strong: #737382;
+
+  --c-ink: #f5f5f9;
+  --c-ink-muted: #b6b6c2;
+  --c-ink-inverse: #f5f5f9;
+  --c-ink-inverse-muted: #b6b6c2;
+
+  --c-on-brand: #ffffff;
+
+  --c-primary: #788cf0;
+  --c-primary-hover: #a9bafe;
+  --c-primary-soft: #0e113e;
+  --c-on-primary: #101016;
+  --c-link: #a9bafe;
+
+  --c-accent: #b0e15d;
+  --c-accent-hover: #c0ed7b;
+  --c-accent-soft: #1c2904;
+  --c-accent-ink: #c0ed7b;
+  --c-on-accent: #101016;
+
+  --c-hazard: #f4c423;
+  --c-hazard-soft: #4f3d01;
+  --c-hazard-ink: #fed252;
+  --c-on-hazard: #101016;
+
+  --c-danger: #cc2823;
+  --c-danger-soft: #5f120e;
+  --c-danger-ink: #fe9689;
+  --c-on-danger: #ffffff;
+
+  --c-info-soft: #0e113e;
+  --c-info-ink: #cfd9ff;
+
+  --c-focus: #a9bafe;
+
+  --shadow-sm: 0 1px 2px #00000099;
+  --shadow-md: 0 8px 20px -4px #000000b3;
+  --shadow-lg: 0 20px 44px -8px #000000cc;
+  --ring-focus: 0 0 0 2px #101016, 0 0 0 4px #a9bafe;
+  --ring-focus-inverse: 0 0 0 3px #ffffff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface text-ink font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display uppercase;
+    text-wrap: balance;
+  }
+  /* Keyboard focus — cobalt ring that follows the element's radius. */
+  :focus-visible {
+    outline: none;
+    box-shadow: var(--ring-focus);
+  }
+  .ct-on-dark :focus-visible {
+    box-shadow: var(--ring-focus-inverse);
+  }
+  ::selection {
+    background: #4e5dd6;
+    color: #ffffff;
+  }
+}
+
+@layer components {
+  .container-px {
+    @apply mx-auto w-full max-w-content px-4 md:px-6;
+  }
+
+  /* --- Display (Barlow Condensed, uppercase) --- */
+  .t-display-xl {
+    font-family: var(--font-display), "Barlow Condensed", sans-serif;
+    font-weight: 700; text-transform: uppercase; letter-spacing: -0.005em;
+    font-size: 32px; line-height: 34px;
+  }
+  .t-display-lg {
+    font-family: var(--font-display), "Barlow Condensed", sans-serif;
+    font-weight: 700; text-transform: uppercase; letter-spacing: -0.005em;
+    font-size: 40px; line-height: 42px;
+  }
+  .t-h1 {
+    font-family: var(--font-display), "Barlow Condensed", sans-serif;
+    font-weight: 600; text-transform: uppercase;
+    font-size: 36px; line-height: 40px;
+  }
+  .t-h2 {
+    font-family: var(--font-display), "Barlow Condensed", sans-serif;
+    font-weight: 600; text-transform: uppercase;
+    font-size: 28px; line-height: 32px;
+  }
+  .t-h3 {
+    font-family: var(--font-display), "Barlow Condensed", sans-serif;
+    font-weight: 600; text-transform: uppercase;
+    font-size: 24px; line-height: 28px;
+  }
+  .t-h4 {
+    font-family: var(--font-display), "Barlow Condensed", sans-serif;
+    font-weight: 600; text-transform: uppercase; letter-spacing: 0.02em;
+    font-size: 20px; line-height: 24px;
+  }
+  @media (min-width: 640px) {
+    .t-display-xl { font-size: 64px; line-height: 60px; }
+    .t-display-lg { font-size: 56px; line-height: 56px; }
+    .t-h1 { font-size: 48px; line-height: 48px; }
+    .t-h2 { font-size: 36px; line-height: 40px; }
+    .t-h3 { font-size: 26px; line-height: 30px; }
+  }
+  @media (min-width: 1024px) {
+    .t-display-xl { font-size: 88px; line-height: 80px; }
+    .t-display-lg { font-size: 64px; line-height: 60px; }
+  }
+
+  /* --- Text (Barlow) --- */
+  .t-lead { font-size: 20px; line-height: 30px; font-weight: 400; }
+  .t-body-lg { font-size: 18px; line-height: 28px; font-weight: 400; }
+  .t-body { font-size: 16px; line-height: 24px; font-weight: 400; }
+  .t-body-sm { font-size: 14px; line-height: 20px; font-weight: 400; }
+  .t-label { font-size: 14px; line-height: 20px; font-weight: 600; }
+  .t-caption { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.01em; }
+
+  /* --- Technical (IBM Plex Mono) --- */
+  .t-eyebrow {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 12px; line-height: 16px; font-weight: 500;
+    letter-spacing: 0.16em; text-transform: uppercase;
+  }
+  .t-code {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 16px; line-height: 20px; font-weight: 500; letter-spacing: 0.06em;
+  }
+  .t-data {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 14px; line-height: 20px; font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+  .tnum { font-variant-numeric: tabular-nums; }
+
+  /* Wordmark used where no logo file exists (SiteHeader, footer). */
+  .ct-wordmark {
+    font-family: var(--font-display), "Barlow Condensed", sans-serif;
+    font-weight: 800; text-transform: uppercase; letter-spacing: 0.01em;
+    line-height: 1;
+  }
+
+  /* Corrugated-steel rib — product-visual placeholder, never behind text. */
+  .ct-corrugated {
+    background-image: repeating-linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.16) 0px,
+      rgba(0, 0, 0, 0.16) 1px,
+      rgba(255, 255, 255, 0.10) 1px,
+      rgba(255, 255, 255, 0.10) 7px,
+      rgba(0, 0, 0, 0.06) 7px,
+      rgba(0, 0, 0, 0.06) 14px
+    );
+  }
+
+  /* Hazard stripes — crane-hook yellow over carbon, at most one zone/screen. */
+  .ct-hazard {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      #f4c423 0px,
+      #f4c423 16px,
+      #2a2928 16px,
+      #2a2928 32px
+    );
+  }
+}
+
+/* ------------------------------------------------------------------ *
+ * Motion — light scroll-reveal + helpers. All transitions are short
+ * (120–220ms, ease-out) and limited to transform/opacity. Everything
+ * stops under prefers-reduced-motion.
+ * ------------------------------------------------------------------ */
+@layer utilities {
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform;
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+  .reveal-left { transform: translateX(-28px); }
+  .reveal-right { transform: translateX(28px); }
+  .reveal-left.is-visible,
+  .reveal-right.is-visible { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal,
+  .reveal-left,
+  .reveal-right {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .animate-fade-up { animation: none !important; }
+  * { scroll-behavior: auto !important; }
+}

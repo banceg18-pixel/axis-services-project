@@ -1,0 +1,237 @@
+{
+  "select_language": "Select language",
+  "landing": {
+    "top_bar": "The student loan designed to finance your studies, with no personal guarantor.",
+    "sticky_cta": "Get my loan",
+    "objectif_modal_title": "What type of student loan would you like?",
+    "min_payment_label": "Starting from",
+    "min_payment_suffix": "/month",
+    "taeg_label": "Fixed APR",
+    "taeg_desc": "Fixed Annual Percentage Rate, excluding optional insurance. Non-contractual example.",
+    "pillars_title": "A loan for every project.",
+    "pillar_cta": "Get a loan",
+    "pillar_travaux_title": "Tuition fees",
+    "pillar_travaux_desc": "Fund your tuition and enrollment fees without waiting on family support.",
+    "pillar_auto_title": "Student housing",
+    "pillar_auto_desc": "Deposit, first rent, move-in costs: a helping hand to get settled.",
+    "pillar_tresorerie_title": "Laptop & supplies",
+    "pillar_tresorerie_desc": "Computer, supplies or equipment needed for your studies.",
+    "pillar_vacances_title": "Driving licence",
+    "pillar_vacances_desc": "Fund your driving licence to gain independence during your studies.",
+    "how_title": "A financing solution built around student life.",
+    "step1_title": "Dedicated to students",
+    "step1_text": "A product designed for the expenses tied to your studies.",
+    "step2_title": "No personal guarantor",
+    "step2_text": "No personal guarantor is required under the offer, subject to the applicable conditions.",
+    "step3_title": "Clearly explained terms",
+    "step3_text": "Amount, duration, rate, total cost and repayment must be understandable before any decision.",
+    "step4_title": "Fast response",
+    "step4_text": "An initial reply within 24 business hours of your request, so you can move forward without waiting.",
+    "how_bottom_title": "A loan remains a financial commitment.",
+    "how_bottom_text": "Before committing, check the borrowed amount, the rate, the total cost, the duration, the monthly payments and the repayment terms. Only borrow what your situation allows you to repay.",
+    "reviews_title": "Reviews & testimonials",
+    "footer_legal": "Legal Notice",
+    "footer_privacy": "Privacy",
+    "review_0_name": "Camille R.",
+    "review_0_text": "\"Thanks to them, I could pay my tuition fees without waiting on my parents. Application processed in a week, lovely advisor.\"",
+    "review_1_name": "Thomas D.",
+    "review_1_text": "\"A student with no guarantor, I thought nobody would approve my file. StudCredit said yes within days, no hassle.\"",
+    "review_2_name": "Hakim B.",
+    "review_2_text": "\"I funded my year abroad without my parents having to guarantee anything. Simple, fast, transparent from start to finish.\"",
+    "review_3_name": "Sophie M.",
+    "review_3_text": "\"The simulator gave me a clear idea right away. The advisor did the rest, almost effortlessly on my part.\"",
+    "review_4_name": "Jules P.",
+    "review_4_text": "\"Rejected by my usual student bank, accepted in 3 weeks with them, at a much better rate. Thanks.\"",
+    "review_5_name": "Aïcha D.",
+    "review_5_text": "\"The client portal is super well done. You know exactly where your file is, no need to follow up with the advisor every morning.\""
+  },
+  "simulator": {
+    "title": "Simulate your student loan",
+    "project_type": "Project type",
+    "project_placeholder": "Select the loan purpose",
+    "amount": "Desired amount",
+    "duration": "Repayment term",
+    "duration_months": "{{n}} months",
+    "duration_years": "{{n}} years",
+    "cta_continue": "Continue",
+    "cta_loading": "Preparing…",
+    "motifs": {
+      "travaux": "Tuition fees",
+      "auto": "Student housing",
+      "tresorerie": "Laptop & supplies",
+      "vacances": "Driving licence",
+      "autre": "Other student need"
+    }
+  },
+  "form": {
+    "continue": "Continue",
+    "back": "Back",
+    "submit": "Submit my application",
+    "processing": "Processing…"
+  },
+  "form_steps": {
+    "prequal": "Pre-qualification",
+    "identite": "Personal information",
+    "situation": "Financial situation",
+    "projet": "Your project",
+    "documents": "Supporting documents"
+  },
+  "prequal": {
+    "pro_status": "Employment status",
+    "housing_status": "Current housing status",
+    "income": "Monthly net income (before tax)",
+    "charges": "Monthly expenses (current loans)",
+    "pro_options": {
+      "cdi": "Permanent employee / Civil servant",
+      "cdd": "Fixed-term / Temporary employee",
+      "independant": "Self-employed / Business owner",
+      "retraite": "Retired",
+      "autre": "Other"
+    },
+    "housing_options": {
+      "proprietaire": "Owner",
+      "locataire": "Tenant",
+      "heberge": "Housed free of charge"
+    }
+  },
+  "identite": {
+    "identity_card": "Identity",
+    "validate_section": "Confirm",
+    "contact_card": "Contact details",
+    "address_card": "Residential address",
+    "civility": "Title",
+    "select": "Select",
+    "firstname": "First name",
+    "lastname": "Last name",
+    "birthdate": "Date of birth",
+    "birthplace": "Place of birth",
+    "birthplace_placeholder": "City of birth",
+    "email": "Email address",
+    "phone": "Phone number",
+    "address": "Address",
+    "address_placeholder": "12 Downing Street",
+    "zipcode": "ZIP / Postal code",
+    "city": "City",
+    "city_placeholder": "London",
+    "civility_options": {
+      "M.": "Mr.",
+      "Mme": "Mrs."
+    }
+  },
+  "situation": {
+    "info_title": "Good to know",
+    "info_body": "This information helps us analyze your repayment capacity securely.",
+    "employer": "Employer",
+    "employer_placeholder": "Company name",
+    "seniority": "Seniority",
+    "seniority_current": "Seniority in current situation",
+    "housing": "Housing status",
+    "anciennete_options": {
+      "moins6mois": "Less than 6 months",
+      "6a12mois": "6 to 12 months",
+      "1a3ans": "1 to 3 years",
+      "3a5ans": "3 to 5 years",
+      "plus5ans": "More than 5 years"
+    },
+    "housing_options": {
+      "proprietaire": "Owner",
+      "locataire": "Tenant",
+      "heberge": "Housed (free)"
+    }
+  },
+  "projet": {
+    "simulation_title": "Selected simulation",
+    "amount": "Amount",
+    "duration": "Duration",
+    "monthly": "Monthly payment",
+    "credit_cost": "Total cost of credit",
+    "motif_label": "Loan purpose",
+    "motifs": {
+      "travaux": "Tuition fees",
+      "auto": "Student housing",
+      "tresorerie": "Laptop & supplies",
+      "vacances": "Driving licence",
+      "autre": "Other student need"
+    }
+  },
+  "documents": {
+    "intro": "To finalize the review of your file, please send us the documents below.",
+    "security_title": "Bank-grade security guaranteed",
+    "security_body": "Your documents are end-to-end encrypted and only accessible to authorized personnel.",
+    "id_type_label": "Type of ID document",
+    "verified": "Verified",
+    "replace": "Replace",
+    "drag_drop": "Drag and drop your document here",
+    "browse": "browse your files",
+    "file_hint": "PDF, JPG, PNG · Max. 10 MB",
+    "school_title": "Proof of enrollment",
+    "school_subtitle": "Less than 3 months old, it proves your student status.",
+    "id_title": "Identity document",
+    "id_subtitle": "National ID card, passport or residence permit.",
+    "residence_title": "Proof of address",
+    "residence_subtitle": "Less than 3 months old, in your name.",
+    "residence_tooltip": "Utility bill (electricity, internet), lease agreement, proof of residency certificate, or any other document proving your home address.",
+    "id_types": {
+      "cni": "National ID card",
+      "passeport": "Passport",
+      "titre_sejour": "Residence permit"
+    },
+    "consent_title": "Consent & validation",
+    "consent1": "I certify that the information provided is accurate.",
+    "consent2": "I accept the Terms and Conditions and the privacy policy of {{brand}}.",
+    "consent3": "I consent to the use of my data to process my application (GDPR).",
+    "privacy_policy": "Read the privacy policy"
+  },
+  "success_popup": {
+    "title": "Your application has been created",
+    "body": "All you need to do now is check your inbox for all the details about your application.",
+    "cta": "Ok"
+  },
+  "otp": {
+    "title": "Security Verification",
+    "email_fallback": "your email address",
+    "subtitle1": "A verification code has been sent to",
+    "subtitle2": "Enter it below to confirm your request.",
+    "error_send": "Failed to send code.",
+    "resend_success": "A new code has been sent.",
+    "error_resend": "Failed to resend.",
+    "validating": "Validating...",
+    "validate_button": "Validate code",
+    "resend_button": "Resend code by email"
+  },
+  "loading": {
+    "title": "Analyzing your file...",
+    "subtitle": "Our tools are securely verifying your documents. This takes less than a minute.",
+    "step_id": "Identity verification",
+    "step_rib": "Proof of address analysis",
+    "step_profile": "Profile evaluation",
+    "step_confirm": "Sending confirmation"
+  },
+  "success": {
+    "title": "Your application has been submitted",
+    "next_steps": "Next steps",
+    "timeline_verif_title": "Document verification",
+    "timeline_verif_desc": "We verify the compliance of your documents.",
+    "timeline_analysis_title": "Financial analysis",
+    "timeline_analysis_desc": "Detailed assessment of your borrowing capacity.",
+    "timeline_contact_title": "Advisor consultation",
+    "timeline_contact_desc": "A dedicated advisor will contact you to validate your project.",
+    "timeline_decision_title": "Decision & Fund release",
+    "timeline_decision_desc": "Official contract issuance and bank transfer to your account.",
+    "amount": "Amount",
+    "duration": "Duration",
+    "monthly": "Monthly",
+    "confirmation_sent": "Confirmation sent to",
+    "dossier_number": "Application number",
+    "home": "Back to Home"
+  },
+  "app": {
+    "motif_required": "Reason required",
+    "error_session": "Session expired. Start over from home.",
+    "not_found_title": "Page not found",
+    "not_found_body": "This path does not exist or your session expired.",
+    "home_button": "Back to Home",
+    "error_network": "Unable to contact server. Check your connection.",
+    "loading": "Loading..."
+  }
+}

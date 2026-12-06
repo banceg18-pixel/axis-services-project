@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 68" width="64" height="68" role="img" aria-labelledby="foxbikeLogoTitle">
+  <title id="foxbikeLogoTitle">Foxbike</title>
+  <defs>
+    <linearGradient id="foxbikeGrad" x1="8" y1="10" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1a93ab"/>
+      <stop offset="1" stop-color="#16222d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ears (drawn behind the wheel/head so only the tips peek out) -->
+  <polygon points="14,7 30,17 17,29" fill="#c7e832"/>
+  <polygon points="50,7 34,17 47,29" fill="#c7e832"/>
+
+  <!-- head / wheel -->
+  <circle cx="32" cy="37" r="25" fill="url(#foxbikeGrad)"/>
+  <circle cx="32" cy="37" r="25" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- eyes -->
+  <polygon points="21,28 28,26 24,32" fill="#16222d"/>
+  <polygon points="43,28 36,26 40,32" fill="#16222d"/>
+
+  <!-- muzzle -->
+  <polygon points="23,34 41,34 36,49 32,54 28,49" fill="#ffffff"/>
+
+  <!-- nose -->
+  <polygon points="30,45 34,45 32,49" fill="#16222d"/>
+</svg>

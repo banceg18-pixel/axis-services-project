@@ -1,0 +1,3 @@
+.ticker { position: relative; width: 100%; overflow: hidden; display: flex; }
+.track { display: flex; flex: none; will-change: transform; }
+.group { display: flex; flex: none; align-items: center; }

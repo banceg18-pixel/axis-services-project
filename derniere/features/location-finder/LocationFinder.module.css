@@ -1,0 +1,131 @@
+.finder {
+  width: 100%;
+}
+.heading {
+  font: var(--h--large);
+  text-align: center;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+}
+.searchRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+.searchWrap {
+  position: relative;
+  flex: 1;
+  min-width: 240px;
+}
+.searchIcon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--grijs-500);
+}
+.search {
+  width: 100%;
+  border: 1.5px solid var(--grijs-300);
+  border-radius: 4px;
+  padding: 14px 16px 14px 42px;
+  font: 300 1rem/1 var(--font-interstate);
+  color: var(--gwk-blauw);
+}
+.search:focus-visible {
+  outline: 3px solid var(--lichtblauw);
+  outline-offset: 1px;
+  border-color: var(--lichtblauw);
+}
+.count {
+  font-weight: 700;
+  color: var(--grijs-700);
+  font-size: 0.9rem;
+}
+.list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.card {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  border: 1px solid var(--grijs-300);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  background: var(--wit);
+  transition: var(--default-animation);
+}
+.card:hover {
+  border-color: var(--lichtblauw);
+  box-shadow: var(--shadow-card);
+}
+.name {
+  font: var(--h--xx-small);
+  margin-bottom: 0.35rem;
+}
+.name a:hover {
+  color: var(--lichtblauw);
+}
+.address {
+  font: var(--p--small);
+  color: var(--grijs-900);
+  margin-bottom: 0.5rem;
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--grijs-700);
+}
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--rood);
+  display: inline-block;
+}
+.dot[data-open='true'] {
+  background: var(--groen);
+}
+.cardActions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-start;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.phone,
+.rdv,
+.route {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--gwk-blauw);
+  transition: var(--default-animation);
+}
+.phone:hover,
+.rdv:hover,
+.route:hover {
+  color: var(--lichtblauw);
+}
+.rdv {
+  color: var(--lichtblauw);
+}
+.empty {
+  text-align: center;
+  color: var(--grijs-700);
+  padding: 2rem;
+}
+@media (max-width: 767px) {
+  .list {
+    grid-template-columns: 1fr;
+  }
+}

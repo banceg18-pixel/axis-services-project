@@ -1,0 +1,782 @@
+[
+ {
+  "name": "logos/logo",
+  "original": "reference/assets/ICHCOjiffYyd6dVEBljz5mEQE.svg",
+  "width": 250,
+  "height": 133,
+  "bytes": 6341,
+  "widths": [],
+  "pages": [
+   "404",
+   "about",
+   "contact",
+   "home",
+   "legal-term",
+   "product-caramel-drizzle",
+   "product-cocoa-dreamer",
+   "product-creamy-blossom",
+   "product-sugar-cloud",
+   "product-sugared-delight",
+   "product-velvet-sprinkle",
+   "shop",
+   "style-cream-filled",
+   "style-extra-glazed",
+   "style-soft-baked"
+  ]
+ },
+ {
+  "name": "products/creamy-blossom-card",
+  "originalUrl": "https://framerusercontent.com/images/28reBCva0Aw2VfkFrqzIBBrns.png",
+  "original": "reference/assets/28reBCva0Aw2VfkFrqzIBBrns.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 374001,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ],
+  "pages": [
+   "home",
+   "product-caramel-drizzle",
+   "product-cocoa-dreamer",
+   "product-sugar-cloud",
+   "product-sugared-delight",
+   "product-velvet-sprinkle",
+   "shop",
+   "style-cream-filled"
+  ]
+ },
+ {
+  "name": "products/cocoa-dreamer-card",
+  "originalUrl": "https://framerusercontent.com/images/j4WCQsqUzsHlSY9ZfderUjCqfag.png",
+  "original": "reference/assets/j4WCQsqUzsHlSY9ZfderUjCqfag.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 496885,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ],
+  "pages": [
+   "home",
+   "product-caramel-drizzle",
+   "product-creamy-blossom",
+   "product-sugar-cloud",
+   "product-sugared-delight",
+   "product-velvet-sprinkle",
+   "shop",
+   "style-extra-glazed"
+  ]
+ },
+ {
+  "name": "products/velvet-sprinkle-card",
+  "originalUrl": "https://framerusercontent.com/images/Y63R7EDfgP9pI41ETo1wdj0vI.png",
+  "original": "reference/assets/Y63R7EDfgP9pI41ETo1wdj0vI.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 414708,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ],
+  "pages": [
+   "home",
+   "product-caramel-drizzle",
+   "product-cocoa-dreamer",
+   "product-creamy-blossom",
+   "product-sugar-cloud",
+   "product-sugared-delight",
+   "shop",
+   "style-soft-baked"
+  ]
+ },
+ {
+  "name": "products/caramel-drizzle-card",
+  "originalUrl": "https://framerusercontent.com/images/3YHsQp4EM4pLJZBtXotfJreN618.png",
+  "original": "reference/assets/3YHsQp4EM4pLJZBtXotfJreN618.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 385097,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ],
+  "pages": [
+   "home",
+   "product-cocoa-dreamer",
+   "product-creamy-blossom",
+   "product-sugar-cloud",
+   "product-sugared-delight",
+   "product-velvet-sprinkle",
+   "shop",
+   "style-cream-filled"
+  ]
+ },
+ {
+  "name": "products/sugared-delight-card",
+  "originalUrl": "https://framerusercontent.com/images/QXJx7laRBM42yVL2bJo567DGFmw.png",
+  "original": "reference/assets/QXJx7laRBM42yVL2bJo567DGFmw.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 386501,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ],
+  "pages": [
+   "product-caramel-drizzle",
+   "product-cocoa-dreamer",
+   "product-creamy-blossom",
+   "product-velvet-sprinkle",
+   "shop",
+   "style-extra-glazed"
+  ]
+ },
+ {
+  "name": "products/sugar-cloud-card",
+  "originalUrl": "https://framerusercontent.com/images/OjnOC8Be60i1GhbAea3zm31fGN8.png",
+  "original": "reference/assets/OjnOC8Be60i1GhbAea3zm31fGN8.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 329322,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ],
+  "pages": [
+   "shop",
+   "style-extra-glazed"
+  ]
+ },
+ {
+  "name": "team/jennie-vivian",
+  "originalUrl": "https://framerusercontent.com/images/vNwvnF92JLm6J1R62ziy4GMgs5g.png",
+  "original": "reference/assets/vNwvnF92JLm6J1R62ziy4GMgs5g.png",
+  "width": 1320,
+  "height": 1320,
+  "bytes": 400091,
+  "widths": [
+   320,
+   640,
+   960,
+   1320
+  ],
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "name": "team/amelia-hart",
+  "originalUrl": "https://framerusercontent.com/images/kdHf2sPxiUmqht9BwEaAXPX0.png",
+  "original": "reference/assets/kdHf2sPxiUmqht9BwEaAXPX0.png",
+  "width": 1320,
+  "height": 1320,
+  "bytes": 455835,
+  "widths": [
+   320,
+   640,
+   960,
+   1320
+  ],
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "name": "team/isabella-m",
+  "originalUrl": "https://framerusercontent.com/images/3YQQMfaYhjW9YvoY1F8exXYPRs.png",
+  "original": "reference/assets/3YQQMfaYhjW9YvoY1F8exXYPRs.png",
+  "width": 1320,
+  "height": 1320,
+  "bytes": 415270,
+  "widths": [
+   320,
+   640,
+   960,
+   1320
+  ],
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "name": "team/sophie-bennett",
+  "originalUrl": "https://framerusercontent.com/images/MB2qQrjXLFEDdEM68dO19R884.png",
+  "original": "reference/assets/MB2qQrjXLFEDdEM68dO19R884.png",
+  "width": 1320,
+  "height": 1320,
+  "bytes": 341631,
+  "widths": [
+   320,
+   640,
+   960,
+   1320
+  ],
+  "pages": [
+   "about"
+  ]
+ },
+ {
+  "name": "products/croissant-card",
+  "original": "brand/build/products__croissant-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 164851,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/pain-au-chocolat-card",
+  "original": "brand/build/products__pain-au-chocolat-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 180748,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/pain-suisse-card",
+  "original": "brand/build/products__pain-suisse-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 316355,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/pain-aux-raisins-card",
+  "original": "brand/build/products__pain-aux-raisins-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 216878,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/brioche-au-sucre-card",
+  "original": "brand/build/products__brioche-au-sucre-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 204882,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/noeud-cajou-card",
+  "original": "brand/build/products__noeud-cajou-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 234892,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/baguette-classique-card",
+  "original": "brand/build/products__baguette-classique-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 172746,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/baguette-tradition-card",
+  "original": "brand/build/products__baguette-tradition-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 182657,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/paris-brest-card",
+  "original": "brand/build/products__paris-brest-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 228141,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/tarte-citron-card",
+  "original": "brand/build/products__tarte-citron-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 225558,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/cake-marbre-card",
+  "original": "brand/build/products__cake-marbre-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 193042,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/cookie-card",
+  "original": "brand/build/products__cookie-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 151825,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/cro-dog-card",
+  "original": "brand/build/products__cro-dog-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 204619,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/quiche-card",
+  "original": "brand/build/products__quiche-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 150406,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/friand-card",
+  "original": "brand/build/products__friand-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 225031,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "products/sandwich-poulet-card",
+  "original": "brand/build/products__sandwich-poulet-card.png",
+  "width": 2148,
+  "height": 1432,
+  "bytes": 226022,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2148
+  ]
+ },
+ {
+  "name": "home/intro-right",
+  "original": "brand/build/home__intro-right.png",
+  "width": 2400,
+  "height": 2400,
+  "bytes": 2965301,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2400
+  ]
+ },
+ {
+  "name": "home/intro-left",
+  "original": "brand/build/home__intro-left.png",
+  "width": 2400,
+  "height": 2400,
+  "bytes": 2737901,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2400
+  ]
+ },
+ {
+  "name": "home/intro-top",
+  "original": "brand/build/home__intro-top.png",
+  "width": 2400,
+  "height": 2400,
+  "bytes": 1380159,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2400
+  ]
+ },
+ {
+  "name": "loader/donut",
+  "original": "brand/build/loader__donut.png",
+  "width": 1200,
+  "height": 1200,
+  "bytes": 167626,
+  "widths": [
+   320,
+   640,
+   960,
+   1200
+  ]
+ },
+ {
+  "name": "hero/home-hero",
+  "original": "brand/build/hero__home-hero.png",
+  "width": 3840,
+  "height": 2160,
+  "bytes": 380752,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2560
+  ]
+ },
+ {
+  "name": "home/about",
+  "original": "brand/build/home__about.png",
+  "width": 1340,
+  "height": 1674,
+  "bytes": 206647,
+  "widths": [
+   320,
+   640,
+   960,
+   1340
+  ]
+ },
+ {
+  "name": "home/featured-title",
+  "original": "brand/build/home__featured-title.png",
+  "width": 560,
+  "height": 448,
+  "bytes": 33613,
+  "widths": [
+   320,
+   560
+  ]
+ },
+ {
+  "name": "home/quote-1",
+  "original": "brand/build/home__quote-1.png",
+  "width": 1665,
+  "height": 2082,
+  "bytes": 252577,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1665
+  ]
+ },
+ {
+  "name": "home/quote-2",
+  "original": "brand/build/home__quote-2.png",
+  "width": 1665,
+  "height": 2082,
+  "bytes": 250021,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1665
+  ]
+ },
+ {
+  "name": "home/quote-3",
+  "original": "brand/build/home__quote-3.png",
+  "width": 3045,
+  "height": 1713,
+  "bytes": 307293,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2560
+  ]
+ },
+ {
+  "name": "home/cta",
+  "original": "brand/build/home__cta.png",
+  "width": 3840,
+  "height": 2160,
+  "bytes": 494752,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2560
+  ]
+ },
+ {
+  "name": "about/hero",
+  "original": "brand/build/about__hero.png",
+  "width": 1110,
+  "height": 1386,
+  "bytes": 170379,
+  "widths": [
+   320,
+   640,
+   960,
+   1110
+  ]
+ },
+ {
+  "name": "about/banner",
+  "original": "brand/build/about__banner.png",
+  "width": 4320,
+  "height": 2430,
+  "bytes": 672025,
+  "widths": [
+   320,
+   640,
+   960,
+   1440,
+   1920,
+   2560
+  ]
+ },
+ {
+  "name": "about/quality-1",
+  "original": "brand/build/about__quality-1.png",
+  "width": 1147,
+  "height": 1372,
+  "bytes": 121702,
+  "widths": [
+   320,
+   640,
+   960,
+   1147
+  ]
+ },
+ {
+  "name": "about/quality-2",
+  "original": "brand/build/about__quality-2.png",
+  "width": 1024,
+  "height": 1535,
+  "bytes": 158405,
+  "widths": [
+   320,
+   640,
+   960,
+   1024
+  ]
+ },
+ {
+  "name": "about/quality-3",
+  "original": "brand/build/about__quality-3.png",
+  "width": 1254,
+  "height": 1254,
+  "bytes": 145268,
+  "widths": [
+   320,
+   640,
+   960,
+   1254
+  ]
+ },
+ {
+  "name": "about/quality-4",
+  "original": "brand/build/about__quality-4.png",
+  "width": 1087,
+  "height": 1446,
+  "bytes": 142304,
+  "widths": [
+   320,
+   640,
+   960,
+   1087
+  ]
+ },
+ {
+  "name": "team/chef-boulanger",
+  "original": "brand/build/team__chef-boulanger.png",
+  "width": 1320,
+  "height": 1320,
+  "bytes": 152940,
+  "widths": [
+   320,
+   640,
+   960,
+   1320
+  ]
+ },
+ {
+  "name": "team/cheffe-patissiere",
+  "original": "brand/build/team__cheffe-patissiere.png",
+  "width": 1320,
+  "height": 1320,
+  "bytes": 142934,
+  "widths": [
+   320,
+   640,
+   960,
+   1320
+  ]
+ },
+ {
+  "name": "team/responsable-boutique",
+  "original": "brand/build/team__responsable-boutique.png",
+  "width": 1320,
+  "height": 1320,
+  "bytes": 159473,
+  "widths": [
+   320,
+   640,
+   960,
+   1320
+  ]
+ },
+ {
+  "name": "team/tourier",
+  "original": "brand/build/team__tourier.png",
+  "width": 1320,
+  "height": 1320,
+  "bytes": 140232,
+  "widths": [
+   320,
+   640,
+   960,
+   1320
+  ]
+ },
+ {
+  "name": "about/signature",
+  "original": "brand/build/about__signature.png",
+  "width": 832,
+  "height": 468,
+  "bytes": 25336,
+  "widths": [
+   320,
+   640,
+   832
+  ]
+ }
+]

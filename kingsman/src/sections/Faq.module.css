@@ -1,0 +1,124 @@
+.section {
+  position: relative;
+  z-index: 1;
+  padding: 40px 0 var(--section-y);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 64px;
+  max-width: calc(1180px + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.header {
+  position: sticky;
+  top: calc(var(--nav-h) + 24px);
+  align-self: start;
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+}
+
+.item {
+  border-radius: 22px;
+  background: #ffffff;
+  border: 1px solid #e4e1dc;
+  transition: border-color 0.3s var(--ease-framer);
+}
+.item[data-open] {
+  border-color: rgba(184, 69, 26, 0.45);
+}
+
+.q {
+  margin: 0;
+}
+.q button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  min-height: 64px;
+  padding: 18px 20px 18px 24px;
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.35;
+  font-weight: 800;
+}
+.q button:focus-visible {
+  outline-offset: -2px;
+  border-radius: 22px;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(20, 18, 16, 0.06);
+  transition:
+    transform 0.45s var(--ease-out),
+    background-color 0.3s var(--ease-framer),
+    color 0.3s var(--ease-framer);
+}
+.item[data-open] .icon {
+  transform: rotate(135deg);
+  background: var(--k-ember);
+  color: var(--k-night);
+}
+@media (hover: hover) {
+  .q button:hover .icon {
+    background: var(--k-ember);
+    color: var(--k-night);
+  }
+}
+
+/* height animation without measuring: 0fr → 1fr */
+.a {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.5s var(--ease-out);
+}
+.item[data-open] .a {
+  grid-template-rows: 1fr;
+}
+.a > div {
+  overflow: hidden;
+}
+.a p {
+  padding: 0 24px 22px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--fg-muted);
+}
+
+@media (max-width: 899.98px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+  .header {
+    position: static;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .section {
+    padding: 24px 0 var(--section-y);
+  }
+  .q button {
+    font-size: 16px;
+    padding: 16px 16px 16px 18px;
+  }
+  .a p {
+    padding: 0 18px 18px;
+    font-size: 15px;
+  }
+}

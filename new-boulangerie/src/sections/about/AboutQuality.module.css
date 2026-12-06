@@ -1,0 +1,24 @@
+/* Layout derived from reference/css/about.css (1twlpey / 8zmbas / fbk21x, card = framer-4eWgg), de-stickied so blocks grow instead of clipping. */
+.section { display: flex; justify-content: center; align-items: center; gap: 10px; width: 100%; overflow: clip; }
+.container { display: flex; flex-direction: column; align-items: center; flex: 1 0 0; width: 1px; overflow: clip; }
+.text { position: relative; min-height: 100vh; width: 100%; display: flex; flex-direction: row; justify-content: center; align-items: stretch; overflow: clip; flex: none; }
+.bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; }
+.half { width: 50%; }
+.img { position: absolute; top: 0; right: 0; width: 50%; height: 100%; z-index: 0; overflow: clip; }
+.img img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.fold { z-index: 1; } /* folding panel passes over the illustration only — text sits above it (z 2) in the left half */
+.card { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: space-between; gap: 60px; align-items: flex-start; width: 100%; max-width: 1920px; padding: 150px 40px; }
+.title { display: flex; flex-direction: column; gap: 12px; width: 45%; }
+.white { color: var(--fg); }
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .card { padding: 120px 32px; }
+}
+@media (max-width: 809.98px) {
+  .section, .text { flex-direction: column; }
+  .container { flex: none; width: 100%; }
+  .bg { display: none; }
+  /* illustration on top, text on its own solid panel below; the panel grows with its text */
+  .img { position: relative; height: 50vh; width: 100%; top: auto; right: auto; }
+  .card { flex: 1 0 auto; min-height: 50vh; gap: 40px; padding: 24px 20px; background: var(--bg); }
+  .title { width: 100%; }
+}

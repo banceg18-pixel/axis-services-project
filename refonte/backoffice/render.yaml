@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: quotes-generator
+    runtime: docker
+    plan: free
+    healthCheckPath: /login
+    envVars:
+      - key: APP_NAME
+        value: Quotes Generator
+      - key: APP_LOCALE
+        value: fr
+      - key: SESSION_SECURE_COOKIE
+        value: "true"
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: LOG_CHANNEL
+        value: stderr
+      # Aucun e-mail réel n'est envoyé depuis la version de test.
+      - key: MAIL_MAILER
+        value: log
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      # Clé à recopier dans BACKOFFICE_API_KEY côté site (Vercel).
+      - key: SITE_API_KEY
+        generateValue: true

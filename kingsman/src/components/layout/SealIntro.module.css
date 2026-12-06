@@ -1,0 +1,57 @@
+.seal {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: none;
+  place-items: center;
+}
+
+/* shown only when motion is allowed and the intro was not seen this session */
+:global(.motion-ok:not(.intro-seen):not(.motion-fallback)) .seal {
+  display: grid;
+}
+
+.veil {
+  position: absolute;
+  inset: 0;
+  background: #0b0a09;
+}
+
+.frame,
+.crest {
+  grid-area: 1 / 1;
+  position: relative;
+}
+
+.svg {
+  width: 240px;
+  height: 290px;
+  overflow: visible;
+}
+
+.svg rect {
+  fill: none;
+  stroke: #f26a1b;
+  stroke-width: 2.5;
+  filter: drop-shadow(0 0 10px rgba(242, 106, 27, 0.6));
+}
+
+.crest {
+  width: 116px;
+  filter: drop-shadow(0 0 24px rgba(242, 106, 27, 0.45));
+}
+
+.crest img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 767.98px) {
+  .svg {
+    width: 190px;
+    height: 230px;
+  }
+  .crest {
+    width: 92px;
+  }
+}

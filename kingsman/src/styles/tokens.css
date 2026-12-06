@@ -1,0 +1,198 @@
+/*
+ * Design tokens.
+ * Two themes share the same semantic variables:
+ *  - [data-theme="reference"]: structural reproduction of the reference site
+ *  - [data-theme="kingsman"]:  "Noir Coffret, Blanc Sachet" (docs/art-direction.md)
+ * Each section declares its surface (.surface-dark / .surface-light) and reads
+ * the semantic variables, so components never hard-code a colour.
+ */
+
+:root {
+  /* measured on the reference (docs/reference-analysis.md §4) */
+  /* fluid: 16 px on phones → 64 px on large screens */
+  --gutter: clamp(16px, 4.4vw, 64px);
+  /* --bar-h: full-width bar (reference) · --nav-h: space kept free at the top
+     of the page for the floating Kingsman navbar (12 + 68 + 12 px) */
+  --bar-h: 90px;
+  --nav-h: 92px;
+  --radius-card: 24px;
+  --radius-panel: 32px;
+  --radius-pill: 999px;
+  /* rounded ends of the dark panels (hero, story, final call) */
+  --radius-hero: clamp(28px, 3.4vw, 56px);
+  --ease-framer: cubic-bezier(0.2, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --sticky-cta-h: 0px;
+
+  --font-sans: var(--font-nunito), "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* fluid type scale (grows continuously with the screen, no jumps) */
+  --fs-hero: clamp(2.5rem, 1rem + 4.4vw, 5.25rem); /* 40 → 84 */
+  --fs-display: clamp(2.125rem, 1.35rem + 2.6vw, 3.75rem); /* 34 → 60 */
+  --fs-title: clamp(1.625rem, 1.3rem + 1.1vw, 2.375rem); /* 26 → 38 */
+  --fs-subtitle: clamp(1.25rem, 1.1rem + 0.5vw, 1.625rem); /* 20 → 26 */
+  --fs-lead: clamp(1.0625rem, 0.98rem + 0.3vw, 1.25rem); /* 17 → 20 */
+  /* vertical rhythm between sections */
+  --section-y: clamp(72px, 3rem + 5vw, 136px);
+}
+
+@media (max-width: 767.98px) {
+  :root { --bar-h: 66px; --nav-h: 80px; --sticky-cta-h: 76px; }
+}
+/* phones held sideways: compact chrome, no bottom bar */
+@media (orientation: landscape) and (max-height: 520px) {
+  :root { --gutter: 24px; --nav-h: 66px; --sticky-cta-h: 0px; }
+}
+
+/* ---------- Reference palette ---------- */
+/* the reference reproduction keeps its measured typeface (Manrope, loaded in
+   src/app/reference/layout.tsx) */
+[data-theme="reference"] {
+  --font-sans: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  --c-night: #0a3144;
+  --c-blue: #2563eb;
+  --c-blue-deep: #1e40af;
+  --c-sky: #31abe8;
+  --c-teal: #14b8b8;
+
+  --accent-font: var(--font-sans);
+  --accent-style: normal;
+  --accent-weight: inherit;
+  --accent-tracking: inherit;
+  --stat-1: var(--c-teal);
+  --stat-2: var(--c-blue);
+  --stat-3: var(--c-blue-deep);
+  --bento-1: var(--c-sky);
+  --bento-2: var(--c-blue);
+  --bento-3: var(--c-teal);
+  --bento-fg-1: #fff;
+  --bento-fg-2: #fff;
+  --bento-fg-3: #fff;
+  --check: #5b2be0;
+  --halo: rgba(193, 200, 217, 0.5);
+  --bg-text: #ffffff;
+}
+
+[data-theme="reference"] .surface-dark {
+  --bg: var(--c-night);
+  --fg: #ffffff;
+  --fg-muted: rgba(255, 255, 255, 0.86);
+  --eyebrow: #ffffff;
+  --accent: var(--c-sky);
+  --line: rgba(255, 255, 255, 0.18);
+  --btn-bg: var(--c-blue);
+  --btn-fg: #ffffff;
+  --btn-dot: #ffffff;
+  --btn-dot-fg: var(--c-blue);
+  --btn-hover: var(--c-sky);
+  --btn-alt-bg: #ffffff;
+  --btn-alt-fg: #111111;
+  --btn-alt-dot: var(--c-blue);
+  --btn-alt-dot-fg: #ffffff;
+}
+
+[data-theme="reference"] .surface-light {
+  --bg: #ffffff;
+  --fg: #111111;
+  --fg-muted: #666666;
+  --eyebrow: #a3abc2;
+  --accent: var(--c-blue);
+  --line: #e6e8ee;
+  --card: #ffffff;
+  --card-shadow: 0 3px 10px rgba(75, 80, 94, 0.1);
+  --btn-bg: var(--c-blue);
+  --btn-fg: #ffffff;
+  --btn-dot: #ffffff;
+  --btn-dot-fg: var(--c-blue);
+  --btn-hover: var(--c-sky);
+  --btn-alt-bg: #ffffff;
+  --btn-alt-fg: #111111;
+  --btn-alt-dot: var(--c-blue);
+  --btn-alt-dot-fg: #ffffff;
+}
+
+/* ---------- Kingsman palette (sampled from the product photos) ---------- */
+[data-theme="kingsman"] {
+  --k-night: #0b0a09;
+  --k-carbon: #161514;
+  --k-carbon-2: #1f1d1b;
+  --k-ember: #f26a1b;
+  --k-ember-hot: #ff8a2a;
+  --k-ember-deep: #b8451a;
+  --k-porcelain: #f2f2f0;
+  --k-porcelain-2: #e6e7ea;
+  --k-ink: #141210;
+  --k-cream: #f4efe8;
+
+  --accent-font: var(--font-sans);
+  --accent-style: normal;
+  --accent-weight: inherit;
+  --accent-tracking: inherit;
+  /* on porcelain the bright ember fails contrast (2.7:1): darker embers instead */
+  --stat-1: var(--k-ember-deep);
+  --stat-2: var(--k-ink);
+  --stat-3: #8f3412;
+  --bento-1: var(--k-carbon);
+  --bento-2: var(--k-ember);
+  --bento-3: #ffffff;
+  --bento-fg-1: var(--k-cream);
+  --bento-fg-2: var(--k-night);
+  --bento-fg-3: var(--k-ink);
+  --check: var(--k-ember-deep);
+  --halo: rgba(201, 196, 188, 0.55);
+  --bg-text: transparent;
+  /* carbon weave of the box, used as a fill */
+  --carbon-weave: repeating-linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.06) 0 2px,
+      rgba(0, 0, 0, 0) 2px 6px
+    ),
+    repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.35) 0 2px, rgba(0, 0, 0, 0) 2px 6px);
+}
+
+[data-theme="kingsman"] .surface-dark {
+  --bg: var(--k-night);
+  --fg: var(--k-cream);
+  --fg-muted: #a9a39b;
+  --eyebrow: #c9c2b8;
+  --accent: var(--k-ember);
+  --line: rgba(244, 239, 232, 0.14);
+  --card: var(--k-carbon);
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --btn-bg: var(--k-ember);
+  --btn-fg: var(--k-night);
+  --btn-dot: var(--k-night);
+  --btn-dot-fg: var(--k-ember);
+  --btn-hover: var(--k-ember-hot);
+  --btn-alt-bg: var(--k-cream);
+  --btn-alt-fg: var(--k-night);
+  --btn-alt-dot: var(--k-ember);
+  --btn-alt-dot-fg: var(--k-night);
+}
+
+[data-theme="kingsman"] .surface-light {
+  --bg: var(--k-porcelain);
+  --fg: var(--k-ink);
+  --fg-muted: #5e5a55;
+  --eyebrow: #6f6963; /* 4.8:1 on porcelain (axe: 14 px bold needs 4.5:1) */
+  --accent: var(--k-ember-deep);
+  --line: #dcdad6;
+  --card: #ffffff;
+  --card-shadow: 0 3px 10px rgba(40, 32, 24, 0.08);
+  --btn-bg: var(--k-ember);
+  --btn-fg: var(--k-night);
+  --btn-dot: var(--k-night);
+  --btn-dot-fg: var(--k-ember);
+  --btn-hover: var(--k-ember-hot);
+  --btn-alt-bg: var(--k-ink);
+  --btn-alt-fg: var(--k-cream);
+  --btn-alt-dot: var(--k-ember);
+  --btn-alt-dot-fg: var(--k-night);
+}
+
+.surface-dark,
+.surface-light {
+  background-color: var(--bg);
+  color: var(--fg);
+}

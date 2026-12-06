@@ -1,0 +1,255 @@
+/* Plan header (319 px) + two 434×585 cards with a 16 px seam (measured) */
+.section {
+  position: relative;
+  z-index: 1;
+  padding: 140px 0 160px;
+}
+
+.row {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 72px;
+  padding-inline: var(--gutter);
+}
+
+.card {
+  position: relative;
+  width: 434px;
+  min-height: 585px;
+  border-radius: var(--radius-card);
+}
+
+.productCard {
+  padding: 96px 40px 48px 68px;
+  background: radial-gradient(63% 63% at 50% 50%, #ffffff 75%, rgba(242, 242, 250, 0.9) 100%);
+  box-shadow: 0 7px 16px rgba(0, 0, 0, 0.12);
+}
+
+[data-theme="kingsman"] .productCard {
+  background: radial-gradient(63% 63% at 50% 50%, #ffffff 70%, var(--k-porcelain-2) 100%);
+}
+
+.offerCard {
+  padding: 56px 40px 40px 88px;
+  background: var(--card, #fff);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.object {
+  position: absolute;
+  left: 50%;
+  top: -24px;
+  z-index: 3;
+  transform: translateX(-50%);
+  pointer-events: none;
+  filter: drop-shadow(-30px 40px 30px rgba(0, 0, 0, 0.22));
+}
+.object img {
+  width: 100%;
+  height: auto;
+}
+
+.brand {
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #111;
+}
+.brandSub {
+  margin-top: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+[data-theme="kingsman"] .brand {
+  font-weight: 800;
+  font-size: 38px;
+  letter-spacing: 0;
+  color: var(--k-ember-deep);
+}
+[data-theme="kingsman"] .brandSub {
+  letter-spacing: 0.18em;
+}
+
+.items {
+  display: grid;
+  gap: 28px;
+  margin-top: 36px;
+}
+.items li {
+  display: flex;
+  gap: 10px;
+}
+.itemIcon {
+  flex: none;
+  margin-top: 1px;
+  color: #f97316;
+}
+[data-theme="kingsman"] .itemIcon {
+  color: var(--k-ember);
+}
+.itemText {
+  display: grid;
+  gap: 4px;
+  width: 100%;
+}
+.itemText strong {
+  padding-bottom: 4px;
+  border-bottom: 1px solid #d6d9e2;
+  font-size: 14px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #1e40af;
+}
+[data-theme="kingsman"] .itemText strong {
+  color: var(--k-ember-deep);
+  border-color: #dcd8d2;
+}
+.itemText span {
+  font-size: 12px;
+  color: var(--fg-muted);
+}
+
+.offerHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.offerName {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.badge {
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.kicker {
+  margin-top: 36px;
+  font-size: 14px;
+  color: var(--fg-muted);
+}
+
+.priceLine {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin-top: 4px;
+}
+.price {
+  font-size: 56px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--accent);
+}
+[data-theme="kingsman"] .price {
+  font-size: 44px;
+  line-height: 1.15;
+}
+.priceMeta {
+  display: grid;
+  padding-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.1;
+}
+.priceMeta s {
+  font-size: 21px;
+  font-weight: 800;
+  color: #b5b5c0;
+}
+
+.detail {
+  margin-top: 14px;
+  font-size: 14px;
+  color: var(--fg-muted);
+}
+
+.perks {
+  display: grid;
+  gap: 12px;
+  margin-top: 32px;
+}
+.perks li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.perkIcon {
+  flex: none;
+  color: var(--accent);
+}
+
+.cta {
+  margin-top: 36px;
+}
+
+.fineprint {
+  margin-top: 24px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--fg-muted);
+}
+
+@media (max-width: 1199.98px) {
+  .card {
+    width: 400px;
+  }
+}
+
+@media (max-width: 899.98px) {
+  .row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card {
+    width: min(434px, 100%);
+    min-height: 0;
+  }
+  .productCard {
+    padding: 48px 32px 40px;
+  }
+  .offerCard {
+    padding: 40px 32px;
+  }
+  .object {
+    left: auto;
+    right: max(0px, calc(50% - 260px));
+    top: auto;
+    bottom: 340px;
+    transform: none;
+    max-width: 45vw;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .section {
+    padding: 96px 0 96px;
+  }
+  .row {
+    margin-top: 48px;
+  }
+  .price {
+    font-size: 48px;
+  }
+  [data-theme="kingsman"] .price {
+    font-size: 38px;
+  }
+}

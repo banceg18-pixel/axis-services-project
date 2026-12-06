@@ -1,0 +1,49 @@
+name: Déploiement production (VPS)
+
+# Push sur main -> SSH vers le VPS -> nouvelle release -> build -> health check
+# -> rollback automatique si le health check échoue (géré par deploy.sh).
+#
+# Secrets à définir dans GitHub ▸ Settings ▸ Secrets and variables ▸ Actions :
+#   VPS_HOST      IP ou hôte du VPS (ex. 179.198.210.175)
+#   VPS_USER      utilisateur de déploiement (ex. deploy)
+#   VPS_SSH_KEY   clé PRIVÉE SSH du VPS_USER (la clé publique est autorisée sur le VPS)
+#   VPS_PORT      (optionnel) port SSH, défaut 22
+# Aucun mot de passe ni clé n'est écrit en clair dans ce fichier.
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch: {}
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Déploiement SSH sur le VPS
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host:     ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key:      ${{ secrets.VPS_SSH_KEY }}
+          port:     22
+          command_timeout: 20m
+          script: |
+            set -e
+            cd /var/www/maisonjoubert
+            if [ -f current/deploy/deploy.sh ]; then
+              cp current/deploy/deploy.sh shared/deploy.sh
+              chmod +x shared/deploy.sh
+            fi
+            bash shared/deploy.sh
+
+      - name: Vérification publique post-déploiement
+        run: |
+          sleep 5
+          code=$(curl -s -L --retry 5 --retry-delay 3 -A "GitHubActions-CI" -o /dev/null -w "%{http_code}" https://maisonjoubert.shop/api/health/ || echo 000)
+          echo "https://maisonjoubert.shop/api/health/ -> $code"
+          test "$code" = "200"
+
